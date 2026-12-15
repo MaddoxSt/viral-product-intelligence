@@ -1,252 +1,311 @@
 
 import json
+import logging
 import os
-import platform
-import sys
 import time
-
 from datetime import datetime, timezone
-from dotenv import load_dotenv
+from pathlib import Path
+from zoneinfo import ZoneInfo
 
-from src.sources.google_trends import collect_google_trends
-from src.sources.hackernews import collect_hacker_news
-from src.sources.youtube import collect_youtube
+from dotenv import load_dotenv
 
 from src.ai_analysis import analyse_items
 from src.storage import save_report
-from src.notify import send_telegram
+
+from src.collectors.google_trends import collect_google_trends
+from src.collectors.hacker_news import collect_hacker_news
+from src.collectors.youtube import collect_youtube
+
+try:
+    from src.telegram import send_telegram
+except ImportError:
+    send_telegram = None
 
 
-def utc_now():
-    return datetime.now(timezone.utc).isoformat()
+load_dotenv()
+
+ROOT = Path(__file__).resolve().parent
+NPT = ZoneInfo("Asia/Kathmandu")
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s | %(levelname)s | %(message)s"
+)
+
+logger = logging.getLogger("viral_product_intelligence")
 
 
-def main():
+def current_timestamps():
+    now = datetime.now(timezone.utc)
 
-    load_dotenv()
+    return {
+        "run_at_utc": now.isoformat(),
+        "run_at_npt": now.astimezone(NPT).isoformat(),
+    }
 
-    run_started = time.perf_counter()
-    run_started_at = utc_now()
 
-    print("=" * 55)
-    print("VIRAL PRODUCT INTELLIGENCE")
-    print("Starting research...")
-    print("=" * 55)
+def collect_all_sources():
+    """Collect data from all configured research sources."""
 
-    items = []
-    collector_results = []
+    collected_items = []
+    collector_results = {}
 
-    # ---------------------------------------------
-    # DATA COLLECTION
-    # ---------------------------------------------
+    collectors = {
+        "google_trends": collect_google_trends,
+        "hacker_news": collect_hacker_news,
+        "youtube": collect_youtube,
+    }
 
-    collectors = (
-        collect_google_trends,
-        collect_hacker_news,
-        collect_youtube,
-    )
+    for source_name, collector in collectors.items():
+        logger.info("Collecting data from %s", source_name)
 
-    for collector in collectors:
-
-        collector_started = time.perf_counter()
+        start_time = time.time()
 
         try:
+            result = collector()
 
-            batch = collector()
+            if result is None:
+                result = []
 
-            if batch is None:
-                batch = []
+            if isinstance(result, dict):
+                items = result.get("items", [])
+            else:
+                items = result
 
-            items.extend(batch)
+            if not isinstance(items, list):
+                items = []
 
-            result = {
-                "source": collector.__name__,
+            valid_items = [
+                item for item in items
+                if isinstance(item, dict)
+            ]
+
+            collected_items.extend(valid_items)
+
+            collector_results[source_name] = {
                 "status": "success",
-                "items_collected": len(batch),
+                "items_collected": len(valid_items),
                 "duration_seconds": round(
-                    time.perf_counter() - collector_started, 3
+                    time.time() - start_time, 2
                 ),
-                "error": None
+                "error": None,
             }
 
-            print(
-                f"[SOURCE] {collector.__name__}: "
-                f"{len(batch)} items collected"
+            logger.info(
+                "%s collected %s items",
+                source_name,
+                len(valid_items)
             )
 
         except Exception as exc:
-
-            result = {
-                "source": collector.__name__,
+            collector_results[source_name] = {
                 "status": "error",
                 "items_collected": 0,
                 "duration_seconds": round(
-                    time.perf_counter() - collector_started, 3
+                    time.time() - start_time, 2
                 ),
-                "error": str(exc)
+                "error": str(exc),
             }
 
-            print(f"[SOURCE ERROR] {collector.__name__}: {exc}")
+            logger.exception(
+                "Collector %s failed",
+                source_name
+            )
 
-        collector_results.append(result)
+    return collected_items, collector_results
 
-    # ---------------------------------------------
-    # DEDUPLICATION
-    # ---------------------------------------------
 
+def deduplicate_items(items):
+    """Remove duplicate research items without discarding URL-less items."""
+
+    unique_items = []
     seen = set()
-    unique = []
 
     for item in items:
+        url = str(item.get("url") or "").strip()
 
-        url = item.get("url")
+        if url:
+            key = ("url", url.lower())
+        else:
+            title = str(item.get("title") or "").strip().lower()
+            source = str(item.get("source") or "").strip().lower()
 
-        if url and url not in seen:
-            seen.add(url)
-            unique.append(item)
-
-        elif not url:
-            unique.append(item)
-
-    print(f"[DATA] Total collected: {len(items)}")
-    print(f"[DATA] Unique items: {len(unique)}")
-
-    # ---------------------------------------------
-    # AI ANALYSIS
-    # ---------------------------------------------
-
-    print("[AI] Starting AI analysis...")
-
-    analysis = analyse_items(unique)
-
-    # Extract telemetry from AI analysis.
-    # Store it separately from product information.
-    ai_telemetry = analysis.pop("_telemetry", {
-        "status": "unknown",
-        "error": "AI telemetry was not returned."
-    })
-
-    # ---------------------------------------------
-    # EXECUTION METRICS
-    # ---------------------------------------------
-
-    duration = round(time.perf_counter() - run_started, 3)
-
-    run_completed_at = utc_now()
-
-    successful_sources = sum(
-        1 for source in collector_results
-        if source["status"] == "success"
-    )
-
-    failed_sources = sum(
-        1 for source in collector_results
-        if source["status"] == "error"
-    )
-
-    # ---------------------------------------------
-    # BUILD TECHNICAL REPORT
-    # ---------------------------------------------
-
-    report = {
-
-        # Research information
-        "market": [
-            "United States",
-            "United Kingdom",
-            "Germany",
-            "France",
-            "Global"
-        ],
-
-        "categories": "All physical product categories",
-
-        "source_item_count": len(unique),
-        "source_items": unique,
-
-        "analysis": analysis,
-
-        # AI telemetry
-        "ai_telemetry": ai_telemetry,
-
-        # Execution information
-        "execution": {
-            "started_at_utc": run_started_at,
-            "completed_at_utc": run_completed_at,
-            "duration_seconds": duration,
-            "status": (
-                "success"
-                if ai_telemetry.get("status") == "success"
-                else "partial_or_failed"
+            key = (
+                "content",
+                title,
+                source,
+                json.dumps(item, sort_keys=True, ensure_ascii=False)
             )
-        },
 
-        # Collector monitoring
-        "collector_metrics": {
-            "total_collectors": len(collectors),
-            "successful_collectors": successful_sources,
-            "failed_collectors": failed_sources,
-            "total_raw_items": len(items),
-            "unique_items": len(unique),
-            "collectors": collector_results
-        },
+        if key in seen:
+            continue
 
-        # Technical environment
-        "environment": {
-            "python_version": platform.python_version(),
-            "python_implementation": platform.python_implementation(),
-            "platform": platform.platform(),
-        },
+        seen.add(key)
+        unique_items.append(item)
 
-        # AI configuration
-        "ai_configuration": {
-            "requested_model": (
-                os.getenv("OPENROUTER_MODEL") or "openrouter/free"
-            ),
-            "temperature": 0.2,
-            "max_items_for_ai": int(
-                os.getenv("MAX_ITEMS_FOR_AI", "35")
-            ),
-            "actual_items_sent": min(
-                len(unique),
-                int(os.getenv("MAX_ITEMS_FOR_AI", "35"))
-            )
-        }
-    }
+    return unique_items
 
-    # ---------------------------------------------
-    # SAVE REPORT
-    # ---------------------------------------------
 
-    path = save_report(report)
+def notify_telegram(message):
+    """Send a Telegram notification when configured."""
 
-    print("=" * 55)
-    print("RESEARCH EXECUTION COMPLETED")
-    print("=" * 55)
-
-    print(f"Report: {path}")
-    print(f"Duration: {duration} seconds")
-    print(f"Collected items: {len(unique)}")
-
-    print(f"AI status: {ai_telemetry.get('status')}")
-    print(f"Requested model: {ai_telemetry.get('requested_model')}")
-    print(f"Actual model: {ai_telemetry.get('actual_model')}")
-    print(f"Input tokens: {ai_telemetry.get('input_tokens')}")
-    print(f"Output tokens: {ai_telemetry.get('output_tokens')}")
-    print(f"Total tokens: {ai_telemetry.get('total_tokens')}")
-    print(f"API cost: {ai_telemetry.get('api_cost_usd')}")
-
-    print("=" * 55)
-
-    # ---------------------------------------------
-    # TELEGRAM NOTIFICATION
-    # ---------------------------------------------
+    if send_telegram is None:
+        logger.info("Telegram module not available; skipping notification.")
+        return
 
     try:
-        send_telegram(report)
-        print("[NOTIFICATION] Telegram notification processed.")
-    except Exception as exc:
-        print(f"[NOTIFICATION ERROR] {exc}")
+        send_telegram(message)
+    except Exception:
+        logger.exception("Telegram notification failed")
+
+
+def build_notification(report):
+    analysis = report.get("analysis", {})
+    products = report.get("products", [])
+
+    telemetry = report.get("ai_telemetry", {})
+
+    lines = [
+        "Viral Product Intelligence — Research Complete",
+        "",
+        f"Date: {report.get('run_at_npt', 'N/A')}",
+        f"Sources collected: {report.get('total_source_items', 0)}",
+        f"Products identified: {len(products)}",
+    ]
+
+    if isinstance(telemetry, dict):
+        lines.extend([
+            "",
+            f"AI model: {telemetry.get('actual_model') or telemetry.get('requested_model') or 'N/A'}",
+            f"Tokens used: {telemetry.get('total_tokens') or 'N/A'}",
+            f"Estimated API cost: ${telemetry.get('api_cost_usd') or telemetry.get('cost') or 0}",
+            f"AI status: {telemetry.get('status', 'N/A')}",
+        ])
+
+    if isinstance(analysis, dict):
+        summary = (
+            analysis.get("summary")
+            or analysis.get("market_summary")
+        )
+
+        if summary:
+            lines.extend(["", str(summary)[:700]])
+
+    return "\n".join(lines)
+
+
+def main():
+    run_started = time.time()
+    timestamps = current_timestamps()
+
+    logger.info("=" * 60)
+    logger.info("Starting Viral Product Intelligence research")
+    logger.info("Run time: %s", timestamps["run_at_npt"])
+    logger.info("=" * 60)
+
+    # Step 1: Collect source data.
+    items, collector_results = collect_all_sources()
+
+    # Step 2: Remove duplicates.
+    items = deduplicate_items(items)
+
+    logger.info("Total unique source items: %s", len(items))
+
+    # Step 3: Run AI analysis.
+    analysis = {}
+    telemetry = {}
+
+    if items:
+        logger.info("Starting AI analysis")
+
+        try:
+            analysis = analyse_items(items)
+
+            if not isinstance(analysis, dict):
+                analysis = {
+                    "summary": "AI analysis returned an unexpected result."
+                }
+
+            telemetry = analysis.pop("_telemetry", {})
+
+        except Exception as exc:
+            logger.exception("AI analysis failed")
+
+            analysis = {
+                "summary": "AI analysis failed.",
+                "error": str(exc),
+            }
+
+            telemetry = {
+                "status": "error",
+                "error": str(exc),
+            }
+
+    else:
+        logger.warning("No source items were collected. Skipping AI analysis.")
+
+        analysis = {
+            "summary": "No research items were collected during this run.",
+            "products": [],
+        }
+
+        telemetry = {
+            "status": "skipped",
+            "error": "No source items available for analysis.",
+            "total_tokens": 0,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "duration_seconds": 0,
+            "usage_available": False,
+        }
+
+    # Step 4: Extract product opportunities.
+    products = []
+
+    if isinstance(analysis, dict):
+        products = (
+            analysis.get("products")
+            or analysis.get("opportunities")
+            or []
+        )
+
+    if not isinstance(products, list):
+        products = []
+
+    # Step 5: Prepare the report.
+    report = {
+        **timestamps,
+        "status": "success" if items else "no_data",
+        "total_source_items": len(items),
+        "collector_results": collector_results,
+        "source_items": items,
+        "analysis": analysis,
+        "products": products,
+        "ai_telemetry": telemetry,
+        "execution": {
+            "duration_seconds": round(
+                time.time() - run_started, 2
+            ),
+        },
+    }
+
+    # Step 6: Save the report and historical data.
+    report_path = save_report(report)
+
+    logger.info("Report saved to %s", report_path)
+
+    # Step 7: Send optional Telegram notification.
+    message = build_notification(report)
+    notify_telegram(message)
+
+    total_duration = round(time.time() - run_started, 2)
+
+    logger.info("=" * 60)
+    logger.info("Research run completed")
+    logger.info("Source items: %s", len(items))
+    logger.info("Products: %s", len(products))
+    logger.info("Total execution time: %s seconds", total_duration)
+    logger.info("=" * 60)
 
 
 if __name__ == "__main__":
