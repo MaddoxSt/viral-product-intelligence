@@ -2,8 +2,7 @@ name: Twice-daily product research
 
 on:
   schedule:
-    # 01:15 and 13:15 UTC = 07:00 and 19:00 Nepal time (UTC+5:45)
-    - cron: "15 1,13 * * *"
+  - cron: '15 * * * *'
   workflow_dispatch:
 
 permissions:
