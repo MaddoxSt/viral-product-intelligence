@@ -1,532 +1,282 @@
-
-import json
 from pathlib import Path
-from datetime import datetime
-from zoneinfo import ZoneInfo
 
-import pandas as pd
-import streamlit as st
+source_path = Path("/mnt/data/Pasted text(2).txt")
+source = source_path.read_text(encoding="utf-8")
 
-# --------------------------------------------------
-# CONFIGURATION
-# --------------------------------------------------
-
-ROOT = Path(__file__).resolve().parent
-REPORTS = ROOT / "reports"
-HISTORY = ROOT / "data" / "product_history.csv"
-
-st.set_page_config(
-    page_title="Viral Product Intelligence",
-    page_icon="🛍️",
-    layout="wide",
-    initial_sidebar_state="expanded"
-)
-
-# --------------------------------------------------
-# CUSTOM DESIGN
-# --------------------------------------------------
-
-st.markdown("""
-<style>
-    .block-container {
-        padding-top: 1.8rem;
-        padding-bottom: 3rem;
-        max-width: 1500px;
-    }
-
-    [data-testid="stMetric"] {
-        background: var(--secondary-background-color);
-        padding: 19px;
-        border-radius: 12px;
-        border: 1px solid rgba(128,128,128,0.15);
-    }
-
-    [data-testid="stMetricLabel"] {
-        font-size: 13px;
-    }
-
-    [data-testid="stMetricValue"] {
-        font-weight: 700;
-    }
-
-    .product-card {
-        padding: 18px;
-        border: 1px solid rgba(128,128,128,0.25);
-        border-radius: 12px;
-        margin-bottom: 12px;
-    }
-
-    .score {
-        font-size: 30px;
-        font-weight: 800;
-    }
-
-    .muted {
-        color: var(--text-color);
-        opacity: 0.65;
-        font-size: 13px;
-    }
-
-    .section-heading {
-        font-size: 21px;
-        font-weight: 700;
-        margin-top: 15px;
-        margin-bottom: 12px;
-    }
-
-    div[data-testid="stTabs"] button {
-        font-weight: 600;
-    }
-</style>
-""", unsafe_allow_html=True)
-
-# --------------------------------------------------
-# LOAD REPORTS
-# --------------------------------------------------
-
-report_files = (
-    sorted(REPORTS.glob("report_*.json"), reverse=True)
-    if REPORTS.exists() else []
-)
-
-st.title("🛍️ Viral Product Intelligence")
-st.caption(
-    "GLOBAL MARKET INTELLIGENCE  ·  USA · UK · EUROPE"
-)
-
-if not report_files:
-    st.warning("No research reports are available yet.")
-    st.info("Run your GitHub Actions research workflow first.")
-    st.stop()
-
-try:
-    report = json.loads(
-        report_files[0].read_text(encoding="utf-8")
-    )
-except (OSError, json.JSONDecodeError) as error:
-    st.error(f"Could not load the latest report: {error}")
-    st.stop()
-
-analysis = report.get("analysis", {})
-products = analysis.get("products", [])
-source_items = report.get("source_items", [])
-
-df = pd.DataFrame(products)
-
-if not df.empty:
-    if "opportunity_score" in df.columns:
-        df["opportunity_score"] = pd.to_numeric(
-            df["opportunity_score"], errors="coerce"
-        )
-        df = df.sort_values(
-            "opportunity_score", ascending=False
-        )
-
-# --------------------------------------------------
-# TIMESTAMP
-# --------------------------------------------------
-
-run_at = report.get("run_at_utc")
-display_time = "Unknown"
-
-if run_at:
-    try:
-        timestamp = datetime.fromisoformat(
-            run_at.replace("Z", "+00:00")
-        )
-        display_time = timestamp.astimezone(
-            ZoneInfo("Asia/Kathmandu")
-        ).strftime("%d %b %Y · %I:%M %p")
-    except (ValueError, TypeError):
-        pass
-
-# --------------------------------------------------
-# SIDEBAR
-# --------------------------------------------------
-
-with st.sidebar:
-    st.title("🛍️ VPI")
-    st.caption("Product Intelligence Platform")
-
-    st.divider()
-
-    st.subheader("Navigation")
-    st.caption("Use the dashboard tabs to explore research.")
-
-    st.divider()
-
-    st.subheader("Research settings")
-    st.write("🌍 Markets: USA, UK, Europe")
-    st.write("⏱️ Schedule: Hourly, if configured")
-    st.write("🤖 AI: OpenRouter")
-
-    st.divider()
-
-    st.caption("Latest report")
-    st.write(report_files[0].name)
-    st.caption(f"Last run: {display_time}")
-
-    if st.button("🔄 Refresh dashboard", use_container_width=True):
-        st.rerun()
-
-# --------------------------------------------------
-# KPI METRICS
-# --------------------------------------------------
-
-high_potential = 0
-
-if not df.empty and "opportunity_score" in df.columns:
-    high_potential = int(
-        (df["opportunity_score"] >= 70).sum()
-    )
-
-c1, c2, c3, c4 = st.columns(4)
-
-c1.metric(
-    "Source items collected",
-    report.get("source_item_count", len(source_items))
-)
-
-c2.metric(
-    "Product candidates",
-    len(df)
-)
-
-c3.metric(
-    "High-potential products",
-    high_potential
-)
-
-c4.metric(
-    "Research run (NPT)",
-    display_time
-)
-
-st.divider()
-
-# --------------------------------------------------
-# TABS
-# --------------------------------------------------
-
-overview, opportunities, research, history_tab = st.tabs([
+old_tabs = '''overview, opportunities, research, history_tab = st.tabs([
     "📊 Overview",
     "🏆 Opportunities",
     "🔎 Research Explorer",
     "📈 Historical Data"
-])
+])'''
+new_tabs = '''overview, opportunities, research, history_tab, ai_monitoring = st.tabs([
+    "📊 Overview",
+    "🏆 Opportunities",
+    "🔎 Research Explorer",
+    "📈 Historical Data",
+    "🤖 AI Monitoring"
+])'''
+
+if old_tabs not in source:
+    raise ValueError("Could not find the expected tab declaration in the uploaded app.py.")
+
+source = source.replace(old_tabs, new_tabs, 1)
+
+monitoring_block = r'''
 
 # ==================================================
-# OVERVIEW
+# AI EXECUTION MONITORING
 # ==================================================
 
-with overview:
+with ai_monitoring:
 
-    st.subheader("Market Intelligence")
-
-    st.markdown("### AI Market Summary")
-    st.info(
-        analysis.get(
-            "market_summary",
-            "No market summary is available."
-        )
-    )
-
-    if not df.empty:
-
-        left, right = st.columns(2)
-
-        with left:
-            st.markdown("### Opportunity Score Distribution")
-
-            if "opportunity_score" in df.columns:
-                chart_df = df[
-                    ["product_name", "opportunity_score"]
-                ].dropna().set_index("product_name")
-
-                st.bar_chart(chart_df)
-
-        with right:
-            st.markdown("### Product Categories")
-
-            if "category" in df.columns:
-                categories = (
-                    df["category"]
-                    .fillna("Unclassified")
-                    .value_counts()
-                )
-
-                st.bar_chart(categories)
-
-        st.markdown("### Top Product Opportunities")
-
-        for _, product in df.head(5).iterrows():
-            name = product.get(
-                "product_name", "Unclassified product"
-            )
-            score = product.get("opportunity_score", 0)
-
-            st.markdown(
-                f"""
-                <div class="product-card">
-                    <div style="display:flex;justify-content:space-between;">
-                        <strong>{name}</strong>
-                        <span class="score">{score}/100</span>
-                    </div>
-                    <p class="muted">
-                        Category: {product.get('category', 'Unknown')}
-                        · Confidence: {product.get('confidence', 'Unknown')}
-                    </p>
-                </div>
-                """,
-                unsafe_allow_html=True
-            )
-
-    else:
-        st.warning(
-            "No product opportunities were identified "
-            "in the latest research run."
-        )
-
-    if analysis.get("limitations"):
-        st.markdown("### ⚠️ Research Limitations")
-
-        for limitation in analysis["limitations"]:
-            st.write(f"• {limitation}")
-
-# ==================================================
-# OPPORTUNITIES
-# ==================================================
-
-with opportunities:
-
-    st.subheader("Product Opportunity Rankings")
-
-    if df.empty:
-        st.warning("No product candidates to display.")
-
-    else:
-        min_score = st.slider(
-            "Minimum opportunity score",
-            min_value=0,
-            max_value=100,
-            value=0
-        )
-
-        filtered = df.copy()
-
-        if "opportunity_score" in filtered.columns:
-            filtered = filtered[
-                filtered["opportunity_score"].fillna(0)
-                >= min_score
-            ]
-
-        st.caption(f"{len(filtered)} products found")
-
-        for index, product in enumerate(
-            filtered.to_dict("records"), start=1
-        ):
-            name = product.get(
-                "product_name", "Unclassified product"
-            )
-
-            score = product.get(
-                "opportunity_score", "N/A"
-            )
-
-            with st.expander(
-                f"#{index} · {name} · Score: {score}/100",
-                expanded=(index == 1)
-            ):
-
-                a, b, c = st.columns(3)
-
-                a.metric("Opportunity score", score)
-                b.metric(
-                    "Confidence",
-                    product.get("confidence", "Unknown")
-                )
-                c.metric(
-                    "Competition",
-                    product.get("competition_level", "Unknown")
-                )
-
-                st.markdown("### Why is it trending?")
-                st.write(
-                    product.get("why_trending", "Not available")
-                )
-
-                st.markdown("### Demand Signals")
-                st.write(
-                    product.get("demand_signals", [])
-                )
-
-                st.markdown("### Customer Pain Points")
-                st.write(
-                    product.get("customer_pain_points", [])
-                )
-
-                st.markdown("### Commercial Potential")
-                st.write(
-                    product.get("commercial_potential", "Not available")
-                )
-
-                st.markdown("### Next Validation Steps")
-                st.write(
-                    product.get("next_validation_steps", [])
-                )
-
-                st.markdown("### Supporting Evidence")
-
-                for idx in product.get(
-                    "evidence_item_indices", []
-                ):
-                    try:
-                        item = source_items[int(idx)]
-                        url = item.get("url", "")
-                        title = item.get("title", "Source")
-
-                        if url:
-                            st.markdown(
-                                f"- [{title}]({url})"
-                            )
-                        else:
-                            st.write(title)
-
-                    except (IndexError, ValueError, TypeError):
-                        continue
-
-# ==================================================
-# RESEARCH EXPLORER
-# ==================================================
-
-with research:
-
-    st.subheader("Collected Research Sources")
-
+    st.subheader("AI Execution Monitoring")
     st.caption(
-        "Explore the raw information collected by the research agent."
+        "Monitor OpenRouter model routing, token consumption, API cost, "
+        "response time and historical execution."
     )
 
-    source_df = pd.DataFrame(source_items)
+    AI_USAGE_HISTORY = ROOT / "data" / "ai_usage_history.csv"
+    telemetry = report.get("ai_telemetry") or {}
 
-    if not source_df.empty:
+    # Support both the current telemetry schema and the earlier field names.
+    actual_model = telemetry.get("actual_model", "Not reported")
+    requested_model = (
+        telemetry.get("requested_model")
+        or report.get("ai_configuration", {}).get("requested_model")
+        or "Not recorded"
+    )
+    provider = telemetry.get("provider", "Not reported")
+    status = telemetry.get("status", "Not available")
 
-        search = st.text_input(
-            "Search research sources",
-            placeholder="Search products, topics or keywords..."
-        )
+    input_tokens = telemetry.get(
+        "prompt_tokens", telemetry.get("input_tokens")
+    )
+    output_tokens = telemetry.get(
+        "completion_tokens", telemetry.get("output_tokens")
+    )
+    total_tokens = telemetry.get("total_tokens")
+    cached_tokens = telemetry.get("cached_tokens")
+    reasoning_tokens = telemetry.get("reasoning_tokens")
+    api_cost = telemetry.get("cost", telemetry.get("api_cost_usd"))
+    duration = telemetry.get("duration_seconds")
+    response_id = telemetry.get("response_id")
+    http_status = telemetry.get("http_status")
+    finish_reason = telemetry.get("finish_reason")
 
-        if search:
-            mask = source_df.astype(str).apply(
-                lambda column: column.str.contains(
-                    search, case=False, na=False
-                )
-            ).any(axis=1)
-
-            source_df = source_df[mask]
-
-        st.write(f"{len(source_df)} matching source items")
-
-        st.dataframe(
-            source_df,
-            use_container_width=True,
-            hide_index=True
-        )
-
-        st.download_button(
-            "⬇️ Download source data",
-            source_df.to_csv(index=False),
-            file_name="research_sources.csv",
-            mime="text/csv"
-        )
-
-    else:
-        st.info("No source items are available.")
-
-# ==================================================
-# HISTORICAL DATA
-# ==================================================
-
-with history_tab:
-
-    st.subheader("Historical Research Performance")
-
-    if HISTORY.exists():
-
+    def display_number(value, suffix=""):
+        if value is None or pd.isna(value):
+            return "Not available"
         try:
-            history = pd.read_csv(HISTORY)
+            return f"{float(value):,.0f}{suffix}"
+        except (TypeError, ValueError):
+            return str(value)
 
-            if history.empty:
-                st.info("Historical data is currently empty.")
+    def display_cost(value):
+        if value is None or pd.isna(value):
+            return "Not reported"
+        try:
+            return f"${float(value):.6f}"
+        except (TypeError, ValueError):
+            return str(value)
 
+    status_label = str(status).replace("_", " ").title()
+    if status == "success":
+        st.success(f"Latest AI request: {status_label}")
+    elif status in ("error", "processing_error"):
+        st.error(f"Latest AI request: {status_label}")
+    elif status == "skipped":
+        st.warning(f"Latest AI request: {status_label}")
+    else:
+        st.info(f"Latest AI request: {status_label}")
+
+    # Latest execution summary
+    st.markdown("### Latest AI Execution")
+
+    model_col1, model_col2, model_col3 = st.columns(3)
+    model_col1.metric("Requested model", requested_model)
+    model_col2.metric("Actual model", actual_model)
+    model_col3.metric("Provider", provider)
+
+    token_col1, token_col2, token_col3, token_col4 = st.columns(4)
+    token_col1.metric("Input tokens", display_number(input_tokens))
+    token_col2.metric("Output tokens", display_number(output_tokens))
+    token_col3.metric("Total tokens", display_number(total_tokens))
+    token_col4.metric("API cost (USD)", display_cost(api_cost))
+
+    perf_col1, perf_col2, perf_col3, perf_col4 = st.columns(4)
+    perf_col1.metric(
+        "Response time",
+        f"{float(duration):.2f} sec"
+        if duration is not None else "Not available"
+    )
+    perf_col2.metric("Cached tokens", display_number(cached_tokens))
+    perf_col3.metric("Reasoning tokens", display_number(reasoning_tokens))
+    perf_col4.metric("HTTP status", http_status if http_status is not None else "N/A")
+
+    with st.expander("Technical request details"):
+        st.write("**Finish reason:**", finish_reason or "Not reported")
+        st.write("**Response ID:**", response_id or "Not reported")
+        st.write("**Usage returned by API:**", telemetry.get("usage_available", "Not recorded"))
+        st.write("**Rate-limit information:**")
+        st.json(telemetry.get("rate_limit") or {})
+        if telemetry.get("error"):
+            st.error(str(telemetry["error"]))
+        if telemetry.get("error_response"):
+            st.code(str(telemetry["error_response"]))
+
+    # Context capacity is not currently recorded by the research pipeline.
+    st.markdown("### Model Context Window")
+    st.info(
+        "Context-window capacity is not currently stored in your research "
+        "reports. It is different from tokens consumed. The dashboard will "
+        "show actual context capacity and utilisation once model metadata is "
+        "added to the pipeline; it will not guess this value."
+    )
+
+    st.divider()
+    st.markdown("### Historical AI Usage")
+
+    if AI_USAGE_HISTORY.exists():
+        try:
+            usage_df = pd.read_csv(AI_USAGE_HISTORY)
+
+            if usage_df.empty:
+                st.info("The AI usage history file exists but has no records yet.")
             else:
-                st.metric(
-                    "Historical records",
-                    len(history)
-                )
+                # Accommodate the current CSV schema and older telemetry names.
+                if "prompt_tokens" not in usage_df.columns and "input_tokens" in usage_df.columns:
+                    usage_df["prompt_tokens"] = usage_df["input_tokens"]
 
-                st.dataframe(
-                    history.sort_values(
-                        "run_at_utc",
-                        ascending=False
-                    ) if "run_at_utc" in history.columns
-                    else history,
-                    use_container_width=True,
-                    hide_index=True
-                )
+                if "completion_tokens" not in usage_df.columns and "output_tokens" in usage_df.columns:
+                    usage_df["completion_tokens"] = usage_df["output_tokens"]
 
-                if (
-                    "run_at_utc" in history.columns
-                    and "opportunity_score" in history.columns
+                if "cost" not in usage_df.columns and "api_cost_usd" in usage_df.columns:
+                    usage_df["cost"] = usage_df["api_cost_usd"]
+
+                for column in (
+                    "prompt_tokens",
+                    "completion_tokens",
+                    "total_tokens",
+                    "cost",
+                    "duration_seconds",
                 ):
-                    chart = history.copy()
+                    if column in usage_df.columns:
+                        usage_df[column] = pd.to_numeric(
+                            usage_df[column], errors="coerce"
+                        )
 
-                    chart["run_at_utc"] = pd.to_datetime(
-                        chart["run_at_utc"],
+                if "run_at_utc" in usage_df.columns:
+                    usage_df["run_at_utc"] = pd.to_datetime(
+                        usage_df["run_at_utc"],
                         errors="coerce",
                         utc=True
                     )
 
-                    chart = chart.dropna(
-                        subset=["run_at_utc"]
-                    )
+                total_requests = len(usage_df)
+                total_input = (
+                    usage_df["prompt_tokens"].sum()
+                    if "prompt_tokens" in usage_df.columns else 0
+                )
+                total_output = (
+                    usage_df["completion_tokens"].sum()
+                    if "completion_tokens" in usage_df.columns else 0
+                )
+                total_cost = (
+                    usage_df["cost"].sum()
+                    if "cost" in usage_df.columns else None
+                )
 
-                    if not chart.empty:
-                        chart["run_at_utc"] = (
-                            chart["run_at_utc"]
-                            .dt.tz_convert("Asia/Kathmandu")
-                        )
+                hist1, hist2, hist3, hist4 = st.columns(4)
+                hist1.metric("Recorded AI runs", f"{total_requests:,}")
+                hist2.metric("Cumulative input tokens", f"{total_input:,.0f}")
+                hist3.metric("Cumulative output tokens", f"{total_output:,.0f}")
+                hist4.metric("Cumulative reported cost", display_cost(total_cost))
 
-                        st.markdown("### Historical Opportunity Scores")
+                if (
+                    "run_at_utc" in usage_df.columns
+                    and "total_tokens" in usage_df.columns
+                ):
+                    token_chart = usage_df.dropna(
+                        subset=["run_at_utc", "total_tokens"]
+                    ).sort_values("run_at_utc")
 
+                    if not token_chart.empty:
+                        token_chart = token_chart.set_index("run_at_utc")
+                        st.markdown("#### Token consumption per run")
                         st.line_chart(
-                            chart.set_index("run_at_utc")[
-                                ["opportunity_score"]
-                            ]
+                            token_chart[["total_tokens"]],
+                            use_container_width=True
                         )
+
+                if (
+                    "run_at_utc" in usage_df.columns
+                    and "cost" in usage_df.columns
+                ):
+                    cost_chart = usage_df.dropna(
+                        subset=["run_at_utc", "cost"]
+                    ).sort_values("run_at_utc")
+
+                    if not cost_chart.empty:
+                        cost_chart = cost_chart.set_index("run_at_utc")
+                        st.markdown("#### Reported API cost per run (USD)")
+                        st.line_chart(
+                            cost_chart[["cost"]],
+                            use_container_width=True
+                        )
+
+                st.markdown("#### AI execution records")
+                st.dataframe(
+                    usage_df.sort_values(
+                        "run_at_utc", ascending=False
+                    ) if "run_at_utc" in usage_df.columns else usage_df,
+                    use_container_width=True,
+                    hide_index=True
+                )
 
                 st.download_button(
-                    "⬇️ Download historical CSV",
-                    history.to_csv(index=False),
-                    file_name="product_history.csv",
+                    "⬇️ Download AI usage history",
+                    usage_df.to_csv(index=False),
+                    file_name="ai_usage_history.csv",
                     mime="text/csv"
                 )
 
         except Exception as error:
-            st.error(f"Could not load historical data: {error}")
+            st.error(f"Could not load AI usage history: {error}")
 
     else:
-        st.info(
-            "Historical data will appear after successful research runs."
+        st.warning(
+            "No AI usage history file found yet. This file is created after "
+            "the next research run using the updated storage.py."
         )
+        if telemetry:
+            st.caption(
+                "The latest report does contain AI telemetry, so the latest "
+                "execution metrics above may still be available."
+            )
+        else:
+            st.caption(
+                "This report may have been generated before AI telemetry "
+                "was added. Earlier token usage and API costs cannot be "
+                "reconstructed retrospectively."
+            )
+'''
 
-# --------------------------------------------------
+footer_marker = '''# --------------------------------------------------
 # FOOTER
-# --------------------------------------------------
+# --------------------------------------------------'''
 
-st.divider()
+if footer_marker not in source:
+    raise ValueError("Could not find the footer insertion point in the uploaded app.py.")
 
-st.caption(
-    "Viral Product Intelligence · Automated Research Platform · "
-    "Times displayed in Nepal Standard Time (UTC+5:45)"
-)
+source = source.replace(footer_marker, monitoring_block + "\n\n" + footer_marker, 1)
+
+output_path = Path("/mnt/data/app_with_ai_monitoring.py")
+output_path.write_text(source, encoding="utf-8")
+
+# Basic syntax validation before providing the file.
+compile(source, str(output_path), "exec")
+
+print(f"Created and syntax-checked: {output_path}")
+print(f"Original lines: {len(source_path.read_text(encoding='utf-8').splitlines())}")
+print(f"Updated lines: {len(source.splitlines())}")
