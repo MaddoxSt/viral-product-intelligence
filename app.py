@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import pandas as pd
 import streamlit as st
 
@@ -21,9 +23,20 @@ analysis = report.get("analysis", {})
 products = analysis.get("products", [])
 
 c1, c2, c3 = st.columns(3)
+
 c1.metric("Source items collected", report.get("source_item_count", 0))
 c2.metric("Product candidates", len(products))
-c3.metric("Research run (UTC)", report.get("run_at_utc", "Unknown")[:16].replace("T", " "))
+
+run_at = report.get("run_at_utc")
+
+if run_at:
+    run_time = datetime.fromisoformat(run_at.replace("Z", "+00:00"))
+    nepal_time = run_time.astimezone(ZoneInfo("Asia/Kathmandu"))
+    display_time = nepal_time.strftime("%Y-%m-%d %I:%M %p")
+else:
+    display_time = "Unknown"
+
+c3.metric("Research run (Nepal Time)", display_time)
 
 st.subheader("Market summary")
 st.write(analysis.get("market_summary", "No summary available."))
