@@ -19,7 +19,7 @@ def empty_analysis(message):
     return {
         "market_summary": message,
         "products": [],
-        "limitations": [message]
+        "limitations": [message],
     }
 
 
@@ -27,10 +27,7 @@ def get_telemetry():
     return {
         "timestamp": utc_now(),
         "status": "unknown",
-        "requested_model": os.getenv(
-            "OPENROUTER_MODEL",
-            "openrouter/free"
-        ),
+        "requested_model": os.getenv("OPENROUTER_MODEL", "openrouter/free"),
         "actual_model": None,
         "provider": None,
         "response_id": None,
@@ -42,108 +39,79 @@ def get_telemetry():
         "total_tokens": 0,
         "cached_tokens": 0,
         "reasoning_tokens": 0,
-        "cost": None,
-        "api_cost_usd": None,
+        "cost": 0,
+        "api_cost_usd": 0,
         "duration_seconds": 0,
         "rate_limit": {},
         "usage_available": False,
         "finish_reason": None,
-        "error": None
+        "batch_size": 0,
+        "batches_attempted": 0,
+        "batches_succeeded": 0,
+        "batches_failed": 0,
+        "items_received": 0,
+        "items_analysed": 0,
+        "items_skipped_by_limit": 0,
+        "products_before_deduplication": 0,
+        "products_after_deduplication": 0,
+        "errors": [],
+        "error": None,
     }
 
 
-def analyse_items(items):
-
-    telemetry = get_telemetry()
-    start_time = time.perf_counter()
-
-    api_key = os.getenv("OPENROUTER_API_KEY")
-
-    if not api_key:
-
-        telemetry["status"] = "skipped"
-        telemetry["error"] = "OPENROUTER_API_KEY is not configured."
-
-        telemetry["duration_seconds"] = round(
-            time.perf_counter() - start_time,
-            3
-        )
-
-        analysis = empty_analysis(
-            "AI analysis skipped because the OpenRouter API key is missing."
-        )
-
-        analysis["_telemetry"] = telemetry
-        return analysis
-
-    if not items:
-
-        telemetry["status"] = "skipped"
-        telemetry["error"] = "No source items were collected."
-
-        telemetry["duration_seconds"] = round(
-            time.perf_counter() - start_time,
-            3
-        )
-
-        analysis = empty_analysis(
-            "No research source items were available for AI analysis."
-        )
-
-        analysis["_telemetry"] = telemetry
-        return analysis
-
-    model = telemetry["requested_model"]
-
-    max_items = int(
-        os.getenv("MAX_ITEMS_FOR_AI", "35")
-    )
-
-    compact_items = []
-
-    for index, item in enumerate(items[:max_items]):
-
-        compact_items.append({
-            "index": index,
-            "source": item.get("source"),
-            "title": item.get("title"),
-            "description": str(
-                item.get("description", "")
-            )[:700],
-            "url": item.get("url"),
-            "published_at": item.get("published_at"),
-            "engagement": item.get("engagement")
-        })
-
-    system_prompt = """
+SYSTEM_PROMPT = """
 You are a global consumer product intelligence analyst.
 
-Your task is to identify emerging physical consumer products
-with genuine commercial potential in the USA, UK and Europe.
+Identify specific physical consumer products with emerging commercial
+potential in the USA, UK and Europe.
 
-IMPORTANT RULES:
+STRICT RULES:
 
 1. Identify physical consumer products only.
-2. Exclude software, apps, websites, AI tools and digital services.
+2. Exclude software, apps, websites, SaaS, AI tools and digital services.
 3. Exclude illegal, dangerous, counterfeit and regulated products.
-4. Never invent sales figures, prices, demand statistics or evidence.
-5. Do not assume popularity from a single source.
-6. Distinguish recent evidence from old information.
-7. Prefer independent signals from multiple sources.
-8. If evidence is weak, return fewer products.
-9. Opportunity scores are heuristic estimates, not measured probabilities.
-10. Do not treat old products as emerging trends without recent evidence.
+4. Never invent sales figures, prices, search volumes or demand statistics.
+5. Do not turn a general topic or company into a product.
+6. Prefer specific product names or models.
+7. Distinguish recent evidence from old information.
+8. Do not assume popularity from a single mention.
+9. Use only the supplied source item indices as evidence.
+10. Opportunity scores are estimates, not measured probabilities.
+11. Do not invent customer complaints or demand signals.
+12. Return multiple distinct products when evidence supports them.
+13. Do not return the same product under different names.
+14. If evidence is weak, use a low confidence score.
 
-Return valid JSON only.
+For every product, return:
 
-Use this structure:
+- product_name
+- category
+- opportunity_score (integer 0-100)
+- confidence (Low, Medium or High)
+- competition_level (Low, Medium, High or Unknown)
+- why_trending
+- demand_signals (array)
+- customer_pain_points (array)
+- commercial_potential
+- next_validation_steps (array)
+- evidence_item_indices (array of source indices)
+
+Scoring guide:
+0-39: Weak opportunity
+40-59: Moderate opportunity
+60-79: Strong opportunity
+80-100: Very strong opportunity
+
+Do not give high scores without credible evidence.
+
+Return valid JSON only:
 
 {
-  "market_summary": "Summary of the research findings",
+  "market_summary": "Summary of findings",
   "products": [
     {
-      "product_name": "Product name",
-      "category": "Product category",
+      "product_name": "Specific product name",
+      "category": "Category",
       "opportunity_score": 0,
       "confidence": "Low",
       "competition_level": "Unknown",
@@ -157,45 +125,241 @@ Use this structure:
   ],
   "limitations": []
 }
-
-Scoring guide:
-0-39: Weak opportunity
-40-59: Moderate opportunity
-60-79: Strong opportunity
-80-100: Very strong opportunity
-
-Only reference evidence using the supplied source item indices.
-Do not manufacture evidence.
 """
 
-    user_prompt = (
-        "Analyse the following research sources and identify "
-        "promising physical consumer products.\n\n"
-        + json.dumps(
-            compact_items,
-            ensure_ascii=False
+
+def safe_int(value, default=0):
+    try:
+        return int(value or 0)
+    except (TypeError, ValueError):
+        return default
+
+
+def compact_item(index, item):
+    return {
+        "index": index,
+        "source": item.get("source") or item.get("collector") or "Unknown",
+        "region": item.get("region") or item.get("country"),
+        "title": str(item.get("title") or "")[:350],
+        "description": str(
+            item.get("description")
+            or item.get("summary")
+            or item.get("content")
+            or ""
+        )[:900],
+        "url": item.get("url") or item.get("link"),
+        "published_at": (
+            item.get("published_at")
+            or item.get("published")
+            or item.get("date")
+        ),
+        "engagement": item.get("engagement") or {},
+    }
+
+
+def parse_json_content(content):
+    if isinstance(content, list):
+        content = "".join(
+            part.get("text", "")
+            for part in content
+            if isinstance(part, dict)
         )
+
+    if not content:
+        raise ValueError("AI provider returned an empty response.")
+
+    content = str(content).strip()
+    content = re.sub(
+        r"^```(?:json)?\s*", "", content, flags=re.IGNORECASE
+    )
+    content = re.sub(r"\s*```$", "", content)
+
+    result = json.loads(content)
+
+    if not isinstance(result, dict):
+        raise ValueError("AI response was not a JSON object.")
+
+    if not isinstance(result.get("products", []), list):
+        result["products"] = []
+
+    if not isinstance(result.get("limitations", []), list):
+        result["limitations"] = []
+
+    return result
+
+
+def normalise_name(name):
+    name = str(name or "").lower().strip()
+    name = re.sub(r"[^a-z0-9]+", " ", name)
+    return re.sub(r"\s+", " ", name).strip()
+
+
+def clean_product(product, valid_indices):
+    if not isinstance(product, dict):
+        return None
+
+    name = str(product.get("product_name") or "").strip()
+
+    if not name:
+        return None
+
+    evidence = product.get("evidence_item_indices", [])
+
+    if not isinstance(evidence, list):
+        evidence = []
+
+    valid_evidence = []
+
+    for value in evidence:
+        try:
+            index = int(value)
+        except (TypeError, ValueError):
+            continue
+
+        if index in valid_indices and index not in valid_evidence:
+            valid_evidence.append(index)
+
+    # Products without traceable source evidence are rejected.
+    if not valid_evidence:
+        return None
+
+    try:
+        score = int(float(product.get("opportunity_score", 0)))
+    except (TypeError, ValueError):
+        score = 0
+
+    result = dict(product)
+
+    result["product_name"] = name
+    result["opportunity_score"] = max(0, min(100, score))
+    result["evidence_item_indices"] = valid_evidence
+
+    for field in (
+        "demand_signals",
+        "customer_pain_points",
+        "next_validation_steps",
+    ):
+        if not isinstance(result.get(field), list):
+            result[field] = []
+
+    return result
+
+
+def merge_products(products):
+    merged = {}
+
+    confidence_rank = {
+        "low": 1,
+        "medium": 2,
+        "high": 3,
+    }
+
+    for product in products:
+        key = normalise_name(product.get("product_name"))
+
+        if not key:
+            continue
+
+        if key not in merged:
+            merged[key] = dict(product)
+            continue
+
+        current = merged[key]
+
+        current["evidence_item_indices"] = sorted(set(
+            current.get("evidence_item_indices", [])
+            + product.get("evidence_item_indices", [])
+        ))
+
+        for field in (
+            "demand_signals",
+            "customer_pain_points",
+            "next_validation_steps",
+        ):
+            combined = (
+                current.get(field, [])
+                + product.get(field, [])
+            )
+
+            unique = []
+            seen = set()
+
+            for value in combined:
+                marker = str(value).strip().lower()
+
+                if marker and marker not in seen:
+                    seen.add(marker)
+                    unique.append(value)
+
+            current[field] = unique
+
+        if product.get("opportunity_score", 0) > current.get(
+            "opportunity_score", 0
+        ):
+            current["opportunity_score"] = product["opportunity_score"]
+
+            for field in (
+                "why_trending",
+                "commercial_potential",
+                "category",
+                "competition_level",
+            ):
+                if product.get(field):
+                    current[field] = product[field]
+
+        old_confidence = str(
+            current.get("confidence", "Low")
+        ).lower()
+
+        new_confidence = str(
+            product.get("confidence", "Low")
+        ).lower()
+
+        if confidence_rank.get(new_confidence, 0) > confidence_rank.get(
+            old_confidence, 0
+        ):
+            current["confidence"] = product.get("confidence")
+
+    result = list(merged.values())
+
+    result.sort(
+        key=lambda product: (
+            product.get("opportunity_score", 0),
+            len(product.get("evidence_item_indices", [])),
+        ),
+        reverse=True,
     )
 
+    return result
+
+
+def analyse_batch(batch_items, api_key, model, timeout):
     payload = {
         "model": model,
         "messages": [
             {
                 "role": "system",
-                "content": system_prompt
+                "content": SYSTEM_PROMPT,
             },
             {
                 "role": "user",
-                "content": user_prompt
-            }
+                "content": (
+                    "Analyse the following source items. Identify all "
+                    "distinct physical consumer products supported by "
+                    "the evidence. One source may mention multiple "
+                    "products. Use the exact source indices provided. "
+                    "Do not invent products or evidence.\n\n"
+                    + json.dumps(batch_items, ensure_ascii=False)
+                ),
+            },
         ],
         "temperature": 0.2,
         "response_format": {
-            "type": "json_object"
+            "type": "json_object",
         },
         "usage": {
-            "include": True
-        }
+            "include": True,
+        },
     }
 
     headers = {
@@ -203,241 +367,286 @@ Do not manufacture evidence.
         "Content-Type": "application/json",
         "HTTP-Referer": os.getenv(
             "OPENROUTER_SITE_URL",
-            "https://github.com"
+            "https://github.com",
         ),
-        "X-Title": "Viral Product Intelligence"
+        "X-Title": "Viral Product Intelligence",
     }
 
-    try:
+    response = requests.post(
+        OPENROUTER_URL,
+        headers=headers,
+        json=payload,
+        timeout=timeout,
+    )
 
-        response = requests.post(
-            OPENROUTER_URL,
-            headers=headers,
-            json=payload,
-            timeout=180
+    response.raise_for_status()
+
+    data = response.json()
+    choices = data.get("choices") or []
+
+    if not choices:
+        raise ValueError("OpenRouter returned no choices.")
+
+    message = choices[0].get("message") or {}
+
+    result = parse_json_content(message.get("content"))
+
+    usage = data.get("usage") or {}
+
+    prompt_details = usage.get("prompt_tokens_details") or {}
+    completion_details = usage.get("completion_tokens_details") or {}
+
+    cost = usage.get("cost")
+
+    if cost is None:
+        cost = usage.get("total_cost")
+
+    metadata = {
+        "response_id": data.get("id"),
+        "actual_model": data.get("model"),
+        "provider": data.get("provider"),
+        "http_status": response.status_code,
+        "finish_reason": choices[0].get("finish_reason"),
+        "prompt_tokens": safe_int(usage.get("prompt_tokens")),
+        "completion_tokens": safe_int(usage.get("completion_tokens")),
+        "total_tokens": safe_int(
+            usage.get("total_tokens"),
+            safe_int(usage.get("prompt_tokens"))
+            + safe_int(usage.get("completion_tokens")),
+        ),
+        "cached_tokens": safe_int(
+            prompt_details.get("cached_tokens")
+        ),
+        "reasoning_tokens": safe_int(
+            completion_details.get("reasoning_tokens")
+        ),
+        "cost": cost,
+        "usage_available": bool(usage),
+        "rate_limit": {
+            key: value
+            for key, value in response.headers.items()
+            if key.lower().startswith("x-ratelimit-")
+        },
+    }
+
+    return result, metadata
+
+
+def analyse_items(items):
+    telemetry = get_telemetry()
+    start_time = time.perf_counter()
+
+    api_key = os.getenv("OPENROUTER_API_KEY")
+
+    if not api_key:
+        telemetry["status"] = "skipped"
+        telemetry["error"] = "OPENROUTER_API_KEY is not configured."
+
+        result = empty_analysis(
+            "AI analysis skipped because the OpenRouter API key is missing."
         )
 
-        telemetry["http_status"] = response.status_code
+        result["_telemetry"] = telemetry
+        return result
 
-        # Capture available rate-limit headers.
+    if not items:
+        telemetry["status"] = "skipped"
+        telemetry["error"] = "No source items were collected."
 
-        for key, value in response.headers.items():
-
-            if key.lower().startswith("x-ratelimit-"):
-                telemetry["rate_limit"][key] = value
-
-        response.raise_for_status()
-
-        data = response.json()
-
-        # --------------------------------------------------
-        # API RESPONSE METADATA
-        # --------------------------------------------------
-
-        telemetry["response_id"] = data.get("id")
-        telemetry["actual_model"] = data.get("model")
-
-        provider_data = data.get("provider")
-
-        telemetry["provider"] = (
-            provider_data
-            if isinstance(provider_data, str)
-            else None
+        result = empty_analysis(
+            "No research source items were available."
         )
 
-        telemetry["finish_reason"] = (
-            data.get("choices", [{}])[0].get("finish_reason")
+        result["_telemetry"] = telemetry
+        return result
+
+    model = telemetry["requested_model"]
+
+    # Default: maximum 80 source items, in batches of 40.
+    max_items = max(
+        1,
+        safe_int(os.getenv("MAX_ITEMS_FOR_AI", "80"), 80),
+    )
+
+    batch_size = max(
+        1,
+        safe_int(os.getenv("AI_BATCH_SIZE", "40"), 40),
+    )
+
+    timeout = max(
+        30,
+        safe_int(os.getenv("OPENROUTER_TIMEOUT", "180"), 180),
+    )
+
+    selected_items = items[:max_items]
+
+    telemetry["items_received"] = len(items)
+    telemetry["items_analysed"] = len(selected_items)
+    telemetry["items_skipped_by_limit"] = max(
+        0,
+        len(items) - len(selected_items),
+    )
+    telemetry["batch_size"] = batch_size
+
+    batches = [
+        selected_items[i:i + batch_size]
+        for i in range(0, len(selected_items), batch_size)
+    ]
+
+    all_products = []
+    summaries = []
+    limitations = []
+
+    valid_indices = set(range(len(items)))
+
+    for batch_number, batch in enumerate(batches, start=1):
+
+        start_index = (batch_number - 1) * batch_size
+
+        batch_items = [
+            compact_item(start_index + offset, item)
+            for offset, item in enumerate(batch)
+        ]
+
+        telemetry["batches_attempted"] += 1
+
+        print(
+            f"AI batch {batch_number}/{len(batches)}: "
+            f"{len(batch_items)} source items"
         )
-
-        # --------------------------------------------------
-        # TOKEN AND COST METRICS
-        # --------------------------------------------------
-
-        usage = data.get("usage", {}) or {}
-
-        telemetry["usage_available"] = bool(usage)
-
-        telemetry["prompt_tokens"] = usage.get(
-            "prompt_tokens",
-            0
-        )
-
-        telemetry["completion_tokens"] = usage.get(
-            "completion_tokens",
-            0
-        )
-
-        telemetry["input_tokens"] = telemetry["prompt_tokens"]
-        telemetry["output_tokens"] = telemetry["completion_tokens"]
-
-        telemetry["total_tokens"] = usage.get(
-            "total_tokens",
-            telemetry["prompt_tokens"]
-            + telemetry["completion_tokens"]
-        )
-
-        prompt_details = usage.get(
-            "prompt_tokens_details",
-            {}
-        ) or {}
-
-        completion_details = usage.get(
-            "completion_tokens_details",
-            {}
-        ) or {}
-
-        telemetry["cached_tokens"] = prompt_details.get(
-            "cached_tokens",
-            0
-        )
-
-        telemetry["reasoning_tokens"] = completion_details.get(
-            "reasoning_tokens",
-            0
-        )
-
-        cost = usage.get("cost")
-
-        if cost is None:
-            cost = usage.get("total_cost")
-
-        telemetry["cost"] = cost
-        telemetry["api_cost_usd"] = cost
-
-        # --------------------------------------------------
-        # EXTRACT AI RESPONSE
-        # --------------------------------------------------
-
-        content = (
-            data.get("choices", [{}])[0]
-            .get("message", {})
-            .get("content")
-        )
-
-        if isinstance(content, list):
-
-            content = "".join(
-                part.get("text", "")
-                for part in content
-                if isinstance(part, dict)
-            )
-
-        if not content:
-
-            raise ValueError(
-                "The AI provider returned an empty response."
-            )
-
-        content = str(content).strip()
-
-        # Remove Markdown code fences if present.
-
-        content = re.sub(
-            r"^```(?:json)?\s*",
-            "",
-            content,
-            flags=re.IGNORECASE
-        )
-
-        content = re.sub(
-            r"\s*```$",
-            "",
-            content
-        )
-
-        result = json.loads(content)
-
-        if not isinstance(result, dict):
-            raise ValueError(
-                "AI response did not contain a JSON object."
-            )
-
-        result.setdefault(
-            "market_summary",
-            "No market summary was provided."
-        )
-
-        result.setdefault("products", [])
-        result.setdefault("limitations", [])
-
-        if not isinstance(result["products"], list):
-            result["products"] = []
-
-        if not isinstance(result["limitations"], list):
-            result["limitations"] = []
-
-        telemetry["status"] = "success"
-
-        return_analysis = result
-
-    except requests.exceptions.HTTPError as error:
-
-        telemetry["status"] = "error"
 
         try:
-            error_body = response.text[:2000]
-        except Exception:
-            error_body = str(error)
+            batch_result, metadata = analyse_batch(
+                batch_items,
+                api_key,
+                model,
+                timeout,
+            )
 
-        telemetry["error"] = (
-            f"HTTP error: {error}. Response: {error_body}"
-        )
+            telemetry["batches_succeeded"] += 1
 
-        print(telemetry["error"])
+            all_products.extend(batch_result.get("products", []))
 
-        return_analysis = empty_analysis(
-            "OpenRouter API request failed."
-        )
+            summary = batch_result.get("market_summary")
 
-    except requests.exceptions.RequestException as error:
+            if summary:
+                summaries.append(str(summary))
+
+            limitations.extend(
+                str(value)
+                for value in batch_result.get("limitations", [])
+                if value
+            )
+
+            for field in (
+                "prompt_tokens",
+                "completion_tokens",
+                "total_tokens",
+                "cached_tokens",
+                "reasoning_tokens",
+            ):
+                telemetry[field] += metadata.get(field, 0)
+
+            telemetry["usage_available"] = (
+                telemetry["usage_available"]
+                or metadata.get("usage_available", False)
+            )
+
+            if metadata.get("cost") is not None:
+                try:
+                    telemetry["cost"] += float(metadata["cost"])
+                    telemetry["api_cost_usd"] = telemetry["cost"]
+                except (TypeError, ValueError):
+                    pass
+
+            for field in (
+                "response_id",
+                "actual_model",
+                "provider",
+                "http_status",
+                "finish_reason",
+            ):
+                if metadata.get(field) is not None:
+                    telemetry[field] = metadata[field]
+
+            telemetry["rate_limit"].update(
+                metadata.get("rate_limit", {})
+            )
+
+        except Exception as error:
+            telemetry["batches_failed"] += 1
+
+            message = (
+                f"Batch {batch_number} failed: {str(error)[:1500]}"
+            )
+
+            telemetry["errors"].append(message)
+            print(message)
+
+    cleaned_products = []
+
+    for product in all_products:
+        cleaned = clean_product(product, valid_indices)
+
+        if cleaned:
+            cleaned_products.append(cleaned)
+
+    telemetry["products_before_deduplication"] = len(cleaned_products)
+
+    products = merge_products(cleaned_products)
+
+    telemetry["products_after_deduplication"] = len(products)
+
+    if telemetry["batches_succeeded"] == 0:
 
         telemetry["status"] = "error"
-        telemetry["error"] = (
-            f"Network/API request error: {error}"
+        telemetry["error"] = "; ".join(telemetry["errors"])
+
+        analysis = empty_analysis(
+            "All OpenRouter AI analysis batches failed."
         )
 
-        print(telemetry["error"])
+    else:
 
-        return_analysis = empty_analysis(
-            "Could not connect to OpenRouter."
-        )
+        if telemetry["batches_failed"]:
+            telemetry["status"] = "partial_success"
+        else:
+            telemetry["status"] = "success"
 
-    except (ValueError, KeyError, IndexError, TypeError) as error:
+        analysis = {
+            "market_summary": " ".join(summaries)
+            or "AI analysis completed.",
+            "products": products,
+            "limitations": list(dict.fromkeys(limitations)),
+        }
 
-        telemetry["status"] = "error"
-        telemetry["error"] = (
-            f"AI response processing error: {error}"
-        )
+        if telemetry["items_skipped_by_limit"]:
+            analysis["limitations"].append(
+                f'{telemetry["items_skipped_by_limit"]} items were not '
+                "analysed because MAX_ITEMS_FOR_AI was reached."
+            )
 
-        print(telemetry["error"])
+        if telemetry["errors"]:
+            analysis["limitations"].append(
+                "One or more AI batches failed. Check ai_telemetry.errors."
+            )
 
-        return_analysis = empty_analysis(
-            "The AI response could not be processed."
-        )
+    telemetry["duration_seconds"] = round(
+        time.perf_counter() - start_time,
+        3,
+    )
 
-    except Exception as error:
+    telemetry["input_tokens"] = telemetry["prompt_tokens"]
+    telemetry["output_tokens"] = telemetry["completion_tokens"]
 
-        telemetry["status"] = "error"
-        telemetry["error"] = str(error)
-
-        print(f"Unexpected AI analysis error: {error}")
-
-        return_analysis = empty_analysis(
-            "An unexpected AI analysis error occurred."
-        )
-
-    finally:
-
-        telemetry["duration_seconds"] = round(
-            time.perf_counter() - start_time,
-            3
-        )
+    if telemetry["errors"] and not telemetry["error"]:
+        telemetry["error"] = "; ".join(telemetry["errors"])
 
     print(
         "AI execution:",
-        json.dumps(telemetry, ensure_ascii=False)
+        json.dumps(telemetry, ensure_ascii=False),
     )
 
-    return_analysis["_telemetry"] = telemetry
+    analysis["_telemetry"] = telemetry
 
-    return return_analysis
+    return analysis
