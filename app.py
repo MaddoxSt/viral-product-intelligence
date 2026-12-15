@@ -139,6 +139,14 @@ st.markdown("""
         font-weight: 700;
     }
 
+    /* Compact timestamp KPI to prevent text clipping */
+    .st-key-timestamp_metric [data-testid="stMetricValue"] {
+        font-size: 16px !important;
+        line-height: 1.35 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+    }
+
     .product-card {
         padding: 18px;
         border: 1px solid rgba(128,128,128,0.25);
@@ -163,6 +171,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+
 # ==================================================
 # LOAD LATEST REPORT
 # ==================================================
@@ -181,7 +190,15 @@ if report is None:
     st.stop()
 
 analysis = report.get("analysis", {}) or {}
-products = analysis.get("products", []) or []
+
+# Support both the current report format and older formats.
+products = (
+    report.get("products")
+    or analysis.get("products")
+    or analysis.get("opportunities")
+    or []
+)
+
 source_items = report.get("source_items", []) or []
 
 # AI telemetry can be stored at report level.
@@ -204,12 +221,14 @@ if not df.empty and "opportunity_score" in df.columns:
         ascending=False
     )
 
+
 # ==================================================
 # TIMESTAMP
 # ==================================================
 
 run_at = report.get("run_at_utc")
 display_time = display_timestamp(run_at)
+
 
 # ==================================================
 # SIDEBAR
@@ -247,6 +266,7 @@ with st.sidebar:
     ):
         st.rerun()
 
+
 # ==================================================
 # KPI METRICS
 # ==================================================
@@ -258,11 +278,16 @@ if not df.empty and "opportunity_score" in df.columns:
         (df["opportunity_score"] >= 70).sum()
     )
 
+source_count = report.get(
+    "total_source_items",
+    report.get("source_item_count", len(source_items))
+)
+
 c1, c2, c3, c4 = st.columns(4)
 
 c1.metric(
     "Source items collected",
-    report.get("source_item_count", len(source_items))
+    source_count
 )
 
 c2.metric(
@@ -275,12 +300,14 @@ c3.metric(
     high_potential
 )
 
-c4.metric(
-    "Research run (NPT)",
-    display_time
-)
+with c4.container(key="timestamp_metric"):
+    st.metric(
+        "Research run (NPT)",
+        display_time
+    )
 
 st.divider()
+
 
 # ==================================================
 # DASHBOARD TABS
@@ -293,6 +320,7 @@ overview, opportunities, research, history_tab, ai_tab = st.tabs([
     "📈 Historical Data",
     "🤖 AI Monitoring"
 ])
+
 
 # ==================================================
 # OVERVIEW
@@ -381,6 +409,7 @@ with overview:
 
         for limitation in analysis["limitations"]:
             st.write(f"• {limitation}")
+
 
 # ==================================================
 # OPPORTUNITIES
@@ -502,6 +531,7 @@ with opportunities:
                     except (IndexError, ValueError, TypeError):
                         continue
 
+
 # ==================================================
 # RESEARCH EXPLORER
 # ==================================================
@@ -553,6 +583,7 @@ with research:
 
     else:
         st.info("No source items are available.")
+
 
 # ==================================================
 # HISTORICAL DATA
@@ -632,6 +663,7 @@ with history_tab:
             file_name="product_history.csv",
             mime="text/csv"
         )
+
 
 # ==================================================
 # AI MONITORING
@@ -857,6 +889,7 @@ with ai_tab:
             "Execution Timestamp": display_timestamp(
                 telemetry.get("timestamp")
                 or telemetry.get("executed_at")
+                or telemetry.get("run_at_utc")
             )
         }
 
@@ -1087,6 +1120,7 @@ with ai_tab:
             file_name="ai_usage_history.csv",
             mime="text/csv"
         )
+
 
 # ==================================================
 # FOOTER
