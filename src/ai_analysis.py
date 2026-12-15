@@ -8,41 +8,7 @@ from datetime import datetime, timezone
 import requests
 
 
-SYSTEM_PROMPT = """
-You are a careful commercial trend research analyst. Identify physical consumer
-products only. Consider all categories, but exclude illegal, dangerous,
-counterfeit, regulated, or otherwise restricted goods.
-
-Do not invent sales, view counts, prices, growth rates, suppliers, or evidence.
-Treat each source item as a lead, not proof.
-
-Return ONLY valid JSON with this schema:
-{
-  "products": [
-    {
-      "product_name": "specific product or null",
-      "category": "category",
-      "why_trending": "short evidence-based explanation",
-      "demand_signals": ["signal"],
-      "customer_pain_points": ["pain point"],
-      "competition_level": "Low|Medium|High|Unknown",
-      "commercial_potential": "Low|Medium|High|Unknown",
-      "opportunity_score": 0,
-      "confidence": "Low|Medium|High",
-      "evidence_item_indices": [0],
-      "next_validation_steps": ["step"]
-    }
-  ],
-  "market_summary": "short summary",
-  "limitations": ["data limitation"]
-}
-
-Score 0-100 as a heuristic, not a probability. Penalize weak evidence.
-Only include a product if a source item supports it.
-Prefer concrete products over generic topics.
-Do not mistake a search spike or tech discussion for confirmed purchase demand.
-Include evidence_item_indices referencing the supplied items.
-"""
+OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 
 def utc_now():
@@ -51,248 +17,427 @@ def utc_now():
 
 def empty_analysis(message):
     return {
-        "products": [],
         "market_summary": message,
+        "products": [],
         "limitations": [message]
     }
 
 
-def get_telemetry(response_data, response, elapsed, requested_model):
-    usage = response_data.get("usage") or {}
-
-    prompt_details = usage.get("prompt_tokens_details") or {}
-    completion_details = usage.get("completion_tokens_details") or {}
-
-    choices = response_data.get("choices") or []
-    finish_reason = (
-        choices[0].get("finish_reason")
-        if choices else None
-    )
-
+def get_telemetry():
     return {
-        "timestamp_utc": utc_now(),
-        "status": "success",
-
-        "requested_model": requested_model,
-        "actual_model": response_data.get("model", "Unknown"),
-        "provider": response_data.get("provider", "Unknown"),
-
-        "response_id": response_data.get("id"),
-        "http_status": response.status_code,
-
-        # Names aligned with storage.py
-        "prompt_tokens": usage.get("prompt_tokens"),
-        "completion_tokens": usage.get("completion_tokens"),
-        "total_tokens": usage.get("total_tokens"),
-
-        "cached_tokens": prompt_details.get("cached_tokens"),
-        "reasoning_tokens": completion_details.get("reasoning_tokens"),
-
-        "cost": usage.get("cost"),
-
-        "duration_seconds": round(elapsed, 3),
-
-        "rate_limit": {
-            "limit": response.headers.get("X-RateLimit-Limit"),
-            "remaining": response.headers.get("X-RateLimit-Remaining"),
-            "reset": response.headers.get("X-RateLimit-Reset"),
-        },
-
-        "usage_available": bool(usage),
-        "finish_reason": finish_reason,
+        "timestamp": utc_now(),
+        "status": "unknown",
+        "requested_model": os.getenv(
+            "OPENROUTER_MODEL",
+            "openrouter/free"
+        ),
+        "actual_model": None,
+        "provider": None,
+        "response_id": None,
+        "http_status": None,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cached_tokens": 0,
+        "reasoning_tokens": 0,
+        "cost": None,
+        "api_cost_usd": None,
+        "duration_seconds": 0,
+        "rate_limit": {},
+        "usage_available": False,
+        "finish_reason": None,
+        "error": None
     }
 
 
 def analyse_items(items):
 
+    telemetry = get_telemetry()
+    start_time = time.perf_counter()
+
     api_key = os.getenv("OPENROUTER_API_KEY")
 
     if not api_key:
-        message = "AI analysis skipped: OPENROUTER_API_KEY is missing."
 
-        result = empty_analysis(message)
-        result["_telemetry"] = {
-            "status": "skipped",
-            "error": "Missing OPENROUTER_API_KEY",
-            "timestamp_utc": utc_now()
-        }
+        telemetry["status"] = "skipped"
+        telemetry["error"] = "OPENROUTER_API_KEY is not configured."
 
-        return result
+        telemetry["duration_seconds"] = round(
+            time.perf_counter() - start_time,
+            3
+        )
 
-    limit = int(os.getenv("MAX_ITEMS_FOR_AI", "35"))
-    temperature = 0.2
+        analysis = empty_analysis(
+            "AI analysis skipped because the OpenRouter API key is missing."
+        )
 
-    compact = []
+        analysis["_telemetry"] = telemetry
+        return analysis
 
-    for idx, item in enumerate(items[:limit]):
-        compact.append({
-            "index": idx,
+    if not items:
+
+        telemetry["status"] = "skipped"
+        telemetry["error"] = "No source items were collected."
+
+        telemetry["duration_seconds"] = round(
+            time.perf_counter() - start_time,
+            3
+        )
+
+        analysis = empty_analysis(
+            "No research source items were available for AI analysis."
+        )
+
+        analysis["_telemetry"] = telemetry
+        return analysis
+
+    model = telemetry["requested_model"]
+
+    max_items = int(
+        os.getenv("MAX_ITEMS_FOR_AI", "35")
+    )
+
+    compact_items = []
+
+    for index, item in enumerate(items[:max_items]):
+
+        compact_items.append({
+            "index": index,
             "source": item.get("source"),
-            "region": item.get("region"),
             "title": item.get("title"),
-            "summary": (item.get("summary") or "")[:500],
+            "description": str(
+                item.get("description", "")
+            )[:700],
             "url": item.get("url"),
-            "published": item.get("published"),
-            "engagement": item.get("engagement"),
-            "comments": item.get("comments", [])[:8],
+            "published_at": item.get("published_at"),
+            "engagement": item.get("engagement")
         })
 
-    model = os.getenv("OPENROUTER_MODEL") or "openrouter/free"
+    system_prompt = """
+You are a global consumer product intelligence analyst.
 
-    request_payload = {
+Your task is to identify emerging physical consumer products
+with genuine commercial potential in the USA, UK and Europe.
+
+IMPORTANT RULES:
+
+1. Identify physical consumer products only.
+2. Exclude software, apps, websites, AI tools and digital services.
+3. Exclude illegal, dangerous, counterfeit and regulated products.
+4. Never invent sales figures, prices, demand statistics or evidence.
+5. Do not assume popularity from a single source.
+6. Distinguish recent evidence from old information.
+7. Prefer independent signals from multiple sources.
+8. If evidence is weak, return fewer products.
+9. Opportunity scores are heuristic estimates, not measured probabilities.
+10. Do not treat old products as emerging trends without recent evidence.
+
+Return valid JSON only.
+
+Use this structure:
+
+{
+  "market_summary": "Summary of the research findings",
+  "products": [
+    {
+      "product_name": "Product name",
+      "category": "Product category",
+      "opportunity_score": 0,
+      "confidence": "Low",
+      "competition_level": "Unknown",
+      "why_trending": "Explanation",
+      "demand_signals": [],
+      "customer_pain_points": [],
+      "commercial_potential": "Explanation",
+      "next_validation_steps": [],
+      "evidence_item_indices": []
+    }
+  ],
+  "limitations": []
+}
+
+Scoring guide:
+0-39: Weak opportunity
+40-59: Moderate opportunity
+60-79: Strong opportunity
+80-100: Very strong opportunity
+
+Only reference evidence using the supplied source item indices.
+Do not manufacture evidence.
+"""
+
+    user_prompt = (
+        "Analyse the following research sources and identify "
+        "promising physical consumer products.\n\n"
+        + json.dumps(
+            compact_items,
+            ensure_ascii=False
+        )
+    )
+
+    payload = {
         "model": model,
-        "temperature": temperature,
-        "usage": {
-            "include": True
-        },
         "messages": [
             {
                 "role": "system",
-                "content": SYSTEM_PROMPT
+                "content": system_prompt
             },
             {
                 "role": "user",
-                "content": json.dumps(compact, ensure_ascii=False)
+                "content": user_prompt
             }
         ],
+        "temperature": 0.2,
+        "response_format": {
+            "type": "json_object"
+        },
+        "usage": {
+            "include": True
+        }
     }
 
-    started = time.perf_counter()
-    telemetry = None
-
-    print(f"[AI] Requested model: {model}")
-    print(f"[AI] Source items sent: {len(compact)}")
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+        "HTTP-Referer": os.getenv(
+            "OPENROUTER_SITE_URL",
+            "https://github.com"
+        ),
+        "X-Title": "Viral Product Intelligence"
+    }
 
     try:
+
         response = requests.post(
-            "https://openrouter.ai/api/v1/chat/completions",
-            headers={
-                "Authorization": f"Bearer {api_key}",
-                "Content-Type": "application/json",
-                "HTTP-Referer": "https://github.com/",
-                "X-Title": "Viral Product Intelligence Agent",
-            },
-            json=request_payload,
-            timeout=120,
+            OPENROUTER_URL,
+            headers=headers,
+            json=payload,
+            timeout=180
         )
 
-        elapsed = time.perf_counter() - started
+        telemetry["http_status"] = response.status_code
 
-        # Capture response details before processing the content.
-        if response.status_code < 400:
-            response_data = response.json()
+        # Capture available rate-limit headers.
 
-            telemetry = get_telemetry(
-                response_data,
-                response,
-                elapsed,
-                model
-            )
+        for key, value in response.headers.items():
 
-            response.raise_for_status()
+            if key.lower().startswith("x-ratelimit-"):
+                telemetry["rate_limit"][key] = value
 
-            choices = response_data.get("choices") or []
-
-            if not choices:
-                raise ValueError("OpenRouter returned no choices.")
-
-            message = choices[0].get("message") or {}
-            content = message.get("content")
-
-            if isinstance(content, list):
-                content = "".join(
-                    part.get("text", "")
-                    for part in content
-                    if isinstance(part, dict)
-                )
-
-            if not isinstance(content, str) or not content.strip():
-                raise ValueError("AI returned empty response content.")
-
-            content = re.sub(
-                r"^```(?:json)?\s*|\s*```$",
-                "",
-                content.strip(),
-                flags=re.I
-            )
-
-            analysis = json.loads(content)
-
-            if not isinstance(analysis, dict):
-                raise ValueError("AI response is not a JSON object.")
-
-            analysis["_telemetry"] = telemetry
-
-            print("[AI] Analysis completed successfully.")
-            print(f"[AI] Actual model: {telemetry['actual_model']}")
-            print(f"[AI] Input tokens: {telemetry['prompt_tokens']}")
-            print(f"[AI] Output tokens: {telemetry['completion_tokens']}")
-            print(f"[AI] Total tokens: {telemetry['total_tokens']}")
-            print(f"[AI] Cost: {telemetry['cost']}")
-            print(f"[AI] Duration: {telemetry['duration_seconds']} seconds")
-
-            return analysis
-
-        # Preserve information from unsuccessful HTTP responses.
         response.raise_for_status()
+
+        data = response.json()
+
+        # --------------------------------------------------
+        # API RESPONSE METADATA
+        # --------------------------------------------------
+
+        telemetry["response_id"] = data.get("id")
+        telemetry["actual_model"] = data.get("model")
+
+        provider_data = data.get("provider")
+
+        telemetry["provider"] = (
+            provider_data
+            if isinstance(provider_data, str)
+            else None
+        )
+
+        telemetry["finish_reason"] = (
+            data.get("choices", [{}])[0].get("finish_reason")
+        )
+
+        # --------------------------------------------------
+        # TOKEN AND COST METRICS
+        # --------------------------------------------------
+
+        usage = data.get("usage", {}) or {}
+
+        telemetry["usage_available"] = bool(usage)
+
+        telemetry["prompt_tokens"] = usage.get(
+            "prompt_tokens",
+            0
+        )
+
+        telemetry["completion_tokens"] = usage.get(
+            "completion_tokens",
+            0
+        )
+
+        telemetry["input_tokens"] = telemetry["prompt_tokens"]
+        telemetry["output_tokens"] = telemetry["completion_tokens"]
+
+        telemetry["total_tokens"] = usage.get(
+            "total_tokens",
+            telemetry["prompt_tokens"]
+            + telemetry["completion_tokens"]
+        )
+
+        prompt_details = usage.get(
+            "prompt_tokens_details",
+            {}
+        ) or {}
+
+        completion_details = usage.get(
+            "completion_tokens_details",
+            {}
+        ) or {}
+
+        telemetry["cached_tokens"] = prompt_details.get(
+            "cached_tokens",
+            0
+        )
+
+        telemetry["reasoning_tokens"] = completion_details.get(
+            "reasoning_tokens",
+            0
+        )
+
+        cost = usage.get("cost")
+
+        if cost is None:
+            cost = usage.get("total_cost")
+
+        telemetry["cost"] = cost
+        telemetry["api_cost_usd"] = cost
+
+        # --------------------------------------------------
+        # EXTRACT AI RESPONSE
+        # --------------------------------------------------
+
+        content = (
+            data.get("choices", [{}])[0]
+            .get("message", {})
+            .get("content")
+        )
+
+        if isinstance(content, list):
+
+            content = "".join(
+                part.get("text", "")
+                for part in content
+                if isinstance(part, dict)
+            )
+
+        if not content:
+
+            raise ValueError(
+                "The AI provider returned an empty response."
+            )
+
+        content = str(content).strip()
+
+        # Remove Markdown code fences if present.
+
+        content = re.sub(
+            r"^```(?:json)?\s*",
+            "",
+            content,
+            flags=re.IGNORECASE
+        )
+
+        content = re.sub(
+            r"\s*```$",
+            "",
+            content
+        )
+
+        result = json.loads(content)
+
+        if not isinstance(result, dict):
+            raise ValueError(
+                "AI response did not contain a JSON object."
+            )
+
+        result.setdefault(
+            "market_summary",
+            "No market summary was provided."
+        )
+
+        result.setdefault("products", [])
+        result.setdefault("limitations", [])
+
+        if not isinstance(result["products"], list):
+            result["products"] = []
+
+        if not isinstance(result["limitations"], list):
+            result["limitations"] = []
+
+        telemetry["status"] = "success"
+
+        return_analysis = result
+
+    except requests.exceptions.HTTPError as error:
+
+        telemetry["status"] = "error"
+
+        try:
+            error_body = response.text[:2000]
+        except Exception:
+            error_body = str(error)
+
+        telemetry["error"] = (
+            f"HTTP error: {error}. Response: {error_body}"
+        )
+
+        print(telemetry["error"])
+
+        return_analysis = empty_analysis(
+            "OpenRouter API request failed."
+        )
 
     except requests.exceptions.RequestException as error:
 
-        response = getattr(error, "response", None)
-
-        error_telemetry = {
-            "status": "error",
-            "timestamp_utc": utc_now(),
-            "requested_model": model,
-            "duration_seconds": round(
-                time.perf_counter() - started, 3
-            ),
-            "http_status": (
-                response.status_code if response is not None else None
-            ),
-            "error": str(error),
-            "error_response": (
-                response.text[:2000] if response is not None else None
-            ),
-            "rate_limit": {
-                "limit": response.headers.get("X-RateLimit-Limit"),
-                "remaining": response.headers.get("X-RateLimit-Remaining"),
-                "reset": response.headers.get("X-RateLimit-Reset"),
-            } if response is not None else {}
-        }
-
-        print(f"[AI ERROR] {error}")
-
-        result = empty_analysis(
-            "AI analysis failed. Check API configuration and execution logs."
-        )
-        result["_telemetry"] = error_telemetry
-
-        return result
-
-    except (ValueError, KeyError, TypeError, IndexError) as error:
-
-        print(f"[AI ERROR] Response processing failed: {error}")
-
-        result = empty_analysis(
-            "AI returned an invalid or incomplete response."
+        telemetry["status"] = "error"
+        telemetry["error"] = (
+            f"Network/API request error: {error}"
         )
 
-        # Keep token usage and cost if the API call itself succeeded.
-        if telemetry:
-            telemetry["status"] = "processing_error"
-            telemetry["error"] = str(error)
-        else:
-            telemetry = {
-                "status": "error",
-                "timestamp_utc": utc_now(),
-                "requested_model": model,
-                "duration_seconds": round(
-                    time.perf_counter() - started, 3
-                ),
-                "error": str(error)
-            }
+        print(telemetry["error"])
 
-        result["_telemetry"] = telemetry
+        return_analysis = empty_analysis(
+            "Could not connect to OpenRouter."
+        )
 
-        return result
+    except (ValueError, KeyError, IndexError, TypeError) as error:
+
+        telemetry["status"] = "error"
+        telemetry["error"] = (
+            f"AI response processing error: {error}"
+        )
+
+        print(telemetry["error"])
+
+        return_analysis = empty_analysis(
+            "The AI response could not be processed."
+        )
+
+    except Exception as error:
+
+        telemetry["status"] = "error"
+        telemetry["error"] = str(error)
+
+        print(f"Unexpected AI analysis error: {error}")
+
+        return_analysis = empty_analysis(
+            "An unexpected AI analysis error occurred."
+        )
+
+    finally:
+
+        telemetry["duration_seconds"] = round(
+            time.perf_counter() - start_time,
+            3
+        )
+
+    print(
+        "AI execution:",
+        json.dumps(telemetry, ensure_ascii=False)
+    )
+
+    return_analysis["_telemetry"] = telemetry
+
+    return return_analysis
