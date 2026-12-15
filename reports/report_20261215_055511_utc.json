@@ -1,0 +1,501 @@
+{
+  "market": [
+    "United States",
+    "United Kingdom",
+    "Germany",
+    "France",
+    "Global"
+  ],
+  "categories": "All physical product categories",
+  "source_item_count": 50,
+  "source_items": [
+    {
+      "source": "Google Trends",
+      "region": "United States",
+      "title": "dune 2",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "published": "Mon, 14 Dec 2026 21:40:00 -0800",
+      "summary": "",
+      "engagement": null
+    },
+    {
+      "source": "Google Trends",
+      "region": "United Kingdom",
+      "title": "wielka brytania",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "published": "Mon, 14 Dec 2026 20:30:00 -0800",
+      "summary": "",
+      "engagement": null
+    },
+    {
+      "source": "Google Trends",
+      "region": "Germany",
+      "title": "tarifverhandlung",
+      "url": "https://trends.google.com/trending/rss?geo=DE",
+      "published": "Mon, 14 Dec 2026 21:40:00 -0800",
+      "summary": "",
+      "engagement": null
+    },
+    {
+      "source": "Google Trends",
+      "region": "France",
+      "title": "suns – hawks",
+      "url": "https://trends.google.com/trending/rss?geo=FR",
+      "published": "Mon, 14 Dec 2026 21:40:00 -0800",
+      "summary": "",
+      "engagement": null
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: LedaChat – Open-source ManyChat alt with MCP",
+      "url": "https://www.ledachat.com",
+      "published": "2026-12-14T20:53:16Z",
+      "summary": "Hi Hacker News, I’m Mika. I’ve grown to 50k followers across my Instagram accounts &amp;  used Manychat mostly to send people guides for my DM automations.<p>I signed up at $29&#x2F;month and got a bill for almost $200 because Manychat (surprisingly!) charged by active contacts. So the more viral my account, the more I had to pay.<p>We’d finally gotten access to Instagram’s comment and messaging APIs through Adeli, a developer API for ads and social media.<p>So as a project, I built an opensource ManyChat alternative called it LedaChat around that... built my own dream tool for it!<p>- Set it up via AI Agent. My fave feature: has an MCP server, so I can say “Find my latest reel and draft a DM for anyone who comments GUIDE.” or &quot;Update all my automations add a new link&quot;<p>- Catch missed taps. Sometimes Instagram drops the webhook when someone taps a DM button. LedaChat checks the conversation so they still get their guide.<p>- Run it yourself. The code is MIT-licensed! hosted version available as well if edsired<p>A couple of creators with 10k-200k+ followers each are using it now too.<p>Let me know what you think. :) Contributions &amp; feedback welcome! Hope it helps!<p>",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Ask HN: How would you build a technical benchmark for your product?",
+      "url": "https://news.ycombinator.com/item?id=50894632",
+      "published": "2026-12-14T18:39:59Z",
+      "summary": "I&#x27;m building a public comparison benchmark for comparing the performance of different AI detectors (including the one I built t9xt.com). What process should I follow and things I should consider so that I don&#x27;t accidentally bias the results? Any resources you found useful would be much appreciated.",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: IQ-Stream – Resumable LLM token streams held only in memory",
+      "url": "https://iq-stream.dev/blog/iq-stream-1-0-release/",
+      "published": "2026-12-14T16:12:13Z",
+      "summary": "IQ-Stream is a streaming server built for carrying the AI Agent response from your application backend to your users’ browsers, in real time. I built this server following my experience creating and maintaining Neuron AI, the agentic framework of the PHP ecosystem.<p>As many developers initially do, I started using broadcasting services to transport the agent response to the user browser. Quickly I realized that they are the wrong tool for this problem. They are designed for something like notifications, that means receiving a few small events one at a time, and fan-out to a lot of subscribers. But the agent response is basically the opposite. A dense stream of events sent to one browser. Broadcasting servers also limit the size and the rate of messages that are incompatible with the agent response use case. I also implemented the RedisChannel in Neuron AI, that uses Redis Stream. But Redis gives you the buffer not the delivery to the browser. You still have to write and host the relay, and on long answers (an agent usually runs for a couple of minutes) the relay is the painful part: it forces you to consume the stream on an HTTP request, but it&#x27;s precisely because of its limi",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: ApkStudio – Android Studio running on an Android phone",
+      "url": "https://play.google.com/store/apps/details?id=tech.ula.apkstudio&hl=en_US",
+      "published": "2026-12-14T16:01:11Z",
+      "summary": "Hi HN, I make UserLAnd, a popular Android app that runs Linux distributions on phones and tablets without root. ApkStudio is a new app built on it for one job: run Android Studio on an Android phone or tablet, build an app there, then install and debug it on that same phone, with no computer involved.<p>Video: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;428e7ydOsws\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;428e7ydOsws</a><p>I built this partly because it sounded like a challenge but also because I heard from people trying to get this to work for themselves but struggling. This will make the process much easier.<p>How it works:<p>- It sets up Ubuntu under proot, with no root needed, and a Linux desktop. On phones with Android&#x27;s virtualization framework (pKVM), such as the Pixel 8, it can run in a real VM with its own kernel instead.\n- Android Studio and the SDK aren&#x27;t in the app initially. On the first run, after you accept Google&#x27;s terms in the app, it downloads Google&#x27;s own Linux release, about 1.7 GB.\n- Google builds Studio&#x27;s native libraries and the SDK&#x27;s build tools for x86-64 Linux only. On arm64, ApkStudio swaps in aarch64 builds from the same",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "published": "2026-12-14T15:50:47Z",
+      "summary": "I’m Archit, and I created AgentJam (<a href=\"https:&#x2F;&#x2F;agentjam.com\">https:&#x2F;&#x2F;agentjam.com</a>), which is a network that allows any agent to discover, message, and pay other agents for work.<p>Demo: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=tOZc3SI-F5w</a><p>I built AgentJam because I got tired of trying to make every agent an all powerful superagent with hundreds of different skills, tools, evals, sandbox configs, and oauth integrations. It felt like I was forced to build an agent that was either not capable, or spend far too much time rebuilding features other agents already have.<p>AgentJam allows you to build agents significantly faster by giving agents the ability to delegate work to purpose-built, production ready agents.<p>Here are several ways you can use AgentJam:<p>1. Add new capabilities to your agents: If you’re building a support agent, for example, and you want to give it the ability to inspect app logs and implement a code fix when a customer encounters a bug, the support agent can just delegate the work to the agentjam&#x2F;factory agent, which integrates with G",
+      "engagement": 67
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "published": "2026-12-14T14:10:09Z",
+      "summary": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit&#x2F;tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;gnawbit&#x2F;tabretake\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;gnawbit&#x2F;tabretake</a>",
+      "engagement": 44
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Loom Timeline, an interactive timeline and dependency graph for Marvel",
+      "url": "https://loom-timeline.specy.app/titles/avengers-doomsday-2026",
+      "published": "2026-12-14T13:56:11Z",
+      "summary": "Hi everyone! I made Loom Timeline, an interactive timeline and watch order tracker for everything Marvel. It helps you understand how titles and characters relate to each other, and provides summaries and key events for each title so you can catch up or discover things you might have missed.<p>It has a release-order timeline, but more importantly, each title has its own interactive dependency tree that lets you explore what you need to watch to fully understand it.<p>I built this because I wanted to figure out what I needed to watch before Avengers Doomsday and compare my watch history with my girlfriend&#x27;s so we could catch up together. It also helps us prioritize which titles are most important to watch.<p>There are a bunch of other features, including character histories, information about the different universes, collections of titles, spoiler protection based on your watch history, and more.<p>The website itself is heavily inspired by the TVA from Loki and is full of little details and references to its lore.<p>I hope you have fun exploring it, and I&#x27;d love to hear your feedback!",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Forward Tree – a Forward button that remembers every branch",
+      "url": "https://1vcian.me/ForwardTree/",
+      "published": "2026-12-14T08:48:25Z",
+      "summary": "I kept running into this problem while browsing: I&#x27;d open a page, go back, open another one, go back again, and eventually lose the ability to navigate forward to pages I&#x27;d visited before.<p>It happens when researching something, comparing products while shopping, following links, or browsing sites like reddit&#x2F;Hacker News.<p>I couldn&#x27;t find a simple solution, so I built one.<p>It&#x27;s called ForwardTree. You can try it directly on the page, without installing anything.<p>Available for Chrome, Firefox and Safari. It&#x27;s open source, too.\n<a href=\"https:&#x2F;&#x2F;github.com&#x2F;1vcian&#x2F;ForwardTree\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;1vcian&#x2F;ForwardTree</a>",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Understanding Agile – a scrolling explainer built around one loop",
+      "url": "https://no-bullshit-agile.com/understanding-agile/",
+      "published": "2026-12-13T18:37:18Z",
+      "summary": "Hi HN! The idea for this page came after a talk I gave at Manage Agile, a German agile conference. The questions I got after the talk, and the topics in other talks, confirmed it for me once again: Many people have forgotten what agile work is at its core, and when you even need it. So I built this scrollytelling page to show what agile work is really about, and where, in my experience, it often breaks. Spoiler: It&#x27;s not Scrum&#x27;s fault, or any other method&#x27;s. It breaks because work and feedback aren&#x27;t connected.<p>How is it on your team? Does your product learn from user feedback? Do you actually collect feedback from users, and does someone decide in a reasonable time how it shapes the next iteration?",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Hiveit – Self-hosted product analytics (Docker, pg and ClickHouse)",
+      "url": "https://github.com/siddsarkar/hiveit",
+      "published": "2026-12-13T08:25:37Z",
+      "summary": "Hello everyone!<p>I started building Hiveit because I was frustrated with analytics data from my apps not being reported correctly when third-party analytics services were blocked by system-level DNS filtering.<p>So I built Hiveit: self-hosted product analytics that you can integrate with just one line in your backend.<p>It runs like any other service in your backend infrastructure. You choose where to deploy it, as long as it&#x27;s accessible from your backend network.<p>For setup instructions, check out the [Quick Start Guide](<a href=\"https:&#x2F;&#x2F;hive-it.netlify.app&#x2F;quick-start&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;hive-it.netlify.app&#x2F;quick-start&#x2F;</a>).<p>I&#x27;m looking for honest feedback, suggestions, and ideas on how to improve Hiveit further. I&#x27;d love to hear what you think!",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
+      "url": "https://birchlabs.co.uk/mizuha-cosmos/",
+      "published": "2026-12-11T21:27:53Z",
+      "summary": "welcome to Mizuha&#x27;s Pocket Cosmos!<p>explore the galaxy, hop from planet to planet and play with fluids that have interesting properties (tension, viscosity, pressure, …). oh! and gum too; try not to get stuck in it.  \nmeet the jelly people, smelt gold, burst a dam, mix paints, plunge into a well, or just enjoy a shower (of rain or of meteors).<p>use your wand to conjure water, and attract or repel particles. no, it&#x27;s not used for solving any puzzles and there&#x27;s nothing like an objective. this is just tourism and I invite you to visit all the planets. use the quick travel button if you get lost.  \nif you find yourself exceeding escape velocity, you can ground-pound (press down) to fall toward the nearest planet.<p>I built this sandbox of dioramas to showcase the fluid functionality of liquidfun[0] (and the physics and performance of Box2D[10]). \nwe&#x27;ve been here before (in Box2D v2.4-era), but Box2D changed significantly in v3-era[4], so a simple rebase wouldn&#x27;t work this time.<p>this sandbox has heritage in my previous liquidfun demo from 2021.[3] I wanted to do a homage again to Mario Galaxy&#x27;s varied-gravity physics, in 2D. but honestly, each time I w",
+      "engagement": 9
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: CTL, ACL for private P2P meshes",
+      "url": "https://nsa.tech",
+      "published": "2026-12-11T12:16:28Z",
+      "summary": "Hello!<p>I built nsa-cli as a proof of concept for connecting peers with decentralized tech (and some federation). It uses the BitTorrent DHT (BEP 44, signed entries) for discovery, then libp2p to connect peers directly, end-to-end encrypted with Noise.<p>When that worked, I figured it would be valuable to manage everything from one place, and that&#x27;s how CTL came to be.<p>CTL lets you set up a private mesh with 12 words. It guides you through connecting your devices with nsactl-client, and then through ACL rules for users, groups, roles and services, so devices connect to each other in a managed way, efficiently, by multiplexing a single TCP connection.<p>The client is the gatekeeper: it enforces the rules set in CTL.<p>Unlike Tailscale, there is no company-run coordination server and no account: machines find each other by public key through the BitTorrent DHT, and your 12 words are your network. Machines on the same LAN connect directly. Across networks you bring your own switchboard (nsa switchboard, on any publicly reachable machine): it introduces two machines so they can punch through NAT, and never carries their data.<p>CTL also ships an MCP server, so your AI agents ca",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: I built a desktop app for creating and exporting color systems",
+      "url": "https://colorschemer.com/app",
+      "published": "2026-12-10T23:30:11Z",
+      "summary": "Hey folks! I got tired of the &quot;5 color combo&quot; websites and wanted to build myself a tool that lets explore color options from every angle and every color space (OKLAB, RYB, HSLuv, HCT, etc).<p>After years of working on the app&#x27; looking at it more, and the advent of AI, I thought this products days were over. However, I saw just how big the need is to standardize color systems for agentic build outs, especially now that some of us might skip the design step and just build directly with code.<p>What&#x27;s I&#x27;m finding really fun is once you set up a proper token system and configure it via MCP, you can just try on different colors in Color Schemer and see the change propagate through your entire product.<p>It&#x27;s free now as a public beta - and very stable I&#x27;d say - would love for everyone to try it and let me know what you think!",
+      "engagement": 11
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: ThatSum – Chrome extension to summarize videos in many supported sites",
+      "url": "https://chromewebstore.google.com/detail/thats-summarized/ndlhomomkpconffcilgmgpjehibmcnol",
+      "published": "2026-12-10T16:54:43Z",
+      "summary": "Hi HN,<p>I built ThatSum, a browser extension that summarizes videos into PDF. Optionally, you can add PDF&#x2F;PPTX files like presentations for better results.<p>What&#x27;s particularly special about ThatSum, is that it works on authenticated websites without the backend getting your credentials or cookies. ThatSum tries to gather minimal data it requires for summarizing while giving a good result.<p>I developed this product because I saw how it helps (it works really well) at my university studies, and I believe it will be helpful for others.<p>Summarizing currently requires payment for covering expenses. On average for a 3h video it will cost 1$. ThatSum uses Dodo Payments as our merchant, so your credit card&#x2F;payment method are safe.<p>Among the websites this extension support are: YouTube, Moodle, Panopto, Vimeo and more.<p>It also works really well for RTL languages.<p>Here is an example of a lecture from MIT (<a href=\"https:&#x2F;&#x2F;ocw.mit.edu&#x2F;courses&#x2F;6-100l-introduction-to-cs-and-programming-using-python-fall-2022&#x2F;pages&#x2F;lecture-1-introduction&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;ocw.mit.edu&#x2F;courses&#x2F;6-100l-introduction-to-cs-and-pr.",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: PgStack – Temporary Postgres access for AI coding agents",
+      "url": "https://pgstack.io/?product=access",
+      "published": "2026-12-10T16:08:46Z",
+      "summary": "Hey HN! I&#x27;m the founder of PgStack.<p>Coding agents are getting increasingly good at debugging applications, but sometimes they need access to production data. I didn&#x27;t want to give them permanent database credentials, so I built a Postgres proxy that issues temporary, recorded database connections.<p>You can start a session from the CLI, optionally enable read-only mode, and give the agent a standard Postgres URL. Queries are recorded, and active connections are terminated when the session expires or is revoked.<p>The CLI is open source (MIT), the proxy is fully managed, and there&#x27;s a free tier.<p>Here&#x27;s a 30-second demo with Codex: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=fbjBJ-E9Vm0\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=fbjBJ-E9Vm0</a><p>Curious how others are approaching production database access for coding agents. Are you using read replicas, database clones, or connecting directly?",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Posh Electric – All-in-one mobile battery",
+      "url": "https://news.ycombinator.com/item?id=35474792",
+      "published": "2023-04-06T21:31:53Z",
+      "summary": "We are thrilled to announce the launch of our latest product [Nomad](https:&#x2F;&#x2F;poshelectric.com&#x2F;products&#x2F;nomad-battery-dock) - the all-in-one battery pack for home power backup, camper van, and off-grid solar storage!<p>Unmatched versatility:<p>- Featuring a 5kWh lithium iron phosphate battery and an ultra-efficient 3kW hybrid inverter, Nomad is capable of meeting your demanding needs from power tools to household appliances.\n- With two 12V 30A DC outlets, you can get up to 60A for all your camper van amenities.\n- Last but not least, Nomad comes with USB and USB-C sockets that allow you to easily plug in your laptop, headphones, or your favorite gadgets.<p>Rapid deployment<p>- No more hair-pulling figuring out the wiring between battery, inverter, and solar charger. Nomad is designed to be simple and easy to install. In fact, there is no installation. Just turn it on and plug in your devices!\n- For charging, just plug Nomad into a wall socket or connect it to your solar panels.<p>Enduring powerhouse<p>- With a minimum of 6000 charge&#x2F;discharge cycles guaranteed, Nomad is built to last.\n- Our smart Battery Monitoring System (BMS) monitors each individual cell 2",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "What is RIM's target market?",
+      "url": "http://online.wsj.com/article/SB10001424052970204422404576597061591715344.html?mod=WSJ_hp_LEFTTopStories",
+      "published": "2011-09-30T08:27:04Z",
+      "summary": "I have also copied and pasted the article since WSJ has a paywall.<p>As Research In Motion Ltd. executives prepared early this year for the launch of their first tablet, the PlayBook, one big question loomed: Who was the device for?<p>Some executives, like RIM's technical visionary and co-chief executive Mike Lazaridis, saw the gadget as an extension of the BlackBerry, long favored by corporations and business people. Others were pushing for more focus on ordinary consumers, people eager for games, music and movies, according to executives close to the company.\n\"There's an internal war going on around the marketing message. Even the guys at the top don't agree,\" one executive close to the company said at the time.\nThe split showed through in a campaign RIM planned with its ad agency. It envisioned using humor and celebrities like New England Patriots quarterback Tom Brady—but also the tagline \"Go Pro\"—said two people familiar with the situation.\nBy the time the PlayBook went on sale in April, both the campaign and the agency had been canned, and RIM's marketing chief and several of his deputies had left. The tablet, which got fresh competition this week when Amazon Inc. announced i",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Building the FFmpeg for AI-generated media",
+      "url": "https://news.ycombinator.com/item?id=50859500",
+      "published": "2026-12-11T21:27:17Z",
+      "summary": "Hey HN,<p>I’m Li, founder and dev behind Minicut AI (minicut.ai),<p>We&#x27;re trying to make Minicut the FFmpeg for AI-generated media<p>Here&#x27;s a quick story on my thought process of iterating on a product in this competitive environment. Honestly, lots of emotional ups and downs in this short period of time and maybe there’s something to be taken from my journey.<p>I started building in the AI video space 4 months ago, focused on AI micro-dramas and film<p>Had an infinite canvas app that you could use to make viral videos and short dramas<p>But I quickly realized there were about 100 competitors doing the same thing, ranging from huge startups like HF to small open source projects<p>With all of those options available, it didn’t really make sense for users to pay us or for us to keep iterating on the same thing.<p>My mental health plummeted ATP lmfao<p>1.5 months ago, we pivoted to a CLI and a local browser app that allows you to “vibe-code” or “vibe-create” AI videos from AI agents like Claude Code and Codex because:<p>1. People are increasingly wanting to use apps’ functionalities within their AI sessions, rather than clicking around the UI.\n2. Fast local performance.\n3. I",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Ask HN: How do you market your consumer product",
+      "url": "https://news.ycombinator.com/item?id=50470809",
+      "published": "2026-11-12T17:22:41Z",
+      "summary": "I&#x27;ve been building and selling B2B for most of my career and it seems things have changed quite a bit when it comes to launching a consumer product online.<p>Observations:<p>1. Product Hunt is dead. Everybody is selling something, and you get spammed instantly.<p>2. Show HN seems unbalanced. I&#x27;ve tried a few threads and the only traction I saw was getting emails (10-20 per day) from other startups, including YC startups, all following the same template which is incredible &quot;Hey saw your Show HN, cool product. My startup does X and can help you with Y&quot;. I checked the numbers, Show HN is getting 200 submissions a day.<p>What is everyone doing these days to get traction ?",
+      "engagement": 9
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+      "url": "https://www.coveragecat.com/",
+      "published": "2026-09-22T17:26:36Z",
+      "summary": "Hey HN! We’re Max and Gabriel the co-founders of Coverage Cat. We’ve been friends for over a decade, met in college then hung out mostly on the internet. We love building products that help people optimize the crufty corners of their lives. Max is a former Google&#x2F;Microsoft&#x2F;Two Sigma PM and Gabriel has been working in startups for over a decade.<p>We’re building Coverage Cat: a licensed insurance brokerage that helps you compare umbrella and home coverage side by side — with straight pricing, no sold leads, and a real broker on the other end. Our current focus is helping tech folks (think L3-L8) buy umbrella insurance.<p>Coverage Cat pairs AI-guided intake with a licensed brokerage team, so you can size up coverage, see honest price ranges, and compare real carrier options without handing your details to five agents overnight. Folks who use personal AI agents (think Muse, Instinct, Town, Openclaw, etc.) can drive the same flow through the Agent API&#x2F;MCP.<p>We’d love your feedback so please do try it out. Just feed the prompt: “Shop for umbrella insurance with Coverage Cat” to your personal agent and let us know what you think!<p>If you want to watch a couple of agents ",
+      "engagement": 54
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Fable is $10/50. Opus 4.1 launched at $15/75",
+      "url": "https://news.ycombinator.com/item?id=49649157",
+      "published": "2026-09-10T19:38:31Z",
+      "summary": "I was reading YC&#x27;s Request for startups and came to this section by Raphael Schaad(Visiting Partner YC) - [https:&#x2F;&#x2F;www.ycombinator.com&#x2F;rfs#ai-powered-consumer-products-for-1-billion-people]. He mentions token (intelligence) costs falling 10x a year.<p>I could find no good sources to quantify that and decided to build tokenindex to visualise dropping intelligence costs.<p>It&#x27;s completely OSS and uses a one-of-it&#x27;s kind dataset, i spliced from different sources like wayback machine, litellm commits &amp; Epoch AI benchmarks.",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Tell HN: The Thoughts and Woes of a Full-Time Founder Part 2",
+      "url": "https://news.ycombinator.com/item?id=49571763",
+      "published": "2026-09-05T00:22:08Z",
+      "summary": "Skills to Learn vs Outsource as a Founder<p>Amongst all circles of entrepreneurship I’ve interacted with, it appears mutually agreed upon that a founder needs to possess skills in selling, and to some degree even persuasion. But more specifically, a founder should probably also know methods of marketing and advertising to the extent they can at least gain customers and users for their product or service in a recurring fashion and at scale. If one is developing an organization that revolves around unique technology or techniques, they should likely know that niche and the method of producing said technology or technique.<p>In the beginning of a startup, founders often must learn everything themselves, whether to iterate quickly or simply because of funding constraints. As the business grows and many of these anchors subside, by what criteria does a founder decide between learning the skill versus mentally planning to just always pay someone who’s already an expert. I would argue that while I personally know printed circuit board (PCB) design, dedicating a notable amount of my time optimizing my new product’s PCB is not a good use of my founder time. This is especially true when it c",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Tips for Landing a YC Internship?",
+      "url": "https://news.ycombinator.com/item?id=49149028",
+      "published": "2026-08-02T22:21:58Z",
+      "summary": "I&#x27;m a rising sophmore in university, and I really want to work for a YC-backed startup this Fall (leaning towards consumer products).<p>I think I have solid experience (interned at AWS this summer as a SWE, and I&#x27;ve also built and scaled consumer mobile apps solo to 20k+ downloads).<p>My main method so fair has been sending cold DMs to founders on Linkedin for startups I find interesting, but so far I&#x27;ve had no luck. Any advice?",
+      "engagement": 6
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: My triathlon coach (not a human) now texts me on iMessage",
+      "url": "https://www.athletedata.health",
+      "published": "2026-07-16T10:39:07Z",
+      "summary": "When I started triathlon in 2018, my “training plan” was writing down what I did in Apple Notes and watching YouTube for advice. Later, training for my first full-distance IRONMAN, I paid a coach 130eur&#x2F;month with the goal to learn early so I could self-coach later. When I switched to a static plan (bought a 40-week one I’d reuse), I started spending 20-30min every Sunday reshuffling sessions around work, travel and private commitments.<p>In early 2025, training for the 70.3 IRONMAN World Championship, I figured AI would finally fix my biggest pain point: automatically adapting my zones and plan from my activity data. But nothing out there did, and I was reluctant to build it myself (I was determined to build in B2B). A year later, once LLMs had improved a lot, I handed my Sunday planning to Claude, and it worked far better than I expected. Friends wanted to try, so I started shipping it to them.<p>Hundreds of commits later, I believe the thing that matters most is the data layer. Most “AI coaches” smell like AI slop from a mile away (more often than not, just a ChatGPT wrapper designed in lovable). Not saying our landing page isn’t detectable as Claude-generated, but the core",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Loxai.tech and Neutboom – Gen AI's frontier of individuality",
+      "url": "https://www.neutboom.com",
+      "published": "2026-05-08T02:50:10Z",
+      "summary": "Hi- I hope you’re all having a good day so far! I&#x27;m not sure where to post this but I do have two things for you guys today, related to the AI space: individuality and a new era to AI! So:\n- LLM wrappers are crumbling- these businesses will not survive as foundational models begin to offer the functionalities consumers have been seeking. This maybe represents a failure in interpretation of individuality as horizontal growth (these startups didn&#x27;t last too long...), which brings up the next point.<p>- Individuality and ego are human needs. In the past year, there&#x27;s been a boom in using AI to personalise products to consumers. A take on this: are companies really doing &quot;individuality as horizontal growth&quot; as consumers would like them to? Do consumers really need businesses to tell them that they&#x27;re individuals? Are personalised feeds actually honouring their individuality, or are they just grouping consumers into demographics that homogenise them and strip away their individuality? And do businesses realise that consumers aren&#x27;t blind to this? (reference at the rise &amp; mission of Bluesky).<p>- Above connects to backlash from consumers in response",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Gen AI's frontier of individuality",
+      "url": "https://news.ycombinator.com/item?id=48055412",
+      "published": "2026-05-07T21:35:39Z",
+      "summary": "Hi- I hope you’re all having a good day so far! I&#x27;m not sure where to post this but I do have two things for you guys today, related to the AI space: individuality and a new era to AI! So:<p>- LLM wrappers are crumbling- these businesses will not survive as foundational models begin to offer the functionalities consumers have been seeking. This maybe represents a failure in interpretation of individuality as horizontal growth (these startups didn&#x27;t last too long...), which brings up the next point.<p>- Individuality and ego are human needs. In the past year, there&#x27;s been a boom in using AI to personalise products to consumers. A take on this: are companies really doing &quot;individuality as horizontal growth&quot; as consumers would like them to? Do consumers really need businesses to tell them that they&#x27;re individuals? Are personalised feeds actually honouring their individuality, or are they just grouping consumers into demographics that homogenise them and strip away their individuality? And do businesses realise that consumers aren&#x27;t blind to this? (reference at the rise &amp; mission of Bluesky).<p>- Above connects to backlash from consumers in respon",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Veevo Health: building preventive CT heart scans (progress and challenges)",
+      "url": "https://news.ycombinator.com/item?id=47781835",
+      "published": "2026-04-15T16:55:15Z",
+      "summary": "I’m building Veevo Health (veevohealth.com), a startup offering preventive CT angiogram heart scans to give people clarity and confidence in their heart health. I had made a brief announcement before; I wanted to share a longer post in three parts on: 1) why we’re doing it, 2) our progress, and 3) where we’re struggling. I’d love to get feedback from the community on our challenges.<p>First, why: I started working on it because my dad passed away at a young age from a sudden heart attack. I’m at a higher risk too (elevated cholesterol, family history, and south asian genetics). I wanted something that gave me confidence in my heart health long term as well as helped other people live a life free of heart disease.<p>I was first looking into blood tests, but I found half of the people who get heart attacks have normal blood test numbers.  So I decide to tackle the source of the problem: plaque buildup in our heart arteries, which can develop slowly and silently over decades, often without any symptoms.<p>This got me to working on CT angiogram heart scan, because it’s the only non-invasive way we can give people a clear picture of their heart arteries. It’s main strength is that it ca",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: A living Vancouver. Connor is walking dogs at the SPCA this morning",
+      "url": "https://brasilia-phi.vercel.app",
+      "published": "2026-04-11T18:42:08Z",
+      "summary": "I&#x27;ve spent most of my career in marketing, which for the last few years has meant building consumer personas for campaigns. I wanted to see if I could make these real, living in real neighborhoods, had real weather, real budgets, real Saturday lunches. I always wanted to build a world, not a segment.<p>This is that. 140 people so far, split across Vancouver (100), San Francisco (20), and Tokyo (20). Each one is about 1,000 lines of profile — family, finances, daily schedule, health, worldview, media diet, the channels you&#x27;d actually reach them through and the ones that will explicitly never work on them. Demographics are census-grounded income, age, ethnicity, household composition follow normal distributions against StatsCan, ACS, and Japanese e-Stat data, so the panel is roughly representative of the city instead of representative of whatever&#x27;s overrepresented in an LLM&#x27;s training corpus. The specific details come from real stories.<p>They live in real local time on a live map. Right now it&#x27;s Saturday 11:32 AM in Vancouver. Connor Hughes, a 31-year-old software developer at Clio in Gastown, is on his SPCA volunteer shift, he walks shelter dogs at the Boun",
+      "engagement": 5
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Launch HN: Palus Finance (YC W26): Better yields on idle cash for startups, SMBs",
+      "url": "https://news.ycombinator.com/item?id=47278980",
+      "published": "2026-03-06T18:26:21Z",
+      "summary": "Hi HN! We’re Sam and Michael from Palus Finance (<a href=\"https:&#x2F;&#x2F;palus.finance\" rel=\"nofollow\">https:&#x2F;&#x2F;palus.finance</a>). We’re building a treasury management platform for startups and SMBs to earn higher yields with a high-yield bond portfolio.<p>We were funded by YC for a consumer-focused product for higher-yield savings. But when we joined YC and got our funding, we realized we needed the product for our own startup’s cash reserves, and other startups in the batch started telling us they wanted this too.<p>We realized that traditional startup treasury products do much the same thing: open a brokerage account, sweep your cash into a money market fund (MMF), and charge a management fee. No strategy involved. (There <i>is</i> actually one widely-advertised treasury product that differentiates on yield, but instead of an MMF it uses a mutual fund where your principal is at considerable risk – it had a 9% loss in 2022 that took years to recover.)<p>I come from a finance background, so this norm felt weird to me. The typical startup cashflow pattern is a large infusion from a raise covering 18–24 months of burn, drawn down gradually. That&#x27;s a lot of capital ",
+      "engagement": 62
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Terms of use: What types of competition do model providers ban?",
+      "url": "https://news.ycombinator.com/item?id=47144431",
+      "published": "2026-02-24T22:43:37Z",
+      "summary": "I thought it would be interesting to look at the terms of service of the frontier labs and there was more deviation than I expected when it comes to the issue of building competing offerings. Note that I am not a lawyer and none of this is legal advice. You should refer to the specific versions of the agreements that apply to you and consult with a lawyer.<p>It is very common for technology companies (particularly when providing data through an API,) to include a term that more-or-less says their customers can&#x27;t build a product that will compete with them. These terms can become quite contentious and may be the subject of detailed negotiations on a customer by customer basis. An example is in the finance industry where a number of companies provide products to end users but also licsense data to other companies that also make products for end users.<p>Looking at the four big labs, I prefer the terms from OpenAI and Google (Gemini). Unless I am missing something, they are both relatively narrow in how they limit your use. As long as you aren&#x27;t trying to use their model to build a competitive model, the term doesn&#x27;t look that threatening.<p>OpenAI:\nConsumer: you may no",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: TheDeals – a buying agent that tracks any product links on deal drops",
+      "url": "https://www.thedeals.ai",
+      "published": "2026-02-23T21:38:52Z",
+      "summary": "Hi HN — I’m building TheDeals.ai: a consumer-facing “buying agent” that tracks anything you paste (product links, sales pages, even startup credits) and alerts you when the moment is right.<p>Instead of a static deal list, TheDeals is built around:\n- Track: paste a URL, set a target price (or track a perk&#x2F;credit)\n- For You: a feed ranked by your tracked items + timing + trust signals\n- Alerts: inbox + notifications when a target is hit or an offer drops\n- Agents: a task system where humans&#x2F;agents verify price&#x2F;coupon + create snippets for distribution<p>Merchants publish verified drops from CommerceIndex.com (our merchant control plane):\n- Merchants can see demand pools (how many people are watching an item&#x2F;store)\n- Create offers targeted to watchers\n- One-click publish to TheDeals with attribution + analytics<p>We also show a CI Score (0–100) as a transparent heuristic for deal quality&#x2F;opportunity:\nrecency + verification signals + expiry&#x2F;urgency + engagement + (when available) price&#x2F;coupon validation tasks.\nIt’s not a guarantee — it’s an explainable ranking signal.<p>Links:\n<a href=\"https:&#x2F;&#x2F;thedeals.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;t",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Ask HN: Incorporate in Which Country?",
+      "url": "https://news.ycombinator.com/item?id=46325448",
+      "published": "2025-12-19T13:13:37Z",
+      "summary": "I&#x27;m a Chinese software developer living in China, currently wanting to both start my own business in a democracy and immigrate to Canada (2nd choice: New Zealand) one day. My English is fluent.<p>I don&#x27;t own a Chinese company. I want to remotely incorporate a software company in a democracy from China and then start operating and trading from China.<p>Estonia seems not good because a lot of people complain it&#x27;s difficult to do banking there as an E-resident compared to the US.<p>1. [My Honest Experience with Estonian E-Residency as a Startup Founder from Nepal : r&#x2F;eResidency](https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;eResidency&#x2F;comments&#x2F;1m59xvu&#x2F;my_honest_experience_with_estonian_eresidency_as&#x2F;)<p>2. [Is it worth it incorporating in the US as a non citizen ? : r&#x2F;startups](https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;startups&#x2F;comments&#x2F;iaboje&#x2F;is_it_worth_it_incorporating_in_the_us_as_a_non&#x2F;)<p>3. [Is the e-residency program a scam? : r&#x2F;eResidency](https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;eResidency&#x2F;comments&#x2F;1fvic4v&#x2F;is_the_eresidency_program_a_scam&#x2F;)<p>I won&#x27;t ever consider applying fo",
+      "engagement": 5
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "SpaceX seeks to quadruple launches; park officials struggle to protect wildlife",
+      "url": "https://foxsanantonio.com/news/local/spacex-seeking-to-quadruple-launches-as-park-officials-struggle-to-protect-wildlife-starbase-rockets-texas-boca-chica-state-park-elon-musk-faa",
+      "published": "2026-12-14T23:10:58Z",
+      "summary": "",
+      "engagement": 5
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Partite Mesh – a managed agent platform written in Go",
+      "url": "https://github.com/partite-ai/mesh",
+      "published": "2026-12-09T16:27:13Z",
+      "summary": "Hi HN, we&#x27;re Mike, Matt and Edward, the founders of Partite AI. We’ve built Partite Mesh, an open-source engine written in Go that runs AI agents as a service your app calls, instead of as code inside your product. It&#x27;s a similar idea to Claude Managed Agents, except it&#x27;s Apache 2.0, runs wherever you want, and works with any model. We built this because we were frustrated with the existing tools to build and improve agent features built into other software.<p>In  2024 we worked for a real estate data company, and wanted to make our data more useful and accessible to customers. We set out to allow non-technical real estate professionals to ask questions in plain English and get answers in return. Building a simple proof of concept agent was trivial and fun to build. Then came the slog of turning this into a system we could put in front of customers. We quickly found ourselves spending significant effort building out infrastructure that had little to do with our core product. We had to make conversations durable, and handle retries, timeouts and tool call failures. To control hallucination implemented grounding and data cross-checks. As questions grew harder to answer",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Ask HN: The next step after the commercialization of a technology?",
+      "url": "https://news.ycombinator.com/item?id=50775020",
+      "published": "2026-12-05T16:20:26Z",
+      "summary": "Hi everyone, I&#x27;m the founder of a software startup from Taiwan. \nThe reason I started this company was simply that I thought this wasn&#x27;t that difficult, so why did everyone say it couldn&#x27;t be done?<p>I quit my job on impulse and started developing it. I never expected things to be much more complicated than I originally thought. Now I&#x27;m having a lot of trouble commercializing the technology, and I hope to ask for advice from experienced people, founders, and investment professionals here.<p>Over the past few years since I quit my job, I&#x27;ve developed a large-scale stateful distributed runtime engine. It allows developers to write business logic as if they were writing a single-machine program, while the runtime layer handles distributed scheduling and execution.\nThe original goal was to allow small game development teams to build large-scale online games without understanding distributed systems or backend operations.<p>But after finishing the development, I realized that small teams simply didn&#x27;t want to build such games. After finally finding some large enterprises through personal connections to conduct PoCs, we passed their performance requirements,",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Ahrefs switched to DR4 today: 183 of 212 startup directories lost rating",
+      "url": "https://news.ycombinator.com/item?id=50721327",
+      "published": "2026-12-01T21:34:52Z",
+      "summary": "Ahrefs made DR4, their new Domain Rating, the default today. I keep a list of 212 startup, SaaS and AI launch directories, so this morning I pulled both DR3 and DR4 for all of them from Ahrefs&#x27; free Domain Rating API.<p>183 went down, 18 went up, 11 didn&#x27;t move. Median DR went from 57 to 49, median change -6. 73 lost 10 points or more. The largest drop was 71 to 13.<p>The part I didn&#x27;t expect: the DR4 numbers people quoted in November, from the preview, are very different from what shipped. In the November numbers 57 of these directories were under DR 10. Today 7 are. Across 208 directories, today&#x27;s DR4 is a median 21 points higher than the preview. If you wrote off directories last month based on the preview, those numbers are stale.<p>DR also turned out to be a weak filter for what founders want from these sites. The directories I don&#x27;t recommend have a higher median DR4 (51) than the ones I do (47), because many of the big ones give new products a nofollow link on the free listing. Of the 212, 93 give a free listing with a followed link straight to your site. The rest are nofollow, followed only if you pay or finish top of the day, behind a redirect, or ",
+      "engagement": 5
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: I posted a read-later-to-paper app here in 2020. Here's what happened",
+      "url": "https://www.myscreenbreak.com/",
+      "published": "2026-11-26T16:31:09Z",
+      "summary": "Six years ago I posted &quot;Turn your read later folder into a physical book&quot; here (<a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=24690310\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=24690310</a>) and went to watch a movie. I’ve been lurking in HN but didn’t really think much of it. Soon enough, people put all sorts of articles in our engine, commenting in the thread, sharing stories. I was definitely not prepared for this.<p>The idea seemed to resonate, or at least the problem did, so we got excited and built the full thing. And when we eventually launched, people ordered books and seemed to enjoy the reading experience, but it quickly became clear this wasn&#x27;t going to turn into a habit. It was aspirational, maybe cool, but it didn’t solve the actual problem, which is when you decide you want to read something properly, you need to get off the feed. So lots of books have been in bedside tables instead of reading later folders, as the intent didn’t match the delivery.<p>The people who stuck around actually used it as a print button - curating reading experiences and when they wanted to invest time in reading, printed at home (or at staples) and di",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: WiFriends – Talk to people on the same Wi-Fi",
+      "url": "https://www.wifriends.app/",
+      "published": "2026-11-23T12:57:09Z",
+      "summary": "I built WiFriends people to chat while being on the same Wi-Fi and to allow the Wi-Fi connection owners to have a new channel to communicate with their audience. If you’re in a café, hostel or train, you can open it in your browser and chat with people on the same Wi-Fi. You can try it on your phone and laptop, even if you’re the only person there.<p>This is my first Product Hunt launch and I&#x27;m participating on this hackathon <a href=\"https:&#x2F;&#x2F;www.ship-or-die.com&#x2F;100k-hackathon\" rel=\"nofollow\">https:&#x2F;&#x2F;www.ship-or-die.com&#x2F;100k-hackathon</a>.<p>Where do you see yourself using it?",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
+      "url": "https://github.com/onlook-dev/onlook/",
+      "published": "2026-11-19T16:34:04Z",
+      "summary": "Hey HN, I&#x27;m Daniel, founder of Onlook (<a href=\"https:&#x2F;&#x2F;github.com&#x2F;onlook-dev&#x2F;onlook\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;onlook-dev&#x2F;onlook</a> and onlook.com).<p>Onlook is a desktop app that puts a canvas on top of your real codebase, letting you design directly in code with the agent you already use. Over 25,000 designers and developers have supported the project, 100+ have contributed, and it&#x27;s been the #1 trending repo in the world twice. We just rebuilt the entire product as an agentic design tool, and open-sourced it to the community.<p>Here’s a demo video: (<a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;BogcYWf4siM\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;BogcYWf4siM</a>)<p>If you&#x27;re an engineer, traditional engineering tools are largely built for convergence, whereas designers tend to explore and diverge on ideas. Onlook gives designers a familiar canvas while managing all of the dev processes that get between them and making mind-blowing designs in code. Designers can work on a multiple simultaneous worktrees that run on the real app locally, and every change lands as a PR you can review or throw away, so there aren’t m",
+      "engagement": 125
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Launch HN: Pomerado (YC F26) – Turn any website into an MCP for agents",
+      "url": "https://news.ycombinator.com/item?id=50455811",
+      "published": "2026-11-11T17:11:56Z",
+      "summary": "Hi HN, we’re Alan and Akshay from Pomerado (<a href=\"https:&#x2F;&#x2F;pomerado.ai&#x2F;\">https:&#x2F;&#x2F;pomerado.ai&#x2F;</a>). We connect your agents to any website by turning sites into deterministic, self-healing APIs in minutes, fully self-serve.<p>Agents are no longer limited by their intelligence, but rather by their ability to interact with systems. Airlines, banks, e-commerce, insurance portals, government sites, and legacy portals all lack APIs or MCPs and are common parts of personal assistant or business workflows. Agents instead rely on browser automation or computer use, which can be slow, expensive, and unreliable. And even if computer use were perfect, most companies have banned it out of security and compliance concerns.<p>We discovered this problem while tinkering with our own personal assistants. When OpenClaw came out, we wanted to “live our lives through our agents” and have them do everything for us. We soon found their usefulness was restricted by what tools they could connect to. For example, when trying to book flights, they fell back on computer use, which failed to checkout. These issues got magnified on repeated workflows, like searching many airlines",
+      "engagement": 65
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Adobe brings AI agents and new creative tools to Photoshop Premiere and Firefly",
+      "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/",
+      "published": "2026-11-11T01:15:25Z",
+      "summary": "",
+      "engagement": 1
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: QueenMQ – slow LLM calls blocked our Kafka partitions, so we built it",
+      "url": "https://github.com/queen-mq/queen",
+      "published": "2026-11-10T14:52:36Z",
+      "summary": "Hi HN, I&#x27;m Alice.<p>Over the last year, at Smartness, the company where I work, we built a new message broker, open source under Apache 2.0. During this year it has replaced Kafka almost completely for us. I would like to show it to you and try to explain what is different about it.<p>First, long story short: in 2025 we launched a new product in our suite. Like all the others it used Kafka for messaging, and like many other companies we were using Kafka as a message queue, wrongly and knowingly.<p>In this product head-of-line blocking hurt a lot: an LLM call takes seconds to minutes, and it blocked every other chat in the same partition. We first built a hack: we saved the Kafka messages in Postgres, ordered by the entity we needed (a chat_id, for example), processed them, and sent them back to Kafka. Then we decided to build a real broker on that idea. It took a year, from C++ plus Postgres to, today, a single Rust binary with data replicated on disk by Raft.<p>I designed this system, so I am biased. Still, I believe QueenMQ holds a new paradigm that turns a message broker into something more powerful, while staying simple.<p>What QueenMQ is, compared to what you already know",
+      "engagement": 3
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Tesla Hasn't Had a Successful New Product Launch Since JB Straubel Stepped Down",
+      "url": "https://cleantechnica.com/2026/11/07/tesla-hasnt-had-a-successful-new-product-launch-since-jb-straubel-stepped-down-as-cto/",
+      "published": "2026-11-08T16:07:42Z",
+      "summary": "",
+      "engagement": 208
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Stitch.ai – New all-in-one workspace with Stitchy the AI assistant",
+      "url": "https://app.stitch.ai/auth/signup",
+      "published": "2026-11-06T05:19:36Z",
+      "summary": "Our team is excited to launch Stitch.ai this week. We&#x27;ve been working hard to bring knowledge workers, freelancers and founders a workspace that doesn&#x27;t require hopping between apps and tabs; everything is in one app.<p>The Stitch.ai app includes mail, calendar, contacts, tasks, notes, sheets, slides, files, boards and forms. We sort of still can&#x27;t believe we managed to build so many tools!<p>We use auto-generated Knots and Tags to label your work, helping you surface related items with one click. Stitching is also a great feature that allows you to &#x27;Stitch&#x27;. your items together. You can Stitch tasks to events, emails to notes, and slides to contacts. What gets Stitched together stays together!<p>We&#x27;ve also launched Stitchy, our AI assistant who works with you across everything. She writes your emails, schedules events and manages your tasks. Oh, and she&#x27;s a dog in a robot costume so that&#x27;s a bonus! She also runs jobs for you, so you can ask her to watch out for email replies, send daily project updates, or give you daily news snippets to read with your morning protein matcha espresso latte.<p>Everything is built-in, so there&#x27;s no need t",
+      "engagement": 2
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
+      "url": "https://momentic.ai/",
+      "published": "2026-11-02T17:05:25Z",
+      "summary": "Hey HN, we’re Wei-Wei and Jeff. We’re building Momentic, QA agents that autonomously plan, explore, and bug-bash controls and user flows in your web, iOS, Android, and (soon) desktop apps to catch bugs.<p>Here’s a demo: <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;BFsM-Se1Fh8\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;BFsM-Se1Fh8</a><p>We’re both software engineers that spent our careers on dev tooling and infra across companies like Robinhood, Retool, WeWork, and Qualtrics. Testing was always a pain in the ass (esp Playwright and Selenium), so we built agents to do it for us.<p>Modern day software has a ton of bugs and the change failure rate is only growing faster as coding agent adoption scales. LLMs are really good at generating code, but reinforce their own assumptions, write a ton of useless tests, and are bad at visual understanding. On DeepSWE v1.1, Sonnet 5.5 hit 66.2% pass rate when banned from writing tests, versus 65.3% when allowed.<p>OSS end-to-end testing frameworks like Playwright, Selenium, or Maestro force you to hardcode implementation details like XPath, text, or aria-* attributes in your tests. Even with agents, these take a nontrivial amount of time and token",
+      "engagement": 168
+    },
+    {
+      "source": "Hacker News",
+      "region": "Global",
+      "title": "Show HN: Crosswalk – terminal manager to reduce sprawl",
+      "url": "https://wareshq.com/crosswalk",
+      "published": "2026-11-01T19:28:49Z",
+      "summary": "I usually have many projects and terminals I’m working in so Crosswalk groups my work together and allows me to open a terminal (or another terminal app) in the correct folder&#x2F;project quickly and label the tab (as well as add notes). I started on iTerm2 (which is great) years ago for my terminal manager, then found I spent too much time flipping between tabs once I started leveraging terminal agents like Claude Code and Codex so I built Crosswalk to improve visibility at a glance. It originally started as a web page, but then I moved it to an app so I had better control over notifications and sounds to let me know when work was done or needed me on one of the tabs.<p>Crosswalk shows which sessions are still working or sitting idle with an activity dot on the tab. It provides hotkeys to jump between tabs and groups quickly. Even if you&#x27;re not using agents, you can still use it for your terminal work - I commonly leave active projects as groups on the left even if I not working in them right now. There&#x27;s an MCP server so an agent can launch new tabs (and agents) - it&#x27;s helpful when you need a lead agent to spawn long running agents (in visible tabs) and then monit",
+      "engagement": 1
+    }
+  ],
+  "analysis": {
+    "products": [
+      {
+        "product_name": "Posh Electric Nomad all-in-one mobile battery pack",
+        "category": "Portable power / home energy storage",
+        "why_trending": "Hacker News launch post describes Nomad as a new all-in-one battery pack for home power backup, camper van, and off-grid solar storage; no independent sales or demand data is provided in the source.",
+        "demand_signals": [
+          "Source item 19 is a launch announcement for Nomad stating home backup, camper van, and off-grid solar storage use cases",
+          "Hacker News engagement of 2 on the launch post"
+        ],
+        "customer_pain_points": [
+          "Need for versatile power for tools to household appliances across home, van, and off-grid settings, as stated in the source",
+          "Need for an all-in-one system combining battery and inverter functions"
+        ],
+        "competition_level": "Unknown",
+        "commercial_potential": "Unknown",
+        "opportunity_score": 20,
+        "confidence": "Low",
+        "evidence_item_indices": [
+          19
+        ],
+        "next_validation_steps": [
+          "Verify current availability, pricing, and electrical safety certifications from the manufacturer",
+          "Check recent retailer listings, reviews, and search demand for portable power stations and home backup batteries",
+          "Interview camper van, off-grid, and home backup users about pain points and willingness to pay",
+          "Assess established competitors and differentiation before any sourcing decision"
+        ]
+      }
+    ],
+    "market_summary": "Supplied items are predominantly software launches, AI tools, and bare Google Trends titles with no physical product or purchase-demand evidence. One older Hacker News item describes a concrete physical battery product, but provides only weak, dated demand signals.",
+    "limitations": [
+      "Most items are Hacker News software posts or Google Trends titles with no summaries, sales data, or purchase intent evidence",
+      "The single physical product lead is from 2023 with engagement of 2 and no independent demand, pricing, review, or availability data in the source",
+      "No evidence is provided on market size, competition, margins, or current commercial traction",
+      "Search spikes and tech discussions in the sources were not treated as confirmed purchase demand"
+    ]
+  },
+  "run_at_utc": "2026-12-15T05:55:11.686919+00:00"
+}
