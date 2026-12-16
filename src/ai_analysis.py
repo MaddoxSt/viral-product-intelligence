@@ -78,9 +78,11 @@ STRICT RULES:
 9. Use only the supplied source item indices as evidence.
 10. Opportunity scores are estimates, not measured probabilities.
 11. Do not invent customer complaints or demand signals.
-12. Return multiple distinct products when evidence supports them.
+12. Return multiple distinct physical products when evidence supports them; aim for 8-15 useful candidates per batch when the supplied evidence permits it.
 13. Do not return the same product under different names.
 14. If evidence is weak, use a low confidence score.
+15. Do not reject a real physical product merely because the article is about a launch, review, crowdfunding campaign or consumer trend.
+16. Do not count software, services or a company itself as a physical product.
 
 For every product, return:
 
@@ -344,16 +346,21 @@ def analyse_batch(batch_items, api_key, model, timeout):
             {
                 "role": "user",
                 "content": (
-                    "Analyse the following source items. Identify all "
-                    "distinct physical consumer products supported by "
-                    "the evidence. One source may mention multiple "
-                    "products. Use the exact source indices provided. "
-                    "Do not invent products or evidence.\n\n"
+                    "Analyse the following source items carefully. Extract every "
+                    "distinct, specifically identifiable physical consumer product "
+                    "supported by the article title or description. Aim for 8-15 "
+                    "candidates if the evidence supports that many. One article may "
+                    "mention multiple products. Reviews, product launches, product "
+                    "roundups and crowdfunding launches are valid evidence leads. "
+                    "Do not include software or services. Use exact source indices. "
+                    "Never invent article evidence, sales, prices or demand metrics. "
+                    "Keep each explanation concise.\n\n"
                     + json.dumps(batch_items, ensure_ascii=False)
                 ),
             },
         ],
-        "temperature": 0.2,
+        "temperature": 0.15,
+        "max_tokens": 8000,
         "response_format": {
             "type": "json_object",
         },
@@ -462,10 +469,10 @@ def analyse_items(items):
 
     model = telemetry["requested_model"]
 
-    # Default: maximum 80 source items, in batches of 40.
+    # Product-news items are collected first; analyse up to 100 per run by default.
     max_items = max(
         1,
-        safe_int(os.getenv("MAX_ITEMS_FOR_AI", "80"), 80),
+        safe_int(os.getenv("MAX_ITEMS_FOR_AI", "100"), 100),
     )
 
     batch_size = max(
