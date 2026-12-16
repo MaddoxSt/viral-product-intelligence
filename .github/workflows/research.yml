@@ -3,8 +3,9 @@ name: Viral Product Intelligence Research
 
 on:
   schedule:
-    # Every hour at minute 15 (UTC)
-    - cron: "15 * * * *"
+    # Every hour at minute 37 (UTC), avoiding the top-of-hour scheduling peak.
+    # This corresponds to 22 minutes past each hour in Nepal (NPT).
+    - cron: "37 * * * *"
 
   workflow_dispatch:
 
