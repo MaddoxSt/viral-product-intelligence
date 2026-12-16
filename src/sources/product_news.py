@@ -78,7 +78,7 @@ def fetch_feed(market_code, query):
         if not image_url:
             summary_html = entry.get("summary", "") or ""
             image_match = re.search(
-                r'<img[^>]+src=["\\']([^"\\']+)["\\']',
+                r"""<img[^>]+src=["']([^"']+)["']""",
                 summary_html,
                 flags=re.IGNORECASE,
             )
