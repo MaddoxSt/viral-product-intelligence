@@ -1,0 +1,2 @@
+run_at_utc,run_at_npt,requested_model,actual_model,provider,prompt_tokens,completion_tokens,input_tokens,output_tokens,total_tokens,cached_tokens,reasoning_tokens,cost,api_cost_usd,duration_seconds,status,http_status,response_id,finish_reason,usage_available,error
+2026-12-16T02:28:13.573030+00:00,2026-12-16T08:13:13.573030+05:45,openrouter/free,nvidia/nemotron-3.5-lightning:free,Nvidia,3162,5928,3162,5928,9090,0,5728,0.0,0.0,73.1,partial_success,200,gen-1797388053-LKA3onGsjL7l1kSGXBeG,stop,True,Batch 1 failed: AI provider returned an empty response.
