@@ -61,6 +61,32 @@ def fetch_feed(market_code, query):
         if not title or not link:
             continue
 
+        image_url = None
+        media_thumbnails = entry.get("media_thumbnail", []) or []
+        media_content = entry.get("media_content", []) or []
+        enclosures = entry.get("enclosures", []) or []
+
+        for candidate in (
+            [item.get("url") for item in media_thumbnails if isinstance(item, dict)]
+            + [item.get("url") for item in media_content if isinstance(item, dict)]
+            + [item.get("href") for item in enclosures if isinstance(item, dict)]
+        ):
+            if candidate and str(candidate).startswith(("https://", "http://")):
+                image_url = candidate
+                break
+
+        if not image_url:
+            summary_html = entry.get("summary", "") or ""
+            image_match = re.search(
+                r'<img[^>]+src=["\\']([^"\\']+)["\\']',
+                summary_html,
+                flags=re.IGNORECASE,
+            )
+            if image_match:
+                candidate = html.unescape(image_match.group(1))
+                if candidate.startswith(("https://", "http://")):
+                    image_url = candidate
+
         items.append({
             "source": "Google News Product Discovery",
             "region": region,
@@ -68,6 +94,7 @@ def fetch_feed(market_code, query):
             "url": link,
             "published": entry.get("published", ""),
             "summary": clean_text(entry.get("summary", ""), 1200),
+            "image_url": image_url,
             "search_query": query,
             "engagement": None,
         })
