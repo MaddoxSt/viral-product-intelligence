@@ -15,6 +15,7 @@ from src.storage import save_report
 from src.sources.google_trends import collect_google_trends
 from src.sources.hackernews import collect_hacker_news
 from src.sources.youtube import collect_youtube
+from src.sources.product_news import collect_product_news
 
 try:
     from src.telegram import send_telegram
@@ -51,6 +52,8 @@ def collect_all_sources():
     collector_results = {}
 
     collectors = {
+        # Product-focused coverage first so it is prioritised for AI analysis.
+        "product_news": collect_product_news,
         "google_trends": collect_google_trends,
         "hacker_news": collect_hacker_news,
         "youtube": collect_youtube,
