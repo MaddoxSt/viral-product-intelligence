@@ -1,20 +1,22 @@
 import requests
 
 QUERIES = [
-    '"I built" product',
-    '"launch" gadget OR device',
-    'consumer product startup',
-    'new product launch',
+    '"physical product" gadget',
+    '"consumer hardware" launch',
+    '"new gadget" product',
+    '"hardware product" Kickstarter',
+    '"home gadget" OR "kitchen gadget"',
 ]
 
+
 def collect_hacker_news():
-    """Use the public Algolia Hacker News Search API."""
+    """Collect additional physical-product discussions from Hacker News."""
     results = []
     for query in QUERIES:
         try:
             response = requests.get(
                 "https://hn.algolia.com/api/v1/search_by_date",
-                params={"query": query, "tags": "story", "hitsPerPage": 15},
+                params={"query": query, "tags": "story", "hitsPerPage": 20},
                 timeout=20,
                 headers={"User-Agent": "ViralProductResearchBot/1.0"}
             )
@@ -35,7 +37,7 @@ def collect_hacker_news():
                 })
         except Exception as exc:
             print(f"[Hacker News] collection failed for {query!r}: {exc}")
-    # Deduplicate by URL
+
     seen, unique = set(), []
     for item in results:
         if item["url"] not in seen:
