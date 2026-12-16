@@ -460,6 +460,23 @@ with opportunities:
                 expanded=(index == 1)
             ):
 
+                # Display the first available image from the product's cited sources.
+                product_image = None
+                evidence_indices = product.get("evidence_item_indices", [])
+
+                for evidence_index in evidence_indices:
+                    try:
+                        evidence_item = source_items[int(evidence_index)]
+                        candidate_image = evidence_item.get("image_url")
+                        if candidate_image:
+                            product_image = candidate_image
+                            break
+                    except (IndexError, ValueError, TypeError):
+                        continue
+
+                if product_image:
+                    st.image(product_image, caption=name, use_container_width=True)
+
                 a, b, c = st.columns(3)
 
                 a.metric("Opportunity score", score)
