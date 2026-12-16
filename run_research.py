@@ -12,9 +12,9 @@ from dotenv import load_dotenv
 from src.ai_analysis import analyse_items
 from src.storage import save_report
 
-from src.collectors.google_trends import collect_google_trends
-from src.collectors.hacker_news import collect_hacker_news
-from src.collectors.youtube import collect_youtube
+from src.sources.google_trends import collect_google_trends
+from src.sources.hackernews import collect_hacker_news
+from src.sources.youtube import collect_youtube
 
 try:
     from src.telegram import send_telegram
