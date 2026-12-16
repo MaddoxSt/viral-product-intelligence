@@ -379,24 +379,36 @@ def analyse_batch(batch_items, api_key, model, timeout):
         "X-Title": "Viral Product Intelligence",
     }
 
-    response = requests.post(
-        OPENROUTER_URL,
-        headers=headers,
-        json=payload,
-        timeout=timeout,
-    )
+    # Free-model routing can occasionally return an empty assistant message.
+    # Retry that specific failure once before marking the batch as failed.
+    last_error = None
+    for attempt in range(2):
+        try:
+            response = requests.post(
+                OPENROUTER_URL,
+                headers=headers,
+                json=payload,
+                timeout=timeout,
+            )
+            response.raise_for_status()
+            data = response.json()
+            choices = data.get("choices") or []
 
-    response.raise_for_status()
+            if not choices:
+                raise ValueError("OpenRouter returned no choices.")
 
-    data = response.json()
-    choices = data.get("choices") or []
-
-    if not choices:
-        raise ValueError("OpenRouter returned no choices.")
-
-    message = choices[0].get("message") or {}
-
-    result = parse_json_content(message.get("content"))
+            message = choices[0].get("message") or {}
+            result = parse_json_content(message.get("content"))
+            break
+        except ValueError as exc:
+            last_error = exc
+            if attempt == 0:
+                print("OpenRouter returned an empty/invalid response; retrying batch once.")
+                time.sleep(2)
+            else:
+                raise
+    else:
+        raise last_error or ValueError("OpenRouter analysis failed.")
 
     usage = data.get("usage") or {}
 
