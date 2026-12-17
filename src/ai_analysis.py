@@ -379,10 +379,15 @@ def analyse_batch(batch_items, api_key, model, timeout):
         "X-Title": "Viral Product Intelligence",
     }
 
-    # Free-model routing can occasionally return an empty assistant message.
-    # Retry that specific failure once before marking the batch as failed.
+    # Free-model routing can be temporarily busy. Retry transient HTTP failures
+    # with bounded backoff and honour Retry-After when supplied.
     last_error = None
-    for attempt in range(2):
+    response = None
+    data = None
+    choices = None
+    result = None
+
+    for attempt in range(4):
         try:
             response = requests.post(
                 OPENROUTER_URL,
@@ -390,6 +395,23 @@ def analyse_batch(batch_items, api_key, model, timeout):
                 json=payload,
                 timeout=timeout,
             )
+
+            if response.status_code == 429 or response.status_code >= 500:
+                if attempt < 3:
+                    retry_after = response.headers.get("Retry-After")
+                    try:
+                        wait_seconds = float(retry_after)
+                    except (TypeError, ValueError):
+                        wait_seconds = min(20, 3 * (2 ** attempt))
+                    wait_seconds = max(2, min(wait_seconds, 30))
+                    print(
+                        f"OpenRouter returned HTTP {response.status_code}; "
+                        f"retrying in {wait_seconds:.0f}s "
+                        f"(attempt {attempt + 1}/4)."
+                    )
+                    time.sleep(wait_seconds)
+                    continue
+
             response.raise_for_status()
             data = response.json()
             choices = data.get("choices") or []
@@ -400,15 +422,30 @@ def analyse_batch(batch_items, api_key, model, timeout):
             message = choices[0].get("message") or {}
             result = parse_json_content(message.get("content"))
             break
+
+        except requests.RequestException as exc:
+            last_error = exc
+            if attempt < 3:
+                wait_seconds = min(20, 3 * (2 ** attempt))
+                print(
+                    f"OpenRouter request failed; retrying in "
+                    f"{wait_seconds}s (attempt {attempt + 1}/4): {exc}"
+                )
+                time.sleep(wait_seconds)
+            else:
+                raise
         except ValueError as exc:
             last_error = exc
-            if attempt == 0:
-                print("OpenRouter returned an empty/invalid response; retrying batch once.")
-                time.sleep(2)
+            if attempt < 3:
+                print("OpenRouter returned empty/invalid JSON; retrying in 3s.")
+                time.sleep(3)
             else:
                 raise
     else:
         raise last_error or ValueError("OpenRouter analysis failed.")
+
+    if result is None:
+        raise last_error or RuntimeError("OpenRouter returned no usable analysis.")
 
     usage = data.get("usage") or {}
 
@@ -481,15 +518,15 @@ def analyse_items(items):
 
     model = telemetry["requested_model"]
 
-    # Product-news items are collected first; analyse up to 100 per run by default.
+    # Product-news items are collected first. One compact batch reduces free-tier API calls.
     max_items = max(
         1,
-        safe_int(os.getenv("MAX_ITEMS_FOR_AI", "100"), 100),
+        safe_int(os.getenv("MAX_ITEMS_FOR_AI", "50"), 100),
     )
 
     batch_size = max(
         1,
-        safe_int(os.getenv("AI_BATCH_SIZE", "40"), 40),
+        safe_int(os.getenv("AI_BATCH_SIZE", "50"), 40),
     )
 
     timeout = max(
