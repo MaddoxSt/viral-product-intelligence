@@ -101,6 +101,42 @@ def fetch_feed(market_code, query):
     return items
 
 
+def fetch_article_image(item):
+    """Try to obtain a real publisher image when the RSS feed has no thumbnail."""
+    if item.get("image_url") or not item.get("url"):
+        return item
+
+    try:
+        response = requests.get(
+            item["url"],
+            headers=HEADERS,
+            timeout=8,
+            allow_redirects=True,
+        )
+        response.raise_for_status()
+        page = response.text[:500000]
+
+        patterns = [
+            r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+            r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)["\']',
+            r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']twitter:image["\']',
+        ]
+
+        for pattern in patterns:
+            match = re.search(pattern, page, flags=re.IGNORECASE)
+            if match:
+                candidate = html.unescape(match.group(1)).strip()
+                if candidate.startswith(("https://", "http://")):
+                    item["image_url"] = candidate
+                    break
+    except Exception:
+        # Image lookup is optional; never fail the research run because of it.
+        pass
+
+    return item
+
+
 def collect_product_news():
     """Collect product-launch and consumer-goods coverage across four markets."""
     tasks = [
@@ -133,9 +169,18 @@ def collect_product_news():
             seen.add(key)
             unique.append(item)
 
+    # Publisher pages often expose an Open Graph image even when Google News RSS
+    # does not. Resolve images for a small, recent subset to keep runs lightweight.
+    image_candidates = unique[:32]
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        list(executor.map(fetch_article_image, image_candidates))
+
+    image_count = sum(1 for item in unique if item.get("image_url"))
+
     print(
         f"[Google News Product Discovery] collected {len(unique)} unique "
-        f"articles from {len(tasks) - len(failures)}/{len(tasks)} feeds"
+        f"articles from {len(tasks) - len(failures)}/{len(tasks)} feeds; "
+        f"found {image_count} article images"
     )
     if failures:
         print("[Google News Product Discovery] feed failures: " + " | ".join(failures[:8]))
