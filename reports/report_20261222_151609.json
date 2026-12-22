@@ -1,0 +1,2336 @@
+{
+    "run_at_utc": "2026-12-22T09:28:20.222060+00:00",
+    "run_at_npt": "2026-12-22T15:13:20.222060+05:45",
+    "status": "success",
+    "total_source_items": 129,
+    "collector_results": {
+        "product_news": {
+            "status": "success",
+            "items_collected": 115,
+            "duration_seconds": 3.39,
+            "error": null
+        },
+        "google_trends": {
+            "status": "success",
+            "items_collected": 40,
+            "duration_seconds": 0.79,
+            "error": null
+        },
+        "hacker_news": {
+            "status": "success",
+            "items_collected": 10,
+            "duration_seconds": 1.13,
+            "error": null
+        },
+        "youtube": {
+            "status": "success",
+            "items_collected": 0,
+            "duration_seconds": 0.0,
+            "error": null
+        }
+    },
+    "source_items": [
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Genshin Impact: How To Unlock Sorush Pet (Gadget) - IMDb",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TY0lLT3FJdGltNTRGX3JfcDJYaDRXUGdOcHFGWnhYcGtMRDBPRGhJYkp6bGhVckxPWVlNZ3RvR20zcVFpeUVrMm1ZTEFHSGQtUmc?oc=5",
+            "published": "Wed, 09 Apr 2025 14:56:36 GMT",
+            "summary": "Genshin Impact: How To Unlock Sorush Pet (Gadget) IMDb",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Genshin Impact: How To Unlock Sorush Pet (Gadget) - ScreenRant",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMUQtNjA5Sm9JeGNpeGlQakVBeTlVSlBXYTFHakVKbWpHdktlVXZIZ3dzdmVxelE0cVhldUN2U3lGemVlenQzalA3U0tkZ0tKcVdzendtWHFYWXhDX1lNVGlud3BOWjV3U3c1VmVQdGpUVGpUdkVJOFdyX3pSZ2RTYVJB?oc=5",
+            "published": "Sat, 29 Apr 2023 07:00:00 GMT",
+            "summary": "Genshin Impact: How To Unlock Sorush Pet (Gadget) ScreenRant",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Holiday gift guide—pet gadget gifts for good dogs and cats - Gadget Flow",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV05IQkU1cE1yOHVKRkRhLUpWUlFWRE56TjhuMEoxemc3eVc0alNvYVptMWNNWXppR1IwYnNpbTE1aUNaSWt2czZJWnBUa0NWc3BWdG1vSHNtYTZRcXZQZXpSeHBUYWFWNnVSa1ptTklENVhtUGRMcjVXTFRCcHpoMlZuTlJjekpKcEJiNUxGRQ?oc=5",
+            "published": "Mon, 12 Dec 2022 08:00:00 GMT",
+            "summary": "Holiday gift guide—pet gadget gifts for good dogs and cats Gadget Flow",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Genshin Impact 2024 Anniversary reward: Firstborn Firesprite pet gadget preview - Sportskeeda",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRE53WnFETUlCczd3MVRRc1A4SDcwX3ZEbktjYm1mZThWMURlT2o4UFNRdF94YVdFUTZTcVh2VGw5bi1MWmJqbGlhY2JCRU0wT0puTkh2VVZraVNEQUE4NWpGX2kwSVRoc0ZsYVo1b0o4b2FEeXJMQ1lsMzlaVHJsV2p1RjBRUXBRMVRjMm1DbV90QUFjZC1hcVY2eGp0bVY3WFhrU2cyYldBT0s3Sjh1Rm1LZmVRM0NzQVNj?oc=5",
+            "published": "Sat, 28 Sep 2024 07:00:00 GMT",
+            "summary": "Genshin Impact 2024 Anniversary reward: Firstborn Firesprite pet gadget preview Sportskeeda",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "SiliDog may be a clever Shark Tank idea, but there's one big thing missing - SheKnows",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTN3NDRubXJGWWwteTRKcDg1eVpPYmludi1ESXFDek52TDVRakpOdFg5SjBWUkhCY3dCUmpNTDc2TEpfLTFiN1hZUE9lOWJZZmdDMDJ1QUYwNFhWaTRTTWNUeWl5SGZCZUduZGhJdUxFRXN4RmVSMVZzRGc5aGJxTG5WcVpva210cW0zZ3dKaW04SEF3bmVn?oc=5",
+            "published": "Sat, 22 Oct 2016 07:00:00 GMT",
+            "summary": "SiliDog may be a clever Shark Tank idea, but there's one big thing missing SheKnows",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Meta’s New App Hides an AI Journal Inside a Virtual Pet - Gadget Review",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbHZHZDR4bDdkWU81bFNldE9MakJ5aEFkLVpUWTY5cWdYeThNWjR3WGlKcXlPM2hZY0RZQV9UbTNxQXh1ekhGOUFkWnB3WjJwTEQzVDRTQm9pdUlsV1d6b0xCN1UyQjA4UXRENXpfd3VOQ011SE8zU1dGWnU2dVdRMV9hNndfV1k3bWFj?oc=5",
+            "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+            "summary": "Meta’s New App Hides an AI Journal Inside a Virtual Pet Gadget Review",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Update: Bloomfield Hills Inventor Lands 'Shark Tank' Deal for Offbeat Pet Gadget - Deadline Detroit",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2ZXbmVGLXFKOXZXZ0NOc0pwZzlSMTh3UFZBZWFiT2F0cy1iUndacjJobldYY1VhaEFVcHFXcnk4Rzh0N09oaDJsU2hQNS1lcXgwZFZ5cXBHTHJ4UnJFbzExU3VGOW9MaXVZbkhyNmVvVGFuTEtpT1l1QmVwVHRnU2M1czd1Ry1SRnFPRldtRjVpYTBKX1FNMnFDMkl5ZkJEZnRUX0paZ0FUeUVqbmlId2ZGbTNhR28?oc=5",
+            "published": "Sun, 14 Jan 2018 08:00:00 GMT",
+            "summary": "Update: Bloomfield Hills Inventor Lands 'Shark Tank' Deal for Offbeat Pet Gadget Deadline Detroit",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "25 Genius Pet Gadgets That'll Make Other Pet Parents Jealous - Bored Panda",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02SjNTczJnYVFvdDZFY1VIeUlpYlNwVTlyQURrWkNLUFlLa0xhMW9WZ2NmZkpxVUJrTVdaemZaMDRWbW4ySEN6cWtWT2VDUlFxUzE0dGZMTQ?oc=5",
+            "published": "Sun, 02 Feb 2025 08:00:00 GMT",
+            "summary": "25 Genius Pet Gadgets That'll Make Other Pet Parents Jealous Bored Panda",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "If You’re Not On TikTok You Might Be Missing Out On These 57 Products That Make Great Gifts - BuzzFeed",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWtHTDFtZEdpc1U2QTdXenc0NGtBRGtoLUZ6NG9iV3VfSUhyajFWWnZhYnJkOExKV18wODR5WWpnNlI5NlY4YXpjYzdjOEJBRlRkal9nbk9iQ1pBWWsxTXE4WDRiRDdlV3ZqZDNTM3FoOEhzM2dEbnAxQld1RFFMQQ?oc=5",
+            "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+            "summary": "If You’re Not On TikTok You Might Be Missing Out On These 57 Products That Make Great Gifts BuzzFeed",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The Kindle Scribe Colorsoft Has Replaced My iPad (and It's 24% Off for Amazon Prime Big Deal Days) - PureWow",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82SGszTEF3VUZ6YzU2WEJTWDdkNDVxMWRackx6anl3VUt0eDlPZ1A5VnlZQkhsLTVQMF9rTEVOa2dqRVpsS0c1RXJsNFhJeG1pRnNheWNEanVmMDZQTl9WVS1tY1M1aE1MSzA0?oc=5",
+            "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+            "summary": "The Kindle Scribe Colorsoft Has Replaced My iPad (and It's 24% Off for Amazon Prime Big Deal Days) PureWow",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Viral TikTok Products Actually Worth Buying - TMZ",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LcklXdGJnWGJfdUpKeGF2djQ5UDd0STZ0ajdZZ01fUkYta3lJaWE5U3NBTEVRZ2Z3YmVGTlkwaTFGU2ZfZ1NCOHZzbVJObUJ5WVFmbDYtN2JRWmpDdk94V3hqVkhTR1pJTWtDYng0aGI?oc=5",
+            "published": "Mon, 13 Jul 2026 07:00:00 GMT",
+            "summary": "Viral TikTok Products Actually Worth Buying TMZ",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "20 “TikTok Made Me Buy It” Home Gadgets That Are Totally Worth It - Taste of Home",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UU3Y0MkVkX0VtaHluUXF5QkVRcDR2UGZqNU5PSmNoTDZmQS1KdzZHQmotTEhxb1NXVUhnNnhqN0dIS1Z0V0QwZkl5aXlLTWI2LVpCZDhKaWVaaGRTemZPN3FiektsbzRMekdKTGtB?oc=5",
+            "published": "Sat, 28 Sep 2024 07:00:00 GMT",
+            "summary": "20 “TikTok Made Me Buy It” Home Gadgets That Are Totally Worth It Taste of Home",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Experts share the hottest Christmas gifts to buy now and wrap later - New York Post",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOTJORm9LeVVfNHhnTkMxWDc4bTRibUJycnZNYWJkN2RIMlR4WWRyVWVCSU5UTFhlNGItVTdqblVXcTRxSG85SUFlMGRHY1NtTXZ1OEpJN3JTX0t3djh2TWZiWWdwOEZoYWNpS2dzSzBsY2dmNERiekh2b0tIbFUxUDVEU0dhamNXYzAwdlZUSTItRkJtcVF3?oc=5",
+            "published": "Thu, 17 Sep 2026 07:00:00 GMT",
+            "summary": "Experts share the hottest Christmas gifts to buy now and wrap later New York Post",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "TikTok Made Me Buy It: Viral Gifts Straight From Your FYP - Good Housekeeping",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUVOOHkzekkxWDRDMy1ITWc5aGM1SFJDMmoxSDNiZWhMTDQweDM3eTRHZ0hDRWM3bTNEa2oxODJsS1RHcnNla25ZMVlhMTVNd0tyNG5ic0Z6WkZWWFp2YTdrUW1WNmJYd3hpRUxUSG9GeXFQQ3gxa2dyY1Vjb0hJem9EOEk2YjRPU2xRbURDcw?oc=5",
+            "published": "Tue, 16 Dec 2025 08:00:00 GMT",
+            "summary": "TikTok Made Me Buy It: Viral Gifts Straight From Your FYP Good Housekeeping",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Dyson's Latest Viral Product Makes Mopping Your Floor Quick and Painless - House Beautiful",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQTM2WHNCc0lkajZOM2ZmakZ1QkpVa1R2WjRubnVQQUk4OWhZeUhFU2R0d1R3NTZXOGRsY0NfQ2REQUlKTXdsOFNvNERBNS1XeWJwazllRkl5QXBjQVo4WFdHOThIOWhEUDF1aDhqbDlXV3JsNC11b2tqc1dHSlZHLWh4QlZMVV9PSVVtNHRxYVZjQmFnc05pLUpiR0otUQ?oc=5",
+            "published": "Tue, 10 Dec 2024 08:00:00 GMT",
+            "summary": "Dyson's Latest Viral Product Makes Mopping Your Floor Quick and Painless House Beautiful",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Last Day To Get These \"TikTok Made Me Buy It\" Home Items With Amazon Prime Day Discounts - Refinery29",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtcV8yWVZfMy1SWUtFN05nRENhNEM4eDVoR01aR052S2xaNDlsbW0waVcxUjFTSzlwYWF6Zkt1MmxOcVI5ekZJMWJNSUxibjRjOEJsNWRPMDdlakNtNkdmMUlDT1JaWm94UmRQU3R4eENuNFE3?oc=5",
+            "published": "Wed, 13 Jul 2022 07:00:00 GMT",
+            "summary": "Last Day To Get These \"TikTok Made Me Buy It\" Home Items With Amazon Prime Day Discounts Refinery29",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Wearable Medical Devices Market Size | Forecast Report [2034] - Fortune Business Insights",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEhNbHB6ekJLbUlYbkNoRmlIZmtwMjZNRU1QMGFXYVd0NVNZYVFRcHpmcWM3RmJ0WUZoeDNiZzNOMkFXcHJoLTVnYXRSYzU3Z2hkNVNZRUVCT296M01leVo4c0RBQWYtYVNjMUlCWWw2NWZoMDFzcXR1WWt2TGN1STcwcFNvN1RzY0RwcEVScTRMd2tTMkx2UWpzOA?oc=5",
+            "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+            "summary": "Wearable Medical Devices Market Size | Forecast Report [2034] Fortune Business Insights",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Report: Apple plans to launch AI-powered wearable pin device as soon as 2027 - Ars Technica",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0pGc1RoYW1yQXNEUW9qRGJ6VllhNjBoN3VTQ205cHhuV0RUQklaSDFUS2RQUXo0RUg1OExTR1dHTnFFYlBYelcxY2lDVmFoYkVGSUg5UUVXOGZHVXp5WHRjSm9DbHZHOVltWmRhT1d1QUxkY3FYRGw5MnZNeVgwLWE1WWxQU2ZjNDhjVUNuZjhFbHBKQjhZVXNlcmZUb2s3TFRPajdQSEc3LXJFUGh0V3ZWQm0?oc=5",
+            "published": "Thu, 22 Jan 2026 08:00:00 GMT",
+            "summary": "Report: Apple plans to launch AI-powered wearable pin device as soon as 2027 Ars Technica",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple to launch AI-juiced AirPods and sunglasses, going head-to-head with Meta - New York Post",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2FPVzBFbzRIdkhXeTRzRFlXWl9rbWx0XzdvaTZQUi1mdkw2R3VOOGIzVlNYaTFzdGJKZW0wbzQxSy1yLVdPNkItUGdVek5tUWg5bVdQU0pzakpNN0xfbmdmaEF0UVBUOWRiVi13TmNXelFxVEdjdU5GNEFhM2pNbEx2TWhNWm9uQ3lSWXI3TktQT1I3b19nV2psYk5uSVRrbWRiY1kxcXJVTVNKRzFhaGxSckk0c1RB?oc=5",
+            "published": "Tue, 16 Jun 2026 07:00:00 GMT",
+            "summary": "Apple to launch AI-juiced AirPods and sunglasses, going head-to-head with Meta New York Post",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Deepinder Goyal unveils Temple, calls it ‘humanity’s last personal device’; AI wearable to ship in 2027 - The Economic Times",
+            "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOblNkakRkRTRLaVJQdE9lTzRTLVVpQmR3dDl1a05nOW5lOUxRLURURnctakhnRzNrc05zaHNTWElzSGNxRGVYR01SaklrcjkyaDJSV2Y0Y2l5UENhdWNsZ2hUMnBGemJNSjdwbW1Ua29pSU9RcG9NcVFzRUpSY2RhMEpaMHZJM0VPcUdWd3hTU3ZVZTZ4MUE4N1h3Y2RLa2dmekdZX3RUWUladkJJajhsUXIzY0RWSldJajFhZmxub29CUXpCMk9zTGxYS2cyVnNDWUJxV3JpOV8xaXlFb0JjUkx0X3lKUjQ1cmViSzQ4MWN2aGtBRS1PNFo4N3BJQTUxUEo2SlQ2X280Yk55cmgwQlFHbS0zQdIBmwJBVV95cUxPbUJkVXlDNExSaFNCMVZxZmZzbVJSRkQwYUJlWGlFRjBxc3doYy1fXzNEU1dVQjNCazN1MWNIRHBKVWVnQ0kxVWpYczkycU5WbkotVW91VmdsM2FpS0Fsam8tQ1FsSlZRQWdzLTBscnptTkZTbnVxa0dXRUo5WWVSQnBaM1pmVm91WF9ma1Nya3Y3VGZyNTJJY2Y3MXMxUTVoNm9rTnp4V1V6RlRKWlVVNFFmVWs0OUJCRUduLXdEa185a1QwWUc2RGE1Vi1XZ1hMd3V6V2xtOHlpeW1wUWU4UDdta1pycE9aNGo3RGZhSkhxT2tvUlB0b2ZLWW9Lc2NyZmV6VkxzQXdpRXFUSzlsdHN0NFRjbHVzOU1z?oc=5",
+            "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+            "summary": "Deepinder Goyal unveils Temple, calls it ‘humanity’s last personal device’; AI wearable to ship in 2027 The Economic Times",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Sharp enters wearables with health watch and smart ring debut - Nation Thailand",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdHJfdm11M3dSSDFXQzdYTmk4czFWdVB2Uk5XWnRFek5UZG1ucFprUzBib2N0SFBfNm5IdGZOaURWdDBoNkh0aEtrWlY1YlBvRHZPZWZLYmNjemg3di1z?oc=5",
+            "published": "Tue, 16 Jun 2026 07:00:00 GMT",
+            "summary": "Sharp enters wearables with health watch and smart ring debut Nation Thailand",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Garmin’s Whoop rival could launch soon — here’s what we know - The Independent",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkxTUF9GaTVZQm9BckpBTU1QM1lDcGJ4a1JNNl9zOS05NXQ2dEg5dHE4YU5jLUszQmNRMkw2Ujk3LVpHQzFhR2V0TWNaYVhIeG1YZl9qZ1dfMXJhMTVHRFgtTXV5MUgwelctU3h6UGFsUkJIOUJKczBqSGZ6dG90aEJZSl9mdENkcHJ5NTREMmxxTTJQelUwb2Y1dFM?oc=5",
+            "published": "Wed, 13 May 2026 07:00:00 GMT",
+            "summary": "Garmin’s Whoop rival could launch soon — here’s what we know The Independent",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Virility Medical Launches in2 Smart Wearable Device in the United States, Bringing New FDA-Cleared Healthcare Technology to US Consumers - FinancialContent",
+            "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPTUJxcXNjdGRJdzh4UVJ2a0xRb0NYbXY3MG9KRWxGMlQxLVVZeXk2X2UzNFFZaThleTd4QndWWUNBNmpsbnRyTWFLbjdSTzAzUnVMM1J5NVZ6d0tTejV5RDlPOEJ6VFdfNV93Q1JJOHNiOEtHOVUwYk9VWGVESlV4b1NDSVZnSzFhcWdlN0NreHU5Z216a3E3OXpJbm56Y0Z6dVc0X29ZcG9pTFNteDBkZ2oxRVNicUtGTzJRZ0JqNGFudDJ1M1cwZm5JM1Z2NzNMSFVVUm9uT1hlOVRadDNITl9mUHJCNmhkR2xVaXg4cEttYmk2UXZXSGZWRl9oUS13T1FzVUFRWnc5aFllLWVpVWNBTGotemp4T1R6YWlFc3B1d2kx?oc=5",
+            "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+            "summary": "Virility Medical Launches in2 Smart Wearable Device in the United States, Bringing New FDA-Cleared Healthcare Technology to US Consumers FinancialContent",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The Melbourne doctor who built a $660m health AI company just launched hardware - Forbes Australia",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0szejY4WWZzU21USUV4c01tT1EzdEhMQzhKcUR1RjNTaTFsbjdQb0JvM3RkSmZVblBpR0FGRVNvZWh1eV9HM0toMFpqYzJTdkVOc0lvWXhDUTR5TWRkTzR2TzhMRkFDelY0OTU2S1hlUjVzeXprX3lsb1R6VGI3VlZ6LW9COF8tZ01kZno3bGh3c2NKVDdwcUdFNXVTQU53OXZDQllkQjlfX2lkMFEyaDFUR01kdw?oc=5",
+            "published": "Tue, 24 Mar 2026 07:00:00 GMT",
+            "summary": "The Melbourne doctor who built a $660m health AI company just launched hardware Forbes Australia",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple might launch as many as 5 Product(Red) gadgets on December 1 - Mashable",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Bc09GN2VLbkFndnNXMFdpdFA1YmRkZUxpOThEaHVqMFg5U19PQ1U4dkUtMEpPQlhjS0N2R0pSMUFPNTBxU0lhbVRkbGUtUEU0REJVRVpR?oc=5",
+            "published": "Wed, 25 Nov 2026 10:29:52 GMT",
+            "summary": "Apple might launch as many as 5 Product(Red) gadgets on December 1 Mashable",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "5 Cool New Gadgets That Just Launched (Or Are Coming Soon) - SlashGear",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1VLbXA1a1psQnNUOVhzMGt4NG9nMjdpenhNdEVNWTAzSEpCeGhQT0k2WFhzb041VEtjVFZsQW5JUDhraGdmbF9tbTc1a2l2TUx6SjlXMHR1MGg0bHpTY3BvSHJNcVBCZ2NzMUczQkFnTWxwYnZST19TOU1YZjZUSHpFdXVQNzJRdWlvMzZWRHY?oc=5",
+            "published": "Sun, 11 Oct 2026 07:00:00 GMT",
+            "summary": "5 Cool New Gadgets That Just Launched (Or Are Coming Soon) SlashGear",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "These Gadgets Were Hyped As The Next Big Thing — But The Skepticism Was Justified - BGR",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GeGRxZ1ZER1JuNm45M0ZTakNIY204V3BIZ09YSGV6YS1ZWkJwWldfOUp0ZUlwcFNKSEVHRHhON1NhZ3h6c214anVvNW1wSWgyRW5sY2JocmNQTHJPYkRicVhpSnE?oc=5",
+            "published": "Tue, 29 Sep 2026 07:00:00 GMT",
+            "summary": "These Gadgets Were Hyped As The Next Big Thing — But The Skepticism Was Justified BGR",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Nothing’s first AI device will have no screen — and launches in December - Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcDZYMkFkaGoxbXVEVnp3Q3k3bDlPN0RndFRxTFBabFdLUlZDNnJVQXlfT2w0ZjZnZ2Q3OUw5c3NVbTFJMkszakRfc1ZvTlV6aUVzUlQyRXhzSl9SRy1YN0Y2bThpQ3BKV1RPSUhtaUJKR09fdjNaU2pLanF3SmxNd050TVctUmxnT2dIY1lGRHhDSExGTmtFdjJIWm9DY181eDAtemlNaG1LY3hrYUtYQUxYYUF2Zw?oc=5",
+            "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+            "summary": "Nothing’s first AI device will have no screen — and launches in December Notebookcheck",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Tim Cook is stepping down as CEO of Apple: Here's a look at his 15-year legacy, from new products and services to China expansion - TechCrunch",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQelJRLWtla2ttRVJfUTNCdTd5cWlZcUE5c1ZYSnpDVURnOWF2OHZfbjBKTVJacDFKZm12YkZldGdGR2YtbUNGT0ZUTDdob25fVXk4eGZTZUQ5M1pDVzNYOEVOQ2RsZEhiWjIzNzdydG9mUms2TEM2NkltaE04NFZhWHR2V0hDa2FyVkswWHdTQ0FUZjE2b1VpUGppcW5hb1ZoUWVPZm5SQnFZUGNj?oc=5",
+            "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+            "summary": "Tim Cook is stepping down as CEO of Apple: Here's a look at his 15-year legacy, from new products and services to China expansion TechCrunch",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple May Launch Seven Products Before Year-End. Here’s What to Expect. - Gadget Review",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckEtaHlmeEJqWnJsLXlwMkxTbjgwamdvTG8yU24xYjhVYlhINDBmUG1qOTVSMmRkeVdiY1lndWVjZkhYT2JLemRhX2lvRHRGd0FiMEVvLTcwdVI0WVpEZWVIWndSS2RYaGx0V0JsYjVIMnpONGZ0TFhTUVNIS2ZCMEIwNG1ZX3k0TlAxcFBSdnllWVVULWo1SWpOZHdEQQ?oc=5",
+            "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+            "summary": "Apple May Launch Seven Products Before Year-End. Here’s What to Expect. Gadget Review",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "OpenAI's new gadget leak reveals as ChatGPT creator vies to disrupt market –$400 price, shape, other key specs: Report - Livemint",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQkZfZVp4NmJkeW1tSjdvcGFRWjRkZG5PcUh2eFNMUG1uMjBOQjNRLUliYlkxZVBpaGF5R0Z3ZG4tNWtsTE4tTHVWeHJzNDJYMDRHQ2lHcklRZzN2YklJQ29wRUZQZWNxc19YU3R1TVZWcVdBOHdVM3FUbDRMT3d2Z2E3YkZjWXB2Y25aT1lQOVhXZ21Demw3RGg0YzF3Mzk3c21vTEp4WjF0VHpHNW5lTU9kVlhEVWdCVXE1a1NuMTZIbkZSakhYM2xzcTZsbmJHWk5NSVdLZlNRNTNCVUdtZVlWRVpSaTZaSnZqMUhBZDFYZ2pFVmlQeDNvSGbSAYICQVVfeXFMT3ZLT2JSaW1Fd2tJUEJZdE93TFlkVXhmeWNEUUlMdnBQLVV0d3RjMC02eEU1al9zeFVyOTh0LW40cXgzby13MHI5SFc1ZXV5RVFwZm5uMHhDVmFYNzd0Y1kyc0ZnSG9FRWxMZEN2bl9kXzdneFlqblEzSF9qTUVZSlNtNkt0WlVfOTU1UTdkai1uVHhUeklPRWoxZ214dk5PYUk5R1RsRTNSU2p1X1ZsQ3JXTWsxSGIydURLZkNOdDlpUHdEWmV4Qm54bTZJcS1LaWp3X2hLMVBGbGxBRldwR2tOSFdCNDhzY3ZoeGYxSHNCeXdfU25feW9wVjl5MlhTRGJn?oc=5",
+            "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+            "summary": "OpenAI's new gadget leak reveals as ChatGPT creator vies to disrupt market –$400 price, shape, other key specs: Report Livemint",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Nothing Opens Community Review Program for Its Upcoming Product Launch - Beebom Gadgets",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFlTQUpGMThocXRib1l6NEJsbDVoZGlmWXBrdEVNRmEzM3hvdmxfU2I2ejlmaDZfLTM5cVpUcGtkVzFPSkNsdjBCY3BjeFhKQkdNMTJqdUp6UWhYWm80cDVtdE9fTXFibGNsdElnMFJwMnRHWERNZHJheEpYWG5taFFKbHl2YWppcWRGSEdHUXRSd1czWHRnd3ctdG5mbk0?oc=5",
+            "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+            "summary": "Nothing Opens Community Review Program for Its Upcoming Product Launch Beebom Gadgets",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple smart home event: Everything expected Tuesday - Mashable",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EaUJaMXRSemQ5REpraVJsUUJNTzM5bGE0SmhfV3cyTk5YMkdIRDZBMDFwM3ZNZFltMU9GbXVtX05aM3ZjaXhFVWlJelJEUFZETndJbkR5dm5haHJHTEJWcERSd0IxNWZYSnQtMHJNZTRZT1kzUmNJUk9n?oc=5",
+            "published": "Fri, 09 Oct 2026 07:00:00 GMT",
+            "summary": "Apple smart home event: Everything expected Tuesday Mashable",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "This cordless kitchen gadget makes freezer organization super easy - USA Today",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZTVzMWt6WkFqMzF3clZMaVdvSl9aaXp0cTNPYVpja2ZxTjF6djlTTDdWM1FzSVZTUEJpbGM5ZkliQjlOcmtaUm5JUHp6WXVVUm9WSkkwR2Q4RmtpaktIMFpmVlFmSm5TamxGd2Z4OG5wWlNBbENSNDVhWXlMTHYteHBnUVNGaWZSMHpqVUxfMUM3N3hTUkx0dE9NMUljRFVCaVY5cWs4ZGlTdUJoRDdoR0xleFI0U3B5cXV3bE9aT1dZdjdD?oc=5",
+            "published": "Thu, 01 Oct 2026 07:00:00 GMT",
+            "summary": "This cordless kitchen gadget makes freezer organization super easy USA Today",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Ninja's new 5-in-1 kitchen gadget could be the only appliance you'll ever need - T3",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVW5Gd2JTOXdsVnRaZEY4bXk0U191eno5UmlRTU9XaG4waUFFSWI0NDZPRVRzT2NiblphMFlTQ1BHTDR2WXFDSUtYcEJJamF5MENxNVZPb1k0b19pdGJTaU1rWmFGd0pzVEpNT2JqSHZZLVhTUXhBOEsweFNCdFVOMWNzTVpUanVEaHN2UHNXSmtFczN3OWdtc2xNRUl3aE1YQU5wSDh2NVlHYUZaZ0pzU1VfMHZiQQ?oc=5",
+            "published": "Mon, 05 Oct 2026 07:00:00 GMT",
+            "summary": "Ninja's new 5-in-1 kitchen gadget could be the only appliance you'll ever need T3",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The clever new home gadget that could help households save more on energy bills - NationalWorld",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORmFNMElmRkh4aXE5NzBLTXhiNzdWWjhOeDh4VE85b0pqZDRScENwVXJpTkFDd0JBdHZKS2NleTdFel9VdGRySkFfOFg1UnQxT1BRampRZ0RzS3liZlVlaVRDVFVyZVJmV2FzYzhKbExEYUJERjBiamUtX01wMk1NaDB6Z0ljR2N2V3N0bFRWa3c1UU5lblNPcjNWR3FINXlpc2xMTVF4cDdVRTdtZFpXbmQ3RQ?oc=5",
+            "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+            "summary": "The clever new home gadget that could help households save more on energy bills NationalWorld",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Caraway’s Kitchen Gadget Set Is a Foodie’s Dream - bestproducts.com",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXdKV2dLZmFUSjd6WVdKYVpuMXU4UngxbVR4ZTRYNDZzSHlIbk9PYjNMWkctVE9aQW5FSzN6NzlrU3pYNWpvYWJmZmhJelR2VHpQWG9nemtMWVA3Tm5OTWZzb2RtWDc1RmJrbUQ4VUxXYmQ2OEE5Sm0yMUN1SVpjZ3dBZFRfYmFjUnFVaUFSRS1BR0F4YkhodHl3M2ZTYjA0REFTbHl1SWJVRDJsUWc?oc=5",
+            "published": "Wed, 28 Feb 2024 08:00:00 GMT",
+            "summary": "Caraway’s Kitchen Gadget Set Is a Foodie’s Dream bestproducts.com",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Russell Hobbs launches £160 kitchen gadget that could save shoppers nearly £200 for Christmas cooking - ERT",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVy1sSm5uMzF1QmRQUUJiZUJVYjBOUzdRRGsyODZxNVhJNmEyR0Iyb2RIUFpkVVdvWnctaklrTW1ONndIRVJEbFF5bVVyWlVYellvdFpKNXlUNHRkLWJ5enpzV3RESXZLNVFUNVdUb0d1aVJEZEJJcnhOWFFRbnphOS1lay11WEh3eEdyakxZeTZBaHRZOTgtWGFqM3J5QQ?oc=5",
+            "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+            "summary": "Russell Hobbs launches £160 kitchen gadget that could save shoppers nearly £200 for Christmas cooking ERT",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Trying to waste less food? This new kitchen gadget is $50 off now - USA Today",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaVZUUm5QLTF1Q1pwVGRkYzVNYkY5dmNSVEtNWjVvQmdDeV80bVBIVlBneG5DbDRKVG5hUG9kS05mUHRHUWZTY3RGSFNCNHBkN3otbm9FZnhjVTE3cHNHZzVqT21mQkhlb2h3M05XSkwwNUY5engtbTVCWlpIZml0WmN4djBGTHFfZy13U3RLa09oWmRIbHJ1MElGaEpZMW5mVTJ0U2RGX1hZdDlNX2E3UkZGWGFiM0oyMnFHaQ?oc=5",
+            "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+            "summary": "Trying to waste less food? This new kitchen gadget is $50 off now USA Today",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Xiaomi smart kitchen gadget with app-based controls launching soon - Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLW96dTRpRnc1Y1hDaUFJWmNiVDdGYzFKbGpiaXE4OWV4TnpDTURWMGZoc0ZodHlGMUN2VXFEcFB5NHFUek5ocEVsZVczYmdBX3NqYlFMWXlVVl9EcmlLWVdpYXBQOEtib3QteGdZTUFiVHJLVXMwNDU0R3Rmd2dOTjUwdW90ZHZlZnZNVHVYQnZXZFM2aTR5dENMVVVRVzBYREFHVUJHVmVEUlU2LV9z?oc=5",
+            "published": "Mon, 22 Jan 2024 08:00:00 GMT",
+            "summary": "Xiaomi smart kitchen gadget with app-based controls launching soon Notebookcheck",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Shopping for a new hair tool or beauty gadget this Cyber Monday? I've found 11 great deals that'll take your beauty routine up a notch - Tom's Guide",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdWNjV2hVSWJKdXJEWVBNWDRaRDNnQ0hxaFZnSHJSOXVDUlpmNHBjbEc1bE5WSlI3T2VaVTZhdk54UHdLb3RwcFp6a3N1TXBENTdfZ0E3T09KOFNMSlFJOXdsRjhBMktOYk05eWVFdGU0N3FKOGdSSTM5VFhGSDg3QktFVXlyakFrdU5SUUFvX1ZWRzVpMzc1Z3Y3ZXBDel9MZXFtekNINV9GSlZrUGJ6RFhTS0NMTVhMeFJhdEgtQXltamhjSVA5dHpTeE4zbVUzUUFtWUhSR3Q2SnFNOVd0Q1lieVNOUEw3NzhnR1RQUUJoc25WcG9iNUQ0ZU9MZDA?oc=5",
+            "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+            "summary": "Shopping for a new hair tool or beauty gadget this Cyber Monday? I've found 11 great deals that'll take your beauty routine up a notch Tom's Guide",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The best beauty tech to buy in 2026, from microcurrent wands to at-home lasers - Harper's BAZAAR",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaURCaUIzWlVjbEwxQU8xX01xUFBDZXhRQ3l6TWhScDVxMTZlZm13QmJsMUtZaTVlWGpsbWV3d1Z2WnVaZ002eTBxSTExM05DallIQmRsRmxIQ0NjWkVGSFlNVXdQZGJxdTEwT2ZiX2JBWFdzWWwzcGV6TVZnWUZQamdSRUJFcnM?oc=5",
+            "published": "Mon, 27 Apr 2026 07:00:00 GMT",
+            "summary": "The best beauty tech to buy in 2026, from microcurrent wands to at-home lasers Harper's BAZAAR",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "This new beauty gadget is poised to be the hottest gift of the year (and we totally see why) - AOL.com",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2J1eXhNWFNqOTZFbmhsOTBpS2ViQ19fLVEtR0F4Qmg2LTVqZmVfTUVMTUFDSUZWekJldjFhOWhXZzFTUVhqSXRoTm1jNjVDbEZBUm1iSWVyOFppbVVFUlhpUGhIY1o3Z0FXZmlja3lpMUI1bEpXSUM0Z3dvSTFlX0FMbnN0bUYyOGtBOVA3VWhfUVh5ZVluMldSYTlCeGk4Uk1UbURTOHNCdXk0eXk2bzBsb1RGY1cySHV1eXlMSm9WSkNqbFBROHhjR2NFUHM?oc=5",
+            "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+            "summary": "This new beauty gadget is poised to be the hottest gift of the year (and we totally see why) AOL.com",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Summer snacks will last longer if you use one beauty gadget - Daily Express",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkxSeUw0b1Rudy1GNlowV2JrOEx6MGtQeXVnQWs0NVFMVlE3RHJKUmJVVXBEc0Frb0dvVURrRFBRcjFNOW1QeEd5LU5icEtvUGtRd1ZRVXp4S00zamlIWjcydThVM0pJa2JKMmJGVG5kaHdKSkdGcFdTaUdkazZHQ3RKVDRZb3fSAYwBQVVfeXFMT3NVb1c0dEk5aVcxUTNvQnRZazdlc0ZWdXhVdERwd2ZNUDQwc3RUTXZGYTVOejF1a2hOWVItanlLUmNZOWlocGZFR2FmQXczMkpXOU10akczYjd0TVJKTl9TaExXUjVYNzdVR2o2LTE2VDJ4Wi1nWXUyTUxvT3dUM3I4RUVmcU5Qa0U2QVE?oc=5",
+            "published": "Thu, 28 May 2026 07:00:00 GMT",
+            "summary": "Summer snacks will last longer if you use one beauty gadget Daily Express",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Early Black Friday beauty gadget deals see shoppers save on LED face masks and more - The Mirror",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV2trWGNNcHlBS3B1ZkdQcmN3YVZIckluczd2Si00NURHTXFNMkdDX3pWMGNuVERuRFVVWHVsS25VVzZMbkdWVHZWbGtmYlJNWEZWZC1qOVlqd0FDamVFcGFDb3JpVW80b2tVV21XbFRJb1pwTjZoaVM4R09xYWFmRFJSbmlHUnJwUVoySmE0RE1XWFdRS2fSAZsBQVVfeXFMUGJiS1hjTlJjWl94Mno5cWhxNm14MkdQV3d3TDYya2NaVkNUXy16NkVFQS1jNHhjbDVFZ2x3dHR1aHdoVG5JelpCU2UzeHI3OGtLVWVYNnBTMnBYOWRUdUlhNkNwNjdTdHpUS182MGJzeDk3NGNHUEVzVjBMalk4MF9iOV94VE1MOHVzX2Q2SE0tZDVsejZCV1UwZlU?oc=5",
+            "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+            "summary": "Early Black Friday beauty gadget deals see shoppers save on LED face masks and more The Mirror",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "I used the Shark FacialPro Glow for six weeks and my skin is clearer, but is this beauty gadget right for you? - Stuff",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3FyQ3YzUWZ0Q2FkWGhoMENPTHdEVEVsVTM0RXpfNVZYaFc4SEMwbmhQeHRtTndlT1hXbmpKbGgtTHlsWGZzRmdGYWt3TkU5c1J2NVJGWEt1djRZR0dDa1RYYXVTSFVNUi1qT1hiRUFFWlVlcEg3dmc1MzdsdHZoRkVoelVFdWxFNFlqc3dDZEQ2cTJiZjBKczhfOA?oc=5",
+            "published": "Thu, 22 Jan 2026 08:00:00 GMT",
+            "summary": "I used the Shark FacialPro Glow for six weeks and my skin is clearer, but is this beauty gadget right for you? Stuff",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Is This New Beauty Tool Like Facetune IRL? - Entertainment Tonight",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSTQ5ZXg2WVZJQWZIa1JzOTRHVjExdkNIbkpWckN3cjIzblIyWmpYb1FXNG1TdGw1MHctMGhOYjlyTVh4UE1Ccmhka3ZtaGVNcWVGR3NLTS12ZFhVUjhDTGtrRW9RcVJjMHFVc244WWRhaV9mVmdUdDZZcmpkMTByMXhEUXlZWFloUkRtV1M3ODI0VmtuR3Q0UkhzMzFQdkxZNEE?oc=5",
+            "published": "Fri, 03 Sep 2021 07:00:00 GMT",
+            "summary": "Is This New Beauty Tool Like Facetune IRL? Entertainment Tonight",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "TikTok viral Medicube beauty gadget slashed by more than £100 on Amazon - NationalWorld",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWRObnBPN2MzNFNIYnJXMGRrMHEtVXJKWWphdDhJc1ZtM25lb090TXhnQ0dsX3R2WUpPMUpicmFEdXVpQlNuZklwYy1JVFZIZjc4aGIwZ0p6ZllHT25wX1RGazRHWGViWXQtZWdscTBuRkR1Q2VLVS1KdHFCQ3pfNnZrakJHUXQyYzU1dVBZYmVuY2lUclN5S1dMa1UwNVdvWkthcFNaTlhFYkh1SGZKMWU0SWhyVUVSVHZ2MGJ3?oc=5",
+            "published": "Mon, 18 May 2026 07:00:00 GMT",
+            "summary": "TikTok viral Medicube beauty gadget slashed by more than £100 on Amazon NationalWorld",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "We've Seen What's Next in Outdoor Gear—Here's What Has Us Excited - Outside Magazine",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRDhuZTNLYkFIb1VDeV9KVFRTZ21ZamcxTXRzNEpoSVFlVWlDQXVOVEx6U3lxT0Nxbk9lZ3BqdmJKUUt3Y0k1MHc0cHQtemhYa25lRWMxWENKUUV2Mno4clAzSHYzMEJuN1RRN2dSZ1daMUJnWFppcGRrZlhxSzBnNkl1c1g3QUhJYjVxOQ?oc=5",
+            "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+            "summary": "We've Seen What's Next in Outdoor Gear—Here's What Has Us Excited Outside Magazine",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Outdoor Gear Trends and Innovations We Saw at the Outdoor Market Alliance Summer 2026 Show - Treeline Review",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LMGsxWkxQWlM0bGkxck9ycEp2QUtiQnJQQ09wWS0yMlE0b255cXdKY1B6a1lEWUo1NUp3ZHc1YmthQW4tR3JubVA5VE55LWVReFdGcjdhZ1lQeVduNHdDSFpXZnAxSHkzem5JT3ZBUjBYZ0FqejY2QmlHMA?oc=5",
+            "published": "Wed, 29 Jul 2026 07:00:00 GMT",
+            "summary": "Outdoor Gear Trends and Innovations We Saw at the Outdoor Market Alliance Summer 2026 Show Treeline Review",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "New Camping Gear for 2026 - Better Trail",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GTnBoUDh4dEhJMGhrY2EzMDdtZWZpcWlHNzFqd2ptME4zdmFIR3FoY3ZRd3RLakZLNlMybGtPd1RXUXZZT3RxemVVOHJ0emducS0yY193OExkNW5kbngzWTFJVDA1NUo3Tl9rdHNPTQ?oc=5",
+            "published": "Wed, 25 Mar 2026 07:00:00 GMT",
+            "summary": "New Camping Gear for 2026 Better Trail",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Patagonia now sells its Worn Wear collection of refurbished gear right alongside new products - Popular Science",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVDgwYllBeHVuSHozZUNCcEVUNnlINFJXNmNOQ1E5bHg1THp3VnVXaGh2X3BnQTVHa1M4LWJEcUZtNUJUR0VJN045WEJWc2hHTk5NSmEyS0FzbnVqOEl5b1VHVjdFbVdwb3dkMVFuT2xhTnNs?oc=5",
+            "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+            "summary": "Patagonia now sells its Worn Wear collection of refurbished gear right alongside new products Popular Science",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The Best Lanterns of 2026 - GearLab",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rdVVmRUpnSzZPLVNJaW9vekZ4WXZSRXc0THhZdGtEcm1aeWtPRDFkRXB6ZUliZDlUVUp2TldPcWtmSE0zQ3g4d3dCNERYcjhtTlJSSHhZbDdfd3ROYlV0NFptdHZWd2ZzSXp1T2MxemxiQ2twNjUzOQ?oc=5",
+            "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+            "summary": "The Best Lanterns of 2026 GearLab",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Inside Decathlon's Repairability Index for outdoor gear - Suston Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNWpUT3RQQmwyU3pEei1SdDZBMnNxMkI5cEFKaWRzR3B3aTJOQWJiTnBpV3h4YkZnaDMwRVQwVFZ1d3hWMnB0SWtsNWk1Z01KN0wwNm9RaF9wUWl1YjRlTmtGZ2pCRVQtSzdXdXd4OHB0NUF0emx6TklMVmZxMWRuMVZYbWJPTUh4QWc?oc=5",
+            "published": "Wed, 07 Oct 2026 13:59:44 GMT",
+            "summary": "Inside Decathlon's Repairability Index for outdoor gear Suston Magazine",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Patagonia’s Best New Jackets, Bags and Outdoor Gear of 2026 (So Far) - Gear Patrol",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tZFlzYkQ1M0J0cTBsSTZzT05EeGY3MlpqR3NWYzk0MEZ1Z1gzZWEwSFJjams1ODhfWk92NWFNdUQwSVpoOVFlZXlsbi03WG80ei1JNDQwbjBERUVBSkJ1U3YxVmJlUGpQRGM4MzZGVUNuOHM?oc=5",
+            "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+            "summary": "Patagonia’s Best New Jackets, Bags and Outdoor Gear of 2026 (So Far) Gear Patrol",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The 4 Best Gear Items Launching This Year - Outside Magazine",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBldjhSYTRvMllrdFFKbjQzV0piaHJ1MVNUS3RYblNubEV5QXlvMkRlQTFyY3lGRmxiNENoYkEyRk9fOHVSY3A1M2FmcmlWOFJNSGMwbE9DbWVpckdXSXpDOVM1QWFOWjVkOWtiRDZHcTlpOE1ZUzNSYnBqbkRDZw?oc=5",
+            "published": "Thu, 19 Mar 2026 07:00:00 GMT",
+            "summary": "The 4 Best Gear Items Launching This Year Outside Magazine",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J - samsung.com",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemFBbFFTcnppbXEwQU1mbGsyVWRGSVNaakE4SUdUV1VraFJySnpnanZLd2l2ZXRRUjlUQjNxMXViUS1zbkJSUVNwRXNjSmdiblpsaFAtNlBSaFNtaFRNZUJ2eVRLclJfWTRaRVg1YUhkblMtYXJCc3YtRDRVTDdaTXRZTnFaNUhKcXJYUWhlUzJGaHdLTTk1a052Wk45SnMtU1BDOC1ZTUQ0MHM2VURodA?oc=5",
+            "published": "Mon, 21 Dec 2026 23:00:00 GMT",
+            "summary": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J samsung.com",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Nothing may have seven new phones planned for 2027, and the first one is no longer a big mystery - PhoneArena",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMlRweFJfYjZDSlpBVTRHM092Um9hdGk2bFRSYm04WWR3VlpJUmJxUExrdC0yNEdoQ2lfdURhdEFuRzB2YXQtN3BTdzlQTTdXRkNvdlJzbmRtV2NPYndfaVhXTVI0b25PM2pJRThTTno5VGkxVS1UOTgtZnZ0MFJMRThWRDcwX1ZlVDFuMkJMNGIxalFKd2N6MFlsSnBlSXVZck1HVHhhQ01RZFU5NGRwaE53?oc=5",
+            "published": "Mon, 21 Dec 2026 17:49:23 GMT",
+            "summary": "Nothing may have seven new phones planned for 2027, and the first one is no longer a big mystery PhoneArena",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "We ranked all of Apple’s 2026 launches. What did we get wrong? - Macworld",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2NkblR0MWF4d2pDR1BtSjNfcWpQZFdwUkRnY29PX2xfMFBQd3BjaVc3UGxpRlMxRk1DRnc1RTlydFZuY0hUM1NYTlNaZ2pNRE85VGItcjUtdFRzT29HaE5RbmFvQ2tCcTBCM2VnZFVjM0s4UlZJU0o3bFdiaTVhbmlaTG8xRGM?oc=5",
+            "published": "Sat, 19 Dec 2026 11:30:34 GMT",
+            "summary": "We ranked all of Apple’s 2026 launches. What did we get wrong? Macworld",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "8 Cool New Gadgets to Keep on Your Radar - Gear Patrol",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCM1NyVXVCMXN6VG5VVEJxYlBOSEFxVDFTelQ5YWFqNk52MlRPdElNb0szc0tlWE50Q2trcmFDdkN1QTJBZWlxTDZOaG5RaEFKckJaUnJrYVhYRXFRQWlwQkJSY2hJM214cmtPMEhiYTE1OHc?oc=5",
+            "published": "Sun, 20 Dec 2026 13:00:00 GMT",
+            "summary": "8 Cool New Gadgets to Keep on Your Radar Gear Patrol",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Samsung's next TV era is gonna shake things up and I might know how - Pocket-lint",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oSU54MndIeUZDMUVuYkN0SkdkZlhXN1pYUDhPeXZCanhNczhiWFpLUkQxWUZrOTZRSVRPazBSSlFVaDM0ZUdSa3FlemYydnViS3RKU2NnX2hrNlZWbktYaEFrNl9KelVzcExmWV9ucUFQTVdmS1E?oc=5",
+            "published": "Mon, 21 Dec 2026 16:24:31 GMT",
+            "summary": "Samsung's next TV era is gonna shake things up and I might know how Pocket-lint",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "CES 2027: What to expect from the world's biggest tech expo? - Android Authority",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kZGk5TzkzMEpIdTNEZm50THZvLXdka25hUW9nS1ptNzBWNHBWaXlPOVI0V1ljWVhFMUowVUJMMC14V1BydnNfVFNOUmU0ZW5OVUFZaGZMa3c5QjlId1dKNGR2YThxVGE0OEE0MUlzNHJGZkk?oc=5",
+            "published": "Mon, 21 Dec 2026 11:59:00 GMT",
+            "summary": "CES 2027: What to expect from the world's biggest tech expo? Android Authority",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "A new version of the square-ish MindOne Pro phone is getting 5G and a faster processor. - The Verge",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS19vbHhFQUtyT0d3SVVFRVVnTGM0TnZyNkUzRUtqbmhHX3ZxMmRXSk5DdkthcUZYd01oTFl3cHpFWlIweDZCWjVTNXpXbzFEV2ZpVlpCSUpPSlJPVUFNNHBJMUJCZWNFcXJzREJqdU5KOVhiNUNMblI3OGZGUEFXeXZaa0JkclFySW5Zb3JhMV9nZW90MVZtX3NhcjNBU0RjUU9UWWlYOVdHdTQ2QlBRZHBfdENLZnpfeTBGNEhRcWI5dw?oc=5",
+            "published": "Mon, 21 Dec 2026 14:38:00 GMT",
+            "summary": "A new version of the square-ish MindOne Pro phone is getting 5G and a faster processor. The Verge",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux - Gizmochina",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZG5tcUJIdlBldlo0Z0NmekJWN24tR2swT0xzdEhlQVR6WjAwcExzYWVaUmZMU1lzOGxNeXpQZ19DLVplMUstU0ZLSXByVnpHX29rWEVhNUVfT01OYkVEd3RjNlVCOXRZQXBBTHRyaTRydGkxa2pYUzFkSFVFdlU2clB4UWhSa3BFT25NVGNCWWEzdUg4NjhnNmhjS3dwVUZ6YTRFSQ?oc=5",
+            "published": "Tue, 22 Dec 2026 04:17:22 GMT",
+            "summary": "Violet Phone launches for $99 with VioletOS, not Android or Linux Gizmochina",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "10 Best Crowdfunding Sites and Platforms in 2027 - Shopify",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOHlrdC15WlJOSFRWWVBaUTJhMkJkbm9NTVBvV0R5NjlKRTd4dnJaMkFxbFZkR0IyMEhBaDc5a0NHMEpYNEpzTFJ2SWJLc3lTN3d2T1BkR21VYVk?oc=5",
+            "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+            "summary": "10 Best Crowdfunding Sites and Platforms in 2027 Shopify",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Genspark launches SecondBrain VoicePad desktop gadget on Kickstarter - WFTV",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaGdxX3duSy1QajZ0bkR0WTlfSE9IR1l3ckQ2U085Y2toNE9LX3JLdWh6aUJ4cEl4YzBCcDVXSkNlZk9GSi1ZSmMzM3FkX1RzMmNIM2NhR3p0M2tadGtrdlByUUN1d21Jd0FmbUFrUUNOVV83OWozc0xET2FxUXJQOXFqLWJRaE5fX0hLdkw0YWxNSHdtWWstd0xDc2NBMXFtdGtiUjNCMktYeGdDX3MxR3ViYVk0Y1FRQ0luTlpIcU82ME3SAdcBQVVfeXFMT0gyUGttalRsTi03WnRUUm9DZEJzSldONUtfTzR2TFczZTFWYklTQ1hzOXpPUGd0dVRVR3pWNHJoQ3ktUEo2MjhIdWxUYTNQN21rQW1zM0M1bEIwUUtzOWRtblBwWkZMaHBDcDJKNjFWVlhWNlF5VmpKcDJNUFZIR2RfOTdxN0pFSmRtd2ZQLUJudEdYaHRmZlhmd01JNHZVdlIwYXRmOUowdFF5M282WTMzQ1hJdFhiUjhpWGo5ZWhSWTVDVWUxSlNGakZOaUV2RURsdlVxdFE?oc=5",
+            "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+            "summary": "Genspark launches SecondBrain VoicePad desktop gadget on Kickstarter WFTV",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "AI Screwdriver Identifies Bits via Camera in Kickstarter Launch - The Tech Buzz",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZk1DaFZfM1g4UmpISzRJR2FiZjFCbkx3bGp2MXhMbDV5bDlFMWVSTkU4a1MxTWZpazhiSXZ2NEQtaVE5eEY4bXdZRzdWeklNTm5PWlNnT1htSmw5c0hHaVBqSXBxTEtiUE9NRWcyWmR6M2c5cWtMSjdMU3FpQlMwLUZYTkVUYlNDeDZXdWpBS0x6aUlMWW1IbDdRbGo?oc=5",
+            "published": "Fri, 30 Oct 2026 15:03:42 GMT",
+            "summary": "AI Screwdriver Identifies Bits via Camera in Kickstarter Launch The Tech Buzz",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Genspark Launches SecondBrain VoicePad, a Customizable AI Voice Gadget for Desks - Fossbytes",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVm5lZ3RmTjJPYkNTX0lDVnRqc0MyR0FsOHMzV3hzTkhiTmoxZlNzOE45LVJDQ2IzMzMtQjBpM1Q4VkR1SlRzUVY4SXpCdDFjazR2VWExSkV2ZmRsRmdwV1l5enJ5aHpVN2VMejEtUXpYTHBLWEFaVmROQ3Y5REVyLVNlTXJSbDRw?oc=5",
+            "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+            "summary": "Genspark Launches SecondBrain VoicePad, a Customizable AI Voice Gadget for Desks Fossbytes",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Genspark’s SecondBrain VoicePad Wants to Be Your AI Desk Remote - Gadget Review",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUVrRUtGWHVNRlJ0b0ZKZXQwR0w5SWk5ZUp0NlBsWDVVQmRnalRLY3B4ZnFPaE9tZG9NNWR3dTY5dnBtMk1lUlFRcW45X1NOS0FvTTFzRElNX2VQYk5IS19FQzhHdUZTZmx5QVdscHJ0S2Fzd2ItbEg1N1VXXzJKMkhWcTJ5RTM1UUJtaWxudTVYUDJPb3c?oc=5",
+            "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+            "summary": "Genspark’s SecondBrain VoicePad Wants to Be Your AI Desk Remote Gadget Review",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Minimal Phone 2 raises $1.6M on Kickstarter betting on physical keyboards - Gagadget.com",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjNDYmZmay0yQU1nbFhBYmFTYmNZODdMUHNGaVM1TzJkUTBwTGdHM3VGbDB0QzlIV0hMbXd3OHcybUtQRmJIUlB6U1A1WVhTX0VVR0hISnJUc3VwMXRFX01OWUg0THpDYWhXdTFIOUxHaXFzdHZWOXVpYkU4WXRJRTk2WEtXUUtWOVl0RTc4WWE0dExqUThONk9XOHNELV9tYzNVRHR30gGrAUFVX3lxTFBSWWxrNzIxc25xV3RHQzk2aDZjMHRyTGp1d2I5c2FFRi0xb0RoZGhrRW5JWUFPelBHcFFWbFlLUUFBeGNUcmZXUXFIRjh4NENxODNsMWpsWFJoQThpdEdGSDdpTzRkYXZBMWt5RjhiajJ4TWh2U0NvVXdNVTZQM3laamJVZGEzcGphSFlvczBSQy1kRGE1N3VGbkdGRXNVcnI4N29xSEZuOWM4RQ?oc=5",
+            "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+            "summary": "Minimal Phone 2 raises $1.6M on Kickstarter betting on physical keyboards Gagadget.com",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "10 Gadgets Everyone’s Quietly Buying in 2026 - The Gadgeteer",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWVoM3BIejdhM2FKR1VsSldsVGNDZXNweWNvWGNQSnQ4MmJ1WXlIeVZ4d0Nsa3RaanliNlA2Qk9PaE9UcmJMNFN3X1ZkU3lKeE5DaDBlTUxwSmZkOWM2di1sdW1tM2FpSnN3WldyVVFuc3FOUDUwZU5NclFWUXl0dUpKMk9KMlpk?oc=5",
+            "published": "Wed, 08 Apr 2026 07:00:00 GMT",
+            "summary": "10 Gadgets Everyone’s Quietly Buying in 2026 The Gadgeteer",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "5 Cool Credit Card-Shaped Gadgets That Can Fit In Your Wallet - BGR",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBteHJVZWdmQnJBQ3lBV3h1Nnh4Yy02V1pjMEpPdHBHU2EyQl8zNmJZVTdFR0pVYjFENjdDcTRTbzRjU1JIalNxWjdYQy1UV0FacW40TXNCWnB3OGNtYkVUSGZEQWljc29pVHN6YXI5ZnFWQVZYMW1qS1dBQXZqQms?oc=5",
+            "published": "Mon, 18 May 2026 07:00:00 GMT",
+            "summary": "5 Cool Credit Card-Shaped Gadgets That Can Fit In Your Wallet BGR",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "GEYOTO Launches C260, a 3.64-Pound Portable Power Station Designed for Life on the Move - Morningstar",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1RfR3d1UFhkeWtEZldsRDlPeURyaHZaVWZvQTlNS1BDcmZvd1V2dHpvejVpZThZcjk3Wm51anEzRHU0UGxVZTN2MXlHbXIwWWU5dU5mbDI5UElLTlA5NzIwSWNvTHNJTm5xZ000d2k3QzQ2WTY4MWlfdGx2MDVVaE12V0Q4WVR2eGdGVHVxbzd6ZWFBWFRSRDE4YWk0UzlaWEh1WW1pMGRudjJFbWEyVXNhRkNvZTl0OTBlRG0zVlJhWW4wT1VWZnotUDJsVjlBaE9lRUtUUGVlekR2ZGlr?oc=5",
+            "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+            "summary": "GEYOTO Launches C260, a 3.64-Pound Portable Power Station Designed for Life on the Move Morningstar",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Jackery Launches Explorer 100D Portable Power Station. Maximum Capability For Carryon Compatibility - CleanTechnica",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3llTFgtNVRfcTBaSmpfNlJMVEJzUUZzTmFKa3RyUndLS3ZsLWUwVmQ0Vm9mYUQxMWk0Wnp0QklPelJGUTVNR2dEMHpwc3FNRW9ueXBlZVpuNE1DVUZLSU9jbEZxeFpCU29PRlJGTU03Ul9MdVBTSlVVbi0ydkFvTGluLUtwZXdFRXlReFFncjI5WnhjMUE?oc=5",
+            "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+            "summary": "Jackery Launches Explorer 100D Portable Power Station. Maximum Capability For Carryon Compatibility CleanTechnica",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "BLUETTI Apex 200 Arrives: A Versatile 2.5kWh Solar Generator for RVs, Whole-Home Energy Independence and More - aap.com.au",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tSTNVXzhidUF0UVNIRWxkNVNVNURlMHVoSHVNN2V5TFk2T0JkSmRfMHdFUmxFeW9naUpFN0FHUjdkOW85YzlrcGNOSm1vaHEwMVRBS2tXT0xrS01jeEl5M3FKQQ?oc=5",
+            "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+            "summary": "BLUETTI Apex 200 Arrives: A Versatile 2.5kWh Solar Generator for RVs, Whole-Home Energy Independence and More aap.com.au",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Anker unveils world’s ‘longest-lasting’ 5kWh portable power station, here’s how to save $1,799 - 9to5Toys",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMS1UY0lFaHM0Ql8wdW5lSjJtdy1sNkhWekR0M3loazh4TFhDR1dQQmJxWm40MkNHeFF6NmlNaXV4V0U3cmFPYXlZTGFqa0VtZTRRemRhemxFVzRaZFJHT1VadXJxQU9KTTBveWdRaV9NMVI2WUdqOFpsYVEzeGtnemh2Z3RUQlJfbFRzV2VyYzBvbVFD?oc=5",
+            "published": "Fri, 09 Oct 2026 07:00:00 GMT",
+            "summary": "Anker unveils world’s ‘longest-lasting’ 5kWh portable power station, here’s how to save $1,799 9to5Toys",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Patriot Power Convoy Combines RV Charging and Home Backup in One Portable Generator - AndroidGuys",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0UxaFdURFc5THFYY2Y2WEtHOV9LSG1wOXlKdTM5R3JtRm9RWGE0V1JBdERFdm1IUk5BME5CY0pxbHBhNkVkNzV3bUV2ZG81UVdYa3NqN1BqSndWdDdaM0JYUWhMWnFnenEyRURrUE9BT0F2YUhkc1VJeEtpb2ViUmdlSU5mZlJENWtGU1ZLbUQzT0RZWEJFQUxDRDlrMnNXVGJYOU14ZFpqTkxXZWJjdXRhbw?oc=5",
+            "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+            "summary": "Patriot Power Convoy Combines RV Charging and Home Backup in One Portable Generator AndroidGuys",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Bluetti just launched the Apex 200 portable power station and it's on sale for over $350 off - Mashable",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aNGZlajk4dk91UEQwMTNhTTZoRm14ckpHdDl1VXIyQXhPWmtOeDdOSllPU25Ga1JyUlRza2FSaW1xd2hOQ3BYN0U1c2ZzbXdpRXZ0bXg2c2RJeVNfTENJWWlNN3pydw?oc=5",
+            "published": "Thu, 05 Nov 2026 02:03:18 GMT",
+            "summary": "Bluetti just launched the Apex 200 portable power station and it's on sale for over $350 off Mashable",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Bluetti Apex 200 Arrives: A versatile 2.5kWh solar generator for RVs, whole-home energy independence - Renew Economy",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZlFKV1Z4UVFUTkdPdEZkaGZUdTdDQ1hockZ5ME1jZ0ZvdHFrVjUxdHFmUThscVlrR1RDMjJzU3l2T3VORlFObkxtSU1MWENlOGx0cno2Zy1oQnE5bHRTSGZfSGk1UVkzMUJZVVItZThSd2NrMUNYajY0Y0xrc0lnNU5XOWh2a0p2a21JdmpPZmUzZk1GM0FQbEREdlZiZ3VaX0sxZ2VFM0ZjazczdHdsOTUzYkE4SnJYYllLdHlEeEN3c1Vkd0HSAcsBQVVfeXFMTjVEUVUzWGdLN0NhSl9HWkd1a3hIZHppUEk4M3llckZIeXBMb002N01MakNSQ3FHTXV2RHZzSFBJdHhjZDA2dS1FdlVJU1BVZFVPMWhZM2szV0JnTGNsQ3FaTDA4c3FnVzc0NkhtdDNxa25DTmJBaVF2MmtvTEFpR2g2QmNqRnN4TjhCOXN1WmFyMENZZHI5dXFINFZaZUJUVGIxeU9FOTc2SXhrV3lhZkRERHZrWVhRQW5oVWtYcUNmdmd4b1ZMRmJxM2M?oc=5",
+            "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+            "summary": "Bluetti Apex 200 Arrives: A versatile 2.5kWh solar generator for RVs, whole-home energy independence Renew Economy",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Anker SOLIX S2000 Portable Power Station Is Already $500 Off Just Weeks After Launch, With Up to 35-Hour Fridge Backup and 15-year Lifespan - Kotaku",
+            "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWXRrZW5tUFBfc3NrdkZmLWl0V1p2RmZMd0pYNW5NcGFIZl9XM0IyMlRlS3huOFgtQkRBTUhPdTdQQ2JsSmJQLTd4ZS1QZ0ZIWkpZQ3F6dDVfYW81ck4xRkU4dkdhRnlwcDUtYXhJQ0VxU2M0TTVReTlvWk04cF9VbU9tTkY0azJMdC12YlFoc0pqUHZmVlJ5cF94UDZZcnEwMmY0SW95RTNtWnpyanNTcDNBaExEMjZoeGxVRkRCMkF6NXpIYm8yRmIzZmd2TDhhb2lpMmh6T0VpejBTeVBXX2xKU1FBeFVvdnk0d1gwTmR5M3pNWHZSeUozOA?oc=5",
+            "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+            "summary": "Anker SOLIX S2000 Portable Power Station Is Already $500 Off Just Weeks After Launch, With Up to 35-Hour Fridge Backup and 15-year Lifespan Kotaku",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "30 TikTok-Viral Amazon Finds Our Chronically Online Editors Actually Use Every Day - Cosmopolitan",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZGVfM0tiNG9HNnJJT2t1VllET0F4c1BEcmgzdUgwODVzZ0ZHblRLQmdVaTNzZVJJZVoyQXBzVW96VEhSQVhmUmZRMWtnSjdpM2ZRa09ISVpJSnBnMy03NGJpS1dCRXFBYjk5QktMUDJGSFB6dHlWeDFTTF9SN3NFUC0yb0VidG16QVNrMFg0bXhFTlBxekUzeXF3?oc=5",
+            "published": "Tue, 15 Dec 2026 20:47:00 GMT",
+            "summary": "30 TikTok-Viral Amazon Finds Our Chronically Online Editors Actually Use Every Day Cosmopolitan",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "I’m a Former Chef Who Now Tests Kitchen Gear for My Job — These Are My 15 Favorite Amazon Finds of 2026 So Far - Food & Wine",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1BhUW42UENlODdoUWVIOVV2NHBtVkhQcnk3M01FWUdHYWpmYU5qNmhSam9oLXFCX0xzakgzTmRvWHdXSjl1bkNRcV9YMFhPaXByN3JmNEFEZDNSd0tvR2phRHBib3NaOTVfc3MzRjBXb0pzLU40bVZJdDdNLUpxV2VIVjFTN1RnRXhVQTcwdTV5dW5fbWUzRHJGUQ?oc=5",
+            "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+            "summary": "I’m a Former Chef Who Now Tests Kitchen Gear for My Job — These Are My 15 Favorite Amazon Finds of 2026 So Far Food & Wine",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "13 Space-Saving Gadgets From Amazon That’ll Help You Maximize Every Square Inch - Real Simple",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRV9UeVA4bkhSVnJwaTNwZFFpWUttZnBjNGNJd1htNHFBcGowaGZDQktIQ1Zta0d5dVlUM0J6d1NKSUpfcHZ1VGwya0lId1BDMmRrTXZiSWV2eVAwWGF6dkw5U2I0WGptVjNGbE5JbEZmNFdEMjdzODBXa3M0Tkh5akVlZVRpWWhoUEdLdTN0LVk?oc=5",
+            "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+            "summary": "13 Space-Saving Gadgets From Amazon That’ll Help You Maximize Every Square Inch Real Simple",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "20 Amazon products our readers loved buying in April - CNN",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaS10VjVVRXUtTHdSd2lWNEM4S1l0Z09LRV9FN1M3TERGemRQV1k4X2lnNnFYMHgwdkVTYTFkM3pTYXNURlF3NldVZ0xDLU9oa0plZDNjTUJleGowaW1CaDNxTE9JVHMxUzhuZ1lZU21qSk5WWFk5Zml1SF83Tzd4Qw?oc=5",
+            "published": "Mon, 04 May 2026 07:00:00 GMT",
+            "summary": "20 Amazon products our readers loved buying in April CNN",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "44 Weirdest Amazon Finds That Are Oddly Brilliant - Good Housekeeping",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1NzMUFpd3R3OHVmSWI0LUhySXNmTzk5clVFWVlFVkZpYU1sNzlvQ1E2ZElBVG1tWmRNcW04QXlVWkpZSU1aWTRwS01peVNTTTYwZmQ3aC1NSWVOalVteVhrV0pBTy1Bb2cwYkNRNE5BcnE2aS1tMmRPUjNkVEhBWFZzRWpHeUp4WlNqNnlQN19fNWhkLWx4OVdKWEltQmNQSjVkTA?oc=5",
+            "published": "Tue, 01 Sep 2026 07:00:00 GMT",
+            "summary": "44 Weirdest Amazon Finds That Are Oddly Brilliant Good Housekeeping",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "The Best Amazon Kitchen Products I Tested Last Year Are Still Favorites I Use Daily - Food & Wine",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGhKRmpxM0NXcEtWOGkwRnRFNTc5dFI5d1lyS0ZwRC1yMy1YRG1ucUVFZDZTQ2dxOGZXU05BZkpYZmVBeTV4SXVQUU9Na3lOZ1dYa0FyRXVwOFByeGotQ1haM2ZjbmEzZUJUcXhpeW5PR3ZObFZRLXdISEN2ekx0aA?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "summary": "The Best Amazon Kitchen Products I Tested Last Year Are Still Favorites I Use Daily Food & Wine",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Amazon shoppers are gearing up for fall with these trending finds - USA Today",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVlsR1h2NlVlcmlONGZKaU1oS05QMGpmRzJZOUk1UVphV193S0F6NDhKOUxPUUtlSXRzYklmaTFMbXBZNU9DLW9kbXhjM2JWVEJONDJCQldkd205dk9kaVR4YzNGWk1wZEFsQk9vSk9tWkpQYTBGTDhzS2c0YlhZaTNfMVhSM3FPUHdhN0lXaEx5eGtoeTVRNmxSbjFUYXF5SF95dnREeG5pNHAzZXNtNTdUdWp1bWtmeFlkbnlB?oc=5",
+            "published": "Sun, 30 Aug 2026 07:00:00 GMT",
+            "summary": "Amazon shoppers are gearing up for fall with these trending finds USA Today",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "15 expert-approved deals in the Amazon Prime Day sale - you can save big - HELLO!",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HYmpiZXU1dlUzc3QxZ3IwQ2s4bGVrNzAtcUFZNHhoQjdrekhQQ2xJVkJQTTJ5VldUTHUybGZnR0pxWkNIU0RvOGNaQjB1dEFzSU9zSFVJcUczRUFNdmxwNlAyVnA5NzFONTRSQ2Rwdy1KcFJuR0FTbmFPaTJZZw?oc=5",
+            "published": "Tue, 23 Jun 2026 07:00:00 GMT",
+            "summary": "15 expert-approved deals in the Amazon Prime Day sale - you can save big HELLO!",
+            "image_url": null,
+            "search_query": "\"Amazon finds\" trending products gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "TikTok gift ideas: Trending gifts that are going viral - Mashable",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zdlAyNzFYamZGaDd6M1FkTUpxMEFTSGVsMWZ3MWEtVTdwOUZibTZ2MHU0OTBtanJIczNGcmdMaVZhZVNRNDVNbXpTQmJwd0NF?oc=5",
+            "published": "Mon, 15 Sep 2025 07:00:00 GMT",
+            "summary": "TikTok gift ideas: Trending gifts that are going viral Mashable",
+            "image_url": null,
+            "search_query": "\"viral product\" OR \"TikTok made me buy it\" gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple (AAPL.US) ramps up AI robotics efforts - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVjdCeHRXb09WT3Z4OEhIdDlDM0hadnV0Q1lCMWh5NnBWZmJ1STNVNWhYMXlWZXVqM3BpdkZqdkMwM3pucEpFOFVGSU5oY0E5ZFpyYXhxb2dra3V0LXl5a3UxaFdhV2I1eXY1a3k1bmZCa0FKcGl1bDdsS1ZPczNGd3BrV2RTVk9mOXdTcWlKYlROTmhiUnpXMlp4TF8zVnhER2c?oc=5",
+            "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+            "summary": "Apple (AAPL.US) ramps up AI robotics efforts Moomoo",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple releases HomeView smart home hub with screen as showcase for Siri AI - CNBC",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jSmJ6Q0FXZkNWQWUtZi0zOWVVNkVvWW5TeFNiX255bTdUNHRhbzV3aGdpTFhCci1LM203TWRCcTk3SmthT1VuUmJKemVXNGZnTzlRY1Y5VmlYQVpnbjRETTFzT1NPWGkzNlhKamFDa3VYX19GLUdWeXZn0gF_QVVfeXFMT08wdkg5bzg1V0FBc18ybEVtVlBVVlVRR01oWG5FVlBjTllGalFldkhENjdxbUIwUTdjZnZud1otYnRFYXdvTG5XY2lhM0g3WjltRWNLNHlZaHo4VXhuSUxMWV9CREdpZzIwR2VHR0x0eXNXU0tTc20zVXNqMGlFNA?oc=5",
+            "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "summary": "Apple releases HomeView smart home hub with screen as showcase for Siri AI CNBC",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple unveils new smart home devices that showcase upgraded Siri AI - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSUtPYkZiMFdGTVFibFdLcWMwT0tpYVFGTDEzTzZSNlNEcFJ6ZmJfcmR3SjVkd2tkckFnQ0JRUGpIclZsMkJ1UXdLejhUQ1dtbS1IaV9VTndzWE5JaGZPcjN1ZHZUeG1IZThkNzBWUlV5Mk9CVk5TVVJYdEZGWG9wTWE5UEtkUXNp?oc=5",
+            "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "summary": "Apple unveils new smart home devices that showcase upgraded Siri AI The Guardian",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "What to know about new Apple HomeView smart home display hub - ABC News - Breaking News, Latest News and Videos",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWkNuVklyVEc0U2wwemNIVnVQZksxZnNTMVhaYVpjS3ZwUXFUVmtLOVBjUVRib25DNHdwV19BXzlpV0hGTUZic015OXJOdUJ0aEgyNjZjaTYwbm5zMkNSa1AyYVhCTWItWnM4U084VmxZNkhpTmlwYVBtM29tdTh2ajZZTFoxN3ByRXJaQ2loNGNiWEXSAZgBQVVfeXFMUG1qMlBzNk1DVWg1SGk1Nl9NXy1BOTlzUm8zRXcwMEF0OU9KRnVTSlFjOWIwTzFFaTFrTWlMNVphcm9hR2hZZjFTSzBwSElqR3N6ajlTQUp3WGZ6TjRNYlhfY0JrYm43eDRIMG12MnRUbnNyajhZdF95MlhWaXBLclJHQ3MyMG42X2oydVpQTmVXNXZWTWE3WUU?oc=5",
+            "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+            "summary": "What to know about new Apple HomeView smart home display hub ABC News - Breaking News, Latest News and Videos",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple all but confirmed a bunch of smart home products are coming soon - PhoneArena",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXFsZ1NUSlJueWNxQ3VnYzctdEVGQzZ1UGxGYVBib2tDM0lwSVhDRWFUUGpPdWdzUENhOXdrZFQ0T2tHamZOYWtfekRiSjdkTUkta0pvckhMckdrOVdSQ2hZZVRkcGl2YTByWGMyR21pVFowU3gzVEpPOGFqd0ZGUF9TYlQ2b3dfTFRYa2ZFZEt3Z2s1VThpT2JydkFJcDRFc09mY181eWpWLVBGdEFjTA?oc=5",
+            "published": "Thu, 08 Oct 2026 07:00:00 GMT",
+            "summary": "Apple all but confirmed a bunch of smart home products are coming soon PhoneArena",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple’s smart home springs a leak – here’s everything we expect to see in September - ZDNET",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPal9CLUtnbTk1cHB4SnhQRTNYc2tLWGJTUXZ3bXVUN3hObFhvVUI2ZHZpM1lpLVFrXzV5N1M5VnVGckE0TGFGOWtTTG1zWlQyTzh0M0pTdzBGYUNKemNFWnlnSlBIRGZ0RGNvTUxoUS1kZVNZNHZuYTR3cGx5NzhiSGFoelpnazRPMGlzUGJQdXc?oc=5",
+            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+            "summary": "Apple’s smart home springs a leak – here’s everything we expect to see in September ZDNET",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple Official Smart Home Event Announcement: Debuting the First Screen-Equipped Central Control Hub with Full Siri Smart Home Device Integration - 36Kr",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91ZGkxbFU5bkFVZmVsWkd6blNoWW52Q2dubV9VXzZNUlZHZy1HUEVuaklGb3BOb0dBVDVSUm1hOUlTN1hNd3BUNldQM21obHhEZG9v?oc=5",
+            "published": "Fri, 09 Oct 2026 07:00:00 GMT",
+            "summary": "Apple Official Smart Home Event Announcement: Debuting the First Screen-Equipped Central Control Hub with Full Siri Smart Home Device Integration 36Kr",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United States",
+            "title": "Apple Launches Home Hub Product - The Information",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02cGlMQWJLOUI3bkl3Z3lwLWxDc2FhbHNSQjV4OUFlZFVoVUh3REVDS0VTSnB3cWFvOURmS1pJQ3I0Yi1wQk1aaFg5VWtRMkNNdmhUTmQxNjNvblBVd2tJenFHVWpBNURxNy1EUTVpZUdWem5vOUJhVHNRNkI?oc=5",
+            "published": "Tue, 13 Oct 2026 07:00:00 GMT",
+            "summary": "Apple Launches Home Hub Product The Information",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "New Lidl £3 gadget just like £18 B&Q version - coming out October 11 - Daily Record",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Ka2pnSTlIbWo0ZzUzamdGZ2hnajlRcmJzb2ItaktLZXM2OXlvSFc3dk1iYy1nSFcwSjNWUHF1dlNWeHh5LVo5SHBmMExvSnRjQ0k4T3JfZDdPNUFWVndNMDJ5ZTVzSDFtRnh1NVhtbXppeUxJbXh4Vi1sRdIBgAFBVV95cUxPOHFyN2lZdmVHZnhqZ1doZlhMVGR0NG4xN3kyWHVzUTlxN0pxUDdkbzJSeURkblJvcUFiMVlKclVUSVp2cmJvRXRjOXNuYWdVSDFFT0hwam00SDRoeXlibmQwaGN6VmJmZVZULUpBbC1NRmNKVVBLeTRBWTVFeVBmdQ?oc=5",
+            "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+            "summary": "New Lidl £3 gadget just like £18 B&Q version - coming out October 11 Daily Record",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "OnePlus 16 Could Finally Launch Globally – And Fans Have Been Waiting - Gadget Review",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3NOMVpJVlFObzhDMy1lOWFDVjVwdkd1SEVXRExfY09fMFVGMzFmbWU5SlN1QWljR3JYQ1pmYmQ0WmQ5eGtXM1Ffb3NQZ2dUWDV3N1BjMnRqU0piOVVpdzljNHV5Tm9ONlBWSUVMTGV2bENUQTF3MzR5RnlqUTdyaWhtRl80YUZlaS0xQ1pRUFExNmE5dDB0MWJXaGQ?oc=5",
+            "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+            "summary": "OnePlus 16 Could Finally Launch Globally – And Fans Have Been Waiting Gadget Review",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Nothing Watch 1 May Have Just Been Confirmed - Beebom Gadgets",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LNjVjNVNSYXV4Sk9TSUZIUldINUVaOTNkTlhRQTJsNzEtV1BLTFNwc1RPR0NDVVdiM1FoV3JyVHBZZjFlZW9DdHFvMGtIVHVkRnZjU1BtM2lMN0hPMWtrUUVuQ3VEaWp0RkRSeDExbjEwVDg?oc=5",
+            "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+            "summary": "Nothing Watch 1 May Have Just Been Confirmed Beebom Gadgets",
+            "image_url": null,
+            "search_query": "\"new product\" gadget launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Lidl ‘2 in 1’ £13 beauty gadget looks just like pricier £179 version in stores now - Liverpool Echo",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1paTFJZaHlBMDJLUmNsblA0Um9SdTBaODdsSUNieFdRcnB2YUQyd0R2WUpERGlEa2dTRUJkSWx0Y2FYQWtxYy03eFpoTjlQYkxJZldQLVJOWW5WWk5wcEk0ajRsLVpkTXFNeG9KUk1FQVFoMFFzOGNHMmVHYlFVWkdRRdIBiAFBVV95cUxQY2drN21xZHBFUkJsZGg3SXk5X245YldjTDFmZVVIcVJ3THQ0YVZ3bG1EZ2JfMU1ZdWdrSkNKcTFCSlVkeUlSZzVlVjI1X3BEZlhiMDJjZVlzNlFZOVZjeDU2eG5yQTMtZDZ5SW9aeVdBcU0wZVQ4MFdibUl6MWVkSzg2VFJDOVZZ?oc=5",
+            "published": "Tue, 15 Sep 2026 07:00:00 GMT",
+            "summary": "Lidl ‘2 in 1’ £13 beauty gadget looks just like pricier £179 version in stores now Liverpool Echo",
+            "image_url": null,
+            "search_query": "\"new beauty device\" OR \"beauty gadget\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Ninja shoppers race to buy £6 kitchen gadget that 'rivals ITV This Morning chefs' - Manchester Evening News",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXdXTUN3R0JueVFTZm9ZVmo4VFJ5c3RBTXo0TDdsclpoTEE1MHA5NzNZQ0RwVHJhRXo4VXdua2NWZVhqOWtxRUcwZTBvS2ZiWHdNbUM3NUpITHZuYWRwNlhDYXNDSGNuc3dxM0tFQVFneks4bE5sZU9TX1lLZ0NyQ2xxbWlTUGdrdjBmQnNaanNIX3lzTGM40gGcAUFVX3lxTFBlR0YtWWdoaVZtQ2hyZzdLZVc2RGhRd0o3QjdoMThNcHRRNHptajJmVl85MmZVM24xODdraWMwakNXdm5XaC1ldnNINHVkeFBwWHhoUjE5alc4em1lU3Y5djJVYUh4OWY4bmlWUkV4VE1hdXU2N2RfLXZ2MDJsWWM5NFByRlJsS0tkQkxobVJ1SWJiOVBTenVpa3VSQQ?oc=5",
+            "published": "Tue, 04 Aug 2026 07:00:00 GMT",
+            "summary": "Ninja shoppers race to buy £6 kitchen gadget that 'rivals ITV This Morning chefs' Manchester Evening News",
+            "image_url": null,
+            "search_query": "\"new home gadget\" OR \"kitchen gadget\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Dog owners praise 'amazing' treat-tossing pet gadget now 84% off for Black Friday to £32 - Manchester Evening News",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1J6T29zWVVnVFBFb2xOYjJOV19DODNHYlp2Q1hHODFTaVUwYjVLNVdlUHlfRk5nUDJGUlRmVDNpRjM4V29vVGFiNG03bVF6UDM3eWFGMkx3dWdHdVdzd3h5MkpsZ1NIOEdsVWh6dkItMWxNUGo5eWMybWxUcVZZdU91NGxqaXVCd2tQbXkzUjF6WXJEZmQ3MzR4OERxR03SAaQBQVVfeXFMTmhobmdVVmViZWtFd2dGVVJ3ZEZoTlZhdC1sSGh3QWZKTUhONExYdjJlaG8xenRjcU1hSWtudzNnT3hxaUh2M2xoOGZhZjF3SUwtOEVIcTVGcDEwSTF5cG5HSVREU0sxOHNWOVEtc1NaQ1dHQUc1QmYxTUYzSUx4SUdHTFp4dDB2NG00VkMzcGNJdEtoVjI0REp6MDUyRmhvenlVd1g?oc=5",
+            "published": "Sat, 29 Nov 2025 08:00:00 GMT",
+            "summary": "Dog owners praise 'amazing' treat-tossing pet gadget now 84% off for Black Friday to £32 Manchester Evening News",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Lakeside North Harbour lands 11,259 sq ft letting with insurance broker Markerstudy Broking - www.portsmouth.co.uk",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaG9YZURzbXJJZ0xiWXF4dmNWaExIRllyWUlMeXY4VGhJQ1lQR2NvQ2lOOE1KZ1l4Q19wWERQY0t2S08yUGhtUkNRUG5rVzE1SlQ2bjJrSFZTa0hBenY4ZGZVdm5RbWxzUXFzZEV2TUxHYmFBb2EyTm9ZNFMzeUFCalpjT3luV0V5MDNaR3p6dzFVSG5ZVHo4ZDQtcGw4SUt4dFc2NEV4enVFNTVwaHo5VTRoNVY0am1iVzZIUHo1bWNHdw?oc=5",
+            "published": "Tue, 18 Jan 2022 08:00:00 GMT",
+            "summary": "Lakeside North Harbour lands 11,259 sq ft letting with insurance broker Markerstudy Broking www.portsmouth.co.uk",
+            "image_url": null,
+            "search_query": "\"pet gadget\" OR \"new pet product\"",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Fujifilm compact camera with large sensor said to launch in March for $999 - Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlFIZDhHbVZEM3FPYTYxcGRDUnNiTGswWE42MVpnOFptd2J1eDhpQl9rbXN1OXBMNFU1ZnllSHNZNFk0eUxUSkFBYVZGNlRpRVU3dHFCc21FQjF6Xzh6TmtpTzZRYk1GZExQNFZpYlExbXNaNnNtS0RzbUhqSEVqdFo0M1dWQlFyS3ZiTTZjWlVZYVNoYjB6emM4RnluTlZIc2V5VTVZcF9XRWdjUDltTWhhRUtPMHZNTkE?oc=5",
+            "published": "Mon, 21 Dec 2026 22:11:00 GMT",
+            "summary": "Fujifilm compact camera with large sensor said to launch in March for $999 Notebookcheck",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Eve’s new smart thermostat is arriving soon, and it’s a must for Apple users – and there’s no subscription required - T3",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2tnMzY5aDhTOURxYTE5MGZsU09lYW1RNDNValZLcWphcFdGMnFEMF9XNXJMYVphWTRCZmkxb0ZKdXBrc1cyZW1jOERqRWx0TTlWbXppd2hUbTJOYTJUUVpzMlRxaC1rT0Z1MUY3WkUtb0ZfTTk3QV9kcUwweF91d3FIR0g4c0l1cjd0X2NrcDU1QVI1M3phbVNtTllYV1J3ZGphZm90MWVEX3RVcnJWMExMb3d5bWRfTUtzbHpyR1I0U2ZwZXpVUkhpT3BuTFB6Um56NEZXRFNmLVdGT0haV3o3VE92QQ?oc=5",
+            "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+            "summary": "Eve’s new smart thermostat is arriving soon, and it’s a must for Apple users – and there’s no subscription required T3",
+            "image_url": null,
+            "search_query": "\"consumer electronics\" new device launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Dirty shoes meet their robot match - Gadget",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15X19JdEVMT25oTVNuWFV4X3Q5d1VoV2QyWWNQVGFaVlN3QW9ranowT2hmRElhSHBuQkZadjJvd0o3MndvSDVCQktwc2ZvQdIBVkFVX3lxTE1JZlBYZ0pheUE4UjFYMDloQ0RBSlBZczNHb0lranoySE5mY1oyUnByT2FXTEsycWRrTGY3TXZQVzlkZHNqeUVjZXlFeE90Y3M3dDkwVDBR?oc=5",
+            "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+            "summary": "Dirty shoes meet their robot match Gadget",
+            "image_url": null,
+            "search_query": "Kickstarter OR crowdfunding new physical product gadget",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Three new Garmin wearables could launch in 2026 - Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUTBYMWYzR3RyYkRCMVotUlBWbURpakwyc3RQS1V3amZfb2g1U2lNQUt2b0RLWTdwRkFSTm5mSm9Jc2VfMm9tWVlHN1VkVFh3NlQ3T1RWX2h3eWV5WFMwMlBWbXdSSFA1bXJiZERmN1JoMmF0VlJ5aTdWWUI4ZzJUUkFSRldoTkZ2MWdkN0tVQ1J1QUhNVmxZ?oc=5",
+            "published": "Mon, 13 Apr 2026 07:00:00 GMT",
+            "summary": "Three new Garmin wearables could launch in 2026 Notebookcheck",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Apple Is Developing an AI-Powered Wearable Device - Built In",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zV1NSNEpUT21PVzJ5LWtvX2g2V0JpT1hIcXRYOXhVMk9mekRkYk9DOVl5dnVYZFVYWXo3c0V4WURSX0hYN1ZydGVDUHhESjJobmw3a2lTSGprdzBMUU9GUlYyMA?oc=5",
+            "published": "Fri, 23 Jan 2026 17:25:55 GMT",
+            "summary": "Apple Is Developing an AI-Powered Wearable Device Built In",
+            "image_url": null,
+            "search_query": "\"wearable device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Bluetti launches new 10 ms UPS power station with built-in LED light and display - Notebookcheck",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzhaYVp0a1dlZHhFeFh1YUl0cC0wZWViZWVNR3lLcGVhMFBWVm5hanNKQ3BJY1FSQTJTTjBENjdVSjc5X25mOU1sczY4WXc2Y3ZybGNGTjZRb0Rzdm0zS0lzM3lwSUNqZnN3VGNkQnVKMUZMWm5oVExtQkY4N2I0S2NoRzUyUHN0a3Y5dTJDYXc3ZEQ2RjIwTU0tREtDbUJkTzBuNjhWeUxWejRwTDBxZ19Yc1ZSQVBsblRxYUNzczJwa0U?oc=5",
+            "published": "Wed, 02 Sep 2026 07:00:00 GMT",
+            "summary": "Bluetti launches new 10 ms UPS power station with built-in LED light and display Notebookcheck",
+            "image_url": null,
+            "search_query": "\"portable power station\" OR \"solar generator\" launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Closing the Loop: Circularity in Outdoor Gear - Better Trail",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSQU15ajhWRTRHcXl5aU1Pb1AxLXZDT1h5dndhRVJMS2dmcmJWdE1SMDZ3OTlEMHRtM3R3MGpQeWJ3SjZzRVR4dUh0c3VwODdockY0eEsxOEZ4bVl5Qkww?oc=5",
+            "published": "Tue, 28 Apr 2026 07:00:00 GMT",
+            "summary": "Closing the Loop: Circularity in Outdoor Gear Better Trail",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Spring has Sprung: Fresh Gear to Power Your New Season Miles - thestar.co.uk",
+            "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPTXl4OUtoZ1RxTFM4ZFpWR2EtcERCR0owZGF4VXdPR1kxOFdfQzY3ZUl1X19Bc2xObkwyT1hBTUxReUxVNDdCdVlycVN3QzVtUmFjazI3Wm9EdmVmaG5rZmkyc181TGc4TlpzZG1uZUxwdUtNNjY3aE5tNmVRRllabEVZWTltR2NQemFzUFQ4S1F3YzVxdGlCc3JDV3cwNU5ldDhzSGtEUDJ5ak85NjQ5T013UHR2Sm11aFNzdlB0RVRaeWNNaTU1d1p4cXBhRFVnTU9NalBRaWctTlJucm1Samlod0J1UzZBWDhQaFpVTU1FdmFEenFCeG1VQlNNTnROcUx6WUhJUEVmRzVYZ0tEYXNCaDI2VkZJMTNHd0tHSFJDNVlEYk1ObEtvdlR2V2x4d0lOdWM1MUJjbXhKTGVsZGYzYUJtUno1X3pCYjMwakdUc1NlUDV5aW9iNDMxX09EWFFRb2YzN3NHdEJPblVFd3ZOaExxVnhMd3djaUtadEFuNElGMGFv?oc=5",
+            "published": "Fri, 01 May 2026 07:00:00 GMT",
+            "summary": "Spring has Sprung: Fresh Gear to Power Your New Season Miles thestar.co.uk",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Inside the Design Process Behind Thule's Latest Rooftop Tent - Field Mag",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZRE1TTnRzSUNyRkdCbEc3TWxQR2hFMWpVY2FRWXZyQ255R0JySS1EdFBVTmFRUkJHd1NEczBHUEZJRFRuaFF3T29uU29DY0hTQW50c2d6Yy0wSmpKckpGVjNfZzdEYVE?oc=5",
+            "published": "Wed, 04 Feb 2026 08:00:00 GMT",
+            "summary": "Inside the Design Process Behind Thule's Latest Rooftop Tent Field Mag",
+            "image_url": null,
+            "search_query": "\"outdoor gear\" OR \"camping gadget\" new product",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "10 smart home launches from September 2026, including Eufy, Philips Hue, Tado, Aqara and more - T3",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdFFydzVEczNyTnJzM1A4S2lSNVRmNjFBbkpsWENvdWhFclVQWmg5cEdXcFAyMlI1R0VJVmZfLUZfRXdmSVZVV0twSWNnQ09vWF9lM0hUNTdDb204MXRrX0VNeGxWV005dE9KcTVzYXVBQ3k5YWVOMnVlTFJPRFlpTjRR?oc=5",
+            "published": "Wed, 30 Sep 2026 07:00:00 GMT",
+            "summary": "10 smart home launches from September 2026, including Eufy, Philips Hue, Tado, Aqara and more T3",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google News Product Discovery",
+            "region": "United Kingdom",
+            "title": "Schneider to launch €1.2 billion bid for smart-home device maker Shelly - Global Banking & Finance Review",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFUxT3l5RHNzMDVINTR5bVhfU01VQXlkMmpZWUFLelVoMDV3QVRaM0FJRHVzVS10eWhTdE5TSVZ2RjVNSEFxS0c2djRwY0RkQ1d4eUxHd2piRVB6OGVwWHBnT2hWZ2RYY3FrT3FSVnQwTnNKb2JERU5sRUhmTmg0YW9NdkJST1IwSk9ZRXdkUktqYW13?oc=5",
+            "published": "Thu, 24 Sep 2026 07:00:00 GMT",
+            "summary": "Schneider to launch €1.2 billion bid for smart-home device maker Shelly Global Banking & Finance Review",
+            "image_url": null,
+            "search_query": "\"smart home device\" product launch",
+            "engagement": null
+        },
+        {
+            "source": "Google Trends",
+            "region": "United States",
+            "title": "delaware football",
+            "url": "https://trends.google.com/trending/rss?geo=US",
+            "published": "Tue, 22 Dec 2026 01:00:00 -0800",
+            "summary": "",
+            "engagement": null
+        },
+        {
+            "source": "Google Trends",
+            "region": "United Kingdom",
+            "title": "tottenham transfer window",
+            "url": "https://trends.google.com/trending/rss?geo=GB",
+            "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+            "summary": "",
+            "engagement": null
+        },
+        {
+            "source": "Google Trends",
+            "region": "Germany",
+            "title": "königin mette-marit von norwegen",
+            "url": "https://trends.google.com/trending/rss?geo=DE",
+            "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+            "summary": "",
+            "engagement": null
+        },
+        {
+            "source": "Google Trends",
+            "region": "France",
+            "title": "roi charles iii",
+            "url": "https://trends.google.com/trending/rss?geo=FR",
+            "published": "Tue, 22 Dec 2026 01:10:00 -0800",
+            "summary": "",
+            "engagement": null
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "New Open Source Release",
+            "url": "https://news.ycombinator.com/item?id=47434784",
+            "published": "2026-03-19T04:01:47Z",
+            "summary": "I am releasing three large software systems I developed privately over several years as a solo effort, without institutional backing, corporate sponsorship, or a formal engineering team.<p>These are not concepts or mockups. They are real, deployable systems. They install through Docker, Helm, or Kubernetes, start successfully, and produce observable results. They are currently running on cloud infrastructure. That said, they should be understood as unfinished foundations, not polished products.<p>Together, the ecosystem totals roughly 1.5 million lines of code.<p>The Platforms<p>ASE — Autonomous Software Engineering System\nASE is a closed-loop platform for code creation, monitoring, evaluation, and iterative self-improvement. Its purpose is to automate parts of the software lifecycle by producing artifacts from high-level tasks, monitoring outcomes, feeding corrections back into the process, and refining itself over time. It runs today, but agent tuning is uneven, some features are incomplete, and output quality varies by configuration.<p>VulcanAMI — Transformer &#x2F; Neuro-Symbolic Hybrid AI Platform\nVulcanAMI is an AI system built around a hybrid architecture combining transform",
+            "engagement": 1
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Ask HN: Unknown unknowns of startup financing through meme tokens",
+            "url": "https://news.ycombinator.com/item?id=42373649",
+            "published": "2024-12-10T04:10:43Z",
+            "summary": "I’m about to Show HN my hardware startup, but plan on raising a small amount of financing in the short term (4 or 5 figures). VC’s aren’t my favorite people and the size of my ask is beneath their time. Have gotten a bit of money from a few friends and family, but getting more to invest has been out of reach. Raiding my home equity has proven impossible due to low credit score.<p>I looked at pump.fun and was fascinated to discover that there’s an ocean of unconventional investors who, if there’s an antimatter analog to due diligence, practice it. The act of bundling one unit of my consumer hardware product with a user in possession certain minimum quantity of my offering’s coins might make the offering itself stand out relative to the recycled copypasta that dominates.<p>Just curious as to what technical elements I need to consider before I attempt such a launch. Am thinking of a preannounced plan to rug my coin’s holders at a preannounced time.<p>Thanks in advance.",
+            "engagement": 1
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Launch HN: Cerebrium (YC W22) – Serverless Infrastructure Platform for ML/AI",
+            "url": "https://news.ycombinator.com/item?id=41579777",
+            "published": "2024-09-18T13:54:54Z",
+            "summary": "Hi HN,<p>We are Michael &amp; Jono, and we are building Cerebrium (<a href=\"https:&#x2F;&#x2F;www.cerebrium.ai\">https:&#x2F;&#x2F;www.cerebrium.ai</a>), a serverless infrastructure platform for ML&#x2F;AI applications - we make it easy for engineers to build, deploy and scale AI applications.<p>Initially, we’ve been hyper-focused on the inference side of applications, but we’re working on expanding our functionality to support training and data processing use cases—eventually covering the full AI development lifecycle.<p>You can watch a quick loom video of us deploying: <a href=\"https:&#x2F;&#x2F;www.loom.com&#x2F;share&#x2F;06947794b3bf4bb1bb21c87066dfcc66?sid=acd66bbe-2549-493c-bea4-552acfd1163d\" rel=\"nofollow\">https:&#x2F;&#x2F;www.loom.com&#x2F;share&#x2F;06947794b3bf4bb1bb21c87066dfcc66?...</a><p>How we got here:<p>Jono and I led the technical team at our previous e-commerce startup, which grew rapidly over a few years. As we scaled, we were tasked with building out ML applications to make the business more efficient. It was tough—every day felt like a defeat. We found ourselves stitching together AWS Lambda, Sagemaker, and Prefect jobs (this stack alone was enough to make me ",
+            "engagement": 48
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Launch HN: Deepsilicon (YC S24) – Software and hardware for ternary transformers",
+            "url": "https://news.ycombinator.com/item?id=41490196",
+            "published": "2024-09-09T16:30:46Z",
+            "summary": "Hey Hacker News! We’re Abhi and Alex from deepsilicon (<a href=\"https:&#x2F;&#x2F;deepsilicon.com\" rel=\"nofollow\">https:&#x2F;&#x2F;deepsilicon.com</a>). We are building software and hardware for training and inferencing ternary transformer models. Here&#x27;s a video of the software: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=VqBn-I5D6pk\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=VqBn-I5D6pk</a>.<p>Transformer-based models are getting bigger every generation, making the inference hardware requirements more and more expensive. Running large transformer models on device is even more challenging. Usually, they require trillions of FLOPs to run at decent speeds and use too much energy and space.<p>Our solution is to train ternary transformer models. There are two advantages to using ternary values. The first is that the weights can now be stored in two bits (or even less) from 16 bits. This represents an almost 8x compression ratio for every weight matrix in the transformer model (slightly less because of the float16 scaling value and extra norm, but that’s negligible). The second advantage is a reduction in the arithmetic intensity. If we do a dot pro",
+            "engagement": 189
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Show HN: Cargenta – We Make Cars Connected",
+            "url": "https://news.ycombinator.com/item?id=24656165",
+            "published": "2020-10-01T21:09:14Z",
+            "summary": "Show HN: Cargenta – We Make Cars Connected<p>Hi HN,<p>I’m Emil and I&#x27;m the founder of Cargenta (https:&#x2F;&#x2F;www.cargenta.com). We produce plug &amp; play IoT devices for car owners to connect their ordinary car to the Internet and use a smart phone to get the vehicle real time location, health status, receive maintenance assistance and configure advanced security and safety features.<p>Many years ago, it started with a problem: Maintaining my car was too expensive and time consuming. I am a techie and a problem solver at heart, so I decided to check how can I efficiently solve my problem. <i>Efficiently</i> is the keyword here. It turned out there weren’t many good solutions. I mostly found car diagnostics tools and the decent ones were expensive, professional units, definitely not suited for someone who wants it just for his car. So I thought: OK then, let’s build a simple and affordable diagnostics device that anyone can use.<p>This is how I started working on Cargenta Brain. Now, after years of hard work, the product is finally ready for the market and it ended up having much more useful features than just diagnostics. In a nutshell, it is an IoT device that is instal",
+            "engagement": 6
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Show HN: I built an Open Source screen timer for the m5stickc (Arduino)",
+            "url": "https://partridge.works/screenie-christmas-project-2025-26/",
+            "published": "2026-01-06T13:51:24Z",
+            "summary": "I&#x27;ve never posted on ShowHN before, but I wanted to share my Xmas 2025 project; to try a new approach to controlling our kids screen time.<p>This also involved massively over-engineering a solution in order to play with a shiny new gadget (and avoid the in laws at Christmas, obviously)<p>I&#x27;ve shared some learnings on AI coding with embedded devices, and how I approached the product design&#x2F;hardware selection side of things.<p>The Web App is at <a href=\"https:&#x2F;&#x2F;screenie.org\" rel=\"nofollow\">https:&#x2F;&#x2F;screenie.org</a> - and I&#x27;m Open Sourcing the device and web app code later today (links to follow on that site)",
+            "engagement": 17
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Ask HN: How are we going to face increasing electronic waste?",
+            "url": "https://news.ycombinator.com/item?id=14329770",
+            "published": "2017-05-13T06:27:20Z",
+            "summary": "Every day a new gadget is introduced in the market with superior abilities and every time we buy a new electronic product we are also adding something to the junk we already have.\nWhat solutions do we have? Are any companies working to solve this problem?",
+            "engagement": 2
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Why reviews from Tech Blogger doesn't matter",
+            "url": "http://abhijitdhakne.blogspot.com/2011/11/why-reviews-from-tech-blogger-doesnt.html",
+            "published": "2011-11-22T22:09:44Z",
+            "summary": "Why reviews from Tech Blogger doesn't matter to me<p>OK. I am a sucker for new gadgets.  Every new gadget that I am really excited about gets released, I am literally crawling the web for reviews from the best tech blogger out there.  After reading their reviews, I do determine if I should go to the store and check out the item before making that impulse decision to buy that gadget.  At times, it is hard to get a feel of the gadget as it is sold online and you have to go by on the face value.  After following the process religiously for quiet sometime, I have come to a point where I believe that the blogger, who have been reviewing the gadgets for quite a long time, never look that gadget from a user perspective, but from their own vision of what that gadget should have been.<p>After reading reviews and that too tons of reviews from an expert, you kind of get what the expectation of the blogger was when he was reviewing the gadget. It shows in his reviews. The sad part is that a user who has followed the blogger/reviewer for quite some time gets it and can easily identify where the reviewer is coming from.  Also, today the hype surrounding a product doesn’t help. Every new tablet r",
+            "engagement": 1
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Ask HN: Change my consumer's buying mindset.",
+            "url": "https://news.ycombinator.com/item?id=2087934",
+            "published": "2011-01-10T09:07:40Z",
+            "summary": "Not sure if any of you guys have this problem too. Everytime I see a new gadget/toy/app, I would want to buy it and try. Most of the time, I dun need it, some times I know I can make a better one. But never I can get around it and actually go do it and deliver the better product to the market.<p>Not sure if you guys get what I mean. If you do, I appreciate some advice to get around this buying/consumer mindset, it is costing to waste my time and money on stuffs I dun really need.",
+            "engagement": 1
+        },
+        {
+            "source": "Hacker News",
+            "region": "Global",
+            "title": "Ask HN: How do I get Press for my Tech Product Crowdfunding Campaign?",
+            "url": "https://news.ycombinator.com/item?id=23558123",
+            "published": "2020-06-17T23:36:54Z",
+            "summary": "Hi HN, long time reader first time poster.<p>My startup is on the cusp of launching a kickstarter for a cool tech hardware product in the next few months. Don&#x27;t worry we&#x27;ll post a &quot;Show HN&quot; for sure :)<p>I&#x27;m wondering, what avenues does one go through to get into Techcrunch, Engadget, The Verge, etc., if only for a small article somewhere? Who do I contact, how do I get started on this process?<p>Any advice appreciated, thanks.",
+            "engagement": 3
+        }
+    ],
+    "analysis": {
+        "market_summary": "The source set reveals a mix of launched and rumored physical consumer products across wearables, kitchen appliances, beauty tech, pet accessories, and AI hardware. Strongest signals come from recently reviewed products (Shark FacialPro Glow, Kindle Scribe Colorsoft, Dyson viral mop, Medicube beauty gadget) and confirmed launches (Virility Medical in2, Sharp wearables, Caraway set). Several high-profile rumored devices (Apple AI pin, Nothing AI device, OpenAI gadget, Temple wearable) indicate emerging categories but carry lower confidence. Pet gadgets (SiliDog) and multi-function kitchen appliances (Ninja 5-in-1) show sustained interest. TikTok/viral mentions appear frequently as demand signals.",
+        "products": [
+            {
+                "product_name": "Dyson WashG1 (or latest viral floor cleaner)",
+                "category": "Floor Care Appliances",
+                "opportunity_score": 75,
+                "confidence": "High",
+                "competition_level": "High",
+                "why_trending": "Described as 'latest viral product' making mopping 'quick and painless' in House Beautiful (Dec 2024), signaling strong social buzz and review-driven demand.",
+                "demand_signals": [
+                    "Viral status in media",
+                    "Focus on painless mopping experience",
+                    "Dyson brand premium pulls traffic"
+                ],
+                "customer_pain_points": [
+                    "Traditional mopping is labor-intensive and leaves streaks",
+                    "Wet/dry vacuums often heavy or hard to clean"
+                ],
+                "commercial_potential": "Premium wet-floor cleaner category expanding; Dyson's brand allows high ASP. Recurring revenue from cleaning solutions possible.",
+                "next_validation_steps": [
+                    "Confirm exact model (WashG1 vs V15s Submarine)",
+                    "Analyze review sentiment on YouTube/TikTok",
+                    "Check inventory availability and pricing trends"
+                ],
+                "evidence_item_indices": [
+                    14
+                ]
+            },
+            {
+                "product_name": "Kindle Scribe Colorsoft",
+                "category": "E-readers / Tablets",
+                "opportunity_score": 70,
+                "confidence": "High",
+                "competition_level": "High",
+                "why_trending": "Reviewed as iPad replacement with 24% discount during Prime Big Deal Days (2026), indicating strong consumer consideration and promotional push.",
+                "demand_signals": [
+                    "Positive reviewer endorsement replacing iPad",
+                    "Prime Day discount driving urgency",
+                    "Coverage in PureWow lifestyle outlet"
+                ],
+                "customer_pain_points": [
+                    "Desire for paper-like writing experience with color",
+                    "Need for single device for reading and note-taking"
+                ],
+                "commercial_potential": "Premium e-reader segment growing; color E Ink differentiates against monochrome rivals. Strong Amazon ecosystem lock-in.",
+                "next_validation_steps": [
+                    "Track Q4 2026 sales estimates",
+                    "Monitor competitive responses from Kobo/Boox",
+                    "Analyze accessory attach rates (premium pens, cases)"
+                ],
+                "evidence_item_indices": [
+                    9
+                ]
+            },
+            {
+                "product_name": "Virility Medical in2 Smart Wearable Device",
+                "category": "Medical Wearables",
+                "opportunity_score": 70,
+                "confidence": "High",
+                "competition_level": "Low",
+                "why_trending": "FDA-cleared device launched in US (Oct 2026) for men's health, addressing underserved condition with clinical validation.",
+                "demand_signals": [
+                    "FDA clearance announced",
+                    "US launch underway",
+                    "FinancialContent distribution indicates investor/partner interest"
+                ],
+                "customer_pain_points": [
+                    "Limited non-invasive options for erectile dysfunction",
+                    "Stigma around seeking treatment"
+                ],
+                "commercial_potential": "High-value niche with recurring use; insurance reimbursement pathway possible. Strong moat via regulatory clearance.",
+                "next_validation_steps": [
+                    "Verify FDA 510(k) number and indications",
+                    "Assess prescription vs. direct-to-consumer channel",
+                    "Model reimbursement landscape (CPT codes)"
+                ],
+                "evidence_item_indices": [
+                    22
+                ]
+            },
+            {
+                "product_name": "Shark FacialPro Glow",
+                "category": "Beauty Tech / Skincare Devices",
+                "opportunity_score": 70,
+                "confidence": "High",
+                "competition_level": "High",
+                "why_trending": "Six-week review in Stuff (Jan 2026) reports clearer skin, validating efficacy claims for LED/thermal device.",
+                "demand_signals": [
+                    "Long-term reviewer test with positive outcome",
+                    "Shark brand extending from hair to skin"
+                ],
+                "customer_pain_points": [
+                    "Expensive clinic treatments",
+                    "Skepticism about at-home device efficacy"
+                ],
+                "commercial_potential": "Premium beauty device (>$200) with clinical-angle marketing; subscription for light cartridges possible.",
+                "next_validation_steps": [
+                    "Analyze before/after photo authenticity",
+                    "Check dermatologist endorsements",
+                    "Monitor TikTok/Reels UGC volume"
+                ],
+                "evidence_item_indices": [
+                    45
+                ]
+            },
+            {
+                "product_name": "Apple AI-juiced AirPods",
+                "category": "Hearables",
+                "opportunity_score": 65,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "New York Post reports Apple adding AI to AirPods to compete with Meta, suggesting imminent feature upgrade.",
+                "demand_signals": [
+                    "Major publication reporting specific feature push",
+                    "Competitive pressure from Meta smart glasses"
+                ],
+                "customer_pain_points": [
+                    "Limited on-device intelligence in current hearables",
+                    "Need for hands-free AI without phone"
+                ],
+                "commercial_potential": "Refresh cycle for massive installed base; AI features could drive upgrade wave and services revenue.",
+                "next_validation_steps": [
+                    "Watch for WWDC or September event announcements",
+                    "Analyze developer API access for audio AI",
+                    "Survey current AirPods Pro 2 owners on upgrade intent"
+                ],
+                "evidence_item_indices": [
+                    18
+                ]
+            },
+            {
+                "product_name": "Ninja 5-in-1 kitchen gadget",
+                "category": "Multi-cooker / Kitchen Appliances",
+                "opportunity_score": 65,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "T3 highlights new 5-in-1 appliance as potential 'only appliance you'll ever need' (Oct 2026).",
+                "demand_signals": [
+                    "Enthusiast media endorsement",
+                    "Multi-function trend (air fry, pressure cook, etc.)"
+                ],
+                "customer_pain_points": [
+                    "Counter space clutter",
+                    "Single-purpose appliance fatigue"
+                ],
+                "commercial_potential": "Strong holiday gifting item; Ninja's distribution in major retailers supports volume. Recurring accessory sales (pots, lids).",
+                "next_validation_steps": [
+                    "Identify exact model number (likely Foodi line)",
+                    "Check Q4 promotional calendar",
+                    "Compare feature set to Instant Pot Pro Crisp"
+                ],
+                "evidence_item_indices": [
+                    34
+                ]
+            },
+            {
+                "product_name": "Medicube beauty gadget (likely Age-R Booster-H or similar)",
+                "category": "Beauty Tech / Skincare Devices",
+                "opportunity_score": 65,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "TikTok viral with >£100 discount on Amazon (May 2026), indicating strong social-driven demand and promotional depth.",
+                "demand_signals": [
+                    "TikTok viral status",
+                    "Deep Amazon discount suggests inventory push or competitive pricing"
+                ],
+                "customer_pain_points": [
+                    "Professional microneedling/RF cost and downtime",
+                    "Complex multi-step routines"
+                ],
+                "commercial_potential": "K-beauty device crossover; high repeat purchase for consumables (needles, gels). Strong influencer pipeline.",
+                "next_validation_steps": [
+                    "Identify exact model (Booster-H, ATS Air Shot, etc.)",
+                    "Track Amazon BSR during/after discount",
+                    "Assess FDA clearance status for US claims"
+                ],
+                "evidence_item_indices": [
+                    47
+                ]
+            },
+            {
+                "product_name": "Apple smart sunglasses",
+                "category": "Smart Eyewear",
+                "opportunity_score": 60,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "Same NY Post article mentions sunglasses as head-to-head Meta competitor, indicating product line expansion.",
+                "demand_signals": [
+                    "Direct competitive response to Meta Ray-Ban",
+                    "Apple brand trust in wearables"
+                ],
+                "customer_pain_points": [
+                    "Bulky AR headsets",
+                    "Desire for fashionable all-day wear with AI"
+                ],
+                "commercial_potential": "Large addressable market (eyewear + tech); premium pricing likely. Depends on form factor and battery life.",
+                "next_validation_steps": [
+                    "Track Luxottica/EssilorLuxottica partnership rumors",
+                    "Monitor display technology supply chain (MicroLED)",
+                    "Evaluate prescription lens integration complexity"
+                ],
+                "evidence_item_indices": [
+                    18
+                ]
+            },
+            {
+                "product_name": "Garmin Whoop rival (unnamed fitness tracker)",
+                "category": "Fitness Wearables",
+                "opportunity_score": 60,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "The Independent reports Garmin preparing screenless recovery-focused band to challenge Whoop subscription model.",
+                "demand_signals": [
+                    "Credible rumor from tech journalist",
+                    "Garmin's strong athlete mindshare"
+                ],
+                "customer_pain_points": [
+                    "Whoop's mandatory subscription",
+                    "Desire for Garmin ecosystem integration without screen"
+                ],
+                "commercial_potential": "Could disrupt subscription-based recovery tracking; Garmin's direct sales channel avoids retailer margins.",
+                "next_validation_steps": [
+                    "Watch for FCC filing or Garmin Connect API updates",
+                    "Analyze pricing strategy (hardware + optional subscription)",
+                    "Survey Garmin user forums for demand intensity"
+                ],
+                "evidence_item_indices": [
+                    21
+                ]
+            },
+            {
+                "product_name": "Nothing AI device (screenless)",
+                "category": "AI Hardware",
+                "opportunity_score": 55,
+                "confidence": "Medium",
+                "competition_level": "Unknown",
+                "why_trending": "Nothing confirms first AI device with no screen launching December 2026; community review program opened.",
+                "demand_signals": [
+                    "Official launch timeline from CEO Carl Pei",
+                    "Community review program indicates near-final hardware",
+                    "Notebookcheck and Beebom coverage"
+                ],
+                "customer_pain_points": [
+                    "Screen fatigue",
+                    "Desire for ambient, voice-first AI"
+                ],
+                "commercial_potential": "Differentiated design could attract early adopters; Nothing's community-driven marketing lowers CAC.",
+                "next_validation_steps": [
+                    "Join community program for hands-on feedback",
+                    "Analyze component BOM for margin estimates",
+                    "Track pre-order conversion from waitlist"
+                ],
+                "evidence_item_indices": [
+                    27,
+                    31
+                ]
+            },
+            {
+                "product_name": "Apple AI-powered wearable pin device",
+                "category": "Wearable AI Hardware",
+                "opportunity_score": 55,
+                "confidence": "Low",
+                "competition_level": "Unknown",
+                "why_trending": "Ars Technica reports Apple plans launch as soon as 2027, suggesting new form factor for ambient AI.",
+                "demand_signals": [
+                    "Credible leak from Ars Technica",
+                    "Apple entry validates category"
+                ],
+                "customer_pain_points": [
+                    "Smartphone fatigue",
+                    "Desire for screenless, always-available AI assistant"
+                ],
+                "commercial_potential": "Could create new category like AirPods did; high margin potential but unproven demand.",
+                "next_validation_steps": [
+                    "Monitor supply chain leaks for component orders",
+                    "Track patent filings for form factor clues",
+                    "Assess competitive landscape (Humane Ai Pin, Rabbit R1)"
+                ],
+                "evidence_item_indices": [
+                    17
+                ]
+            },
+            {
+                "product_name": "Sharp health watch",
+                "category": "Health Wearables",
+                "opportunity_score": 55,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "Sharp enters wearables market with health watch debut (June 2026), leveraging sensor expertise.",
+                "demand_signals": [
+                    "New entrant from established electronics brand",
+                    "Health-focused positioning"
+                ],
+                "customer_pain_points": [
+                    "Accuracy concerns with current optical sensors",
+                    "Battery life vs. continuous monitoring"
+                ],
+                "commercial_potential": "Sharp's component supply chain could enable competitive pricing; needs strong software ecosystem.",
+                "next_validation_steps": [
+                    "Obtain spec sheet and regulatory filings",
+                    "Assess distribution partnerships (carriers, retailers)",
+                    "Benchmark against Garmin, Apple, Samsung"
+                ],
+                "evidence_item_indices": [
+                    20
+                ]
+            },
+            {
+                "product_name": "Sharp smart ring",
+                "category": "Smart Jewelry / Wearables",
+                "opportunity_score": 55,
+                "confidence": "Medium",
+                "competition_level": "High",
+                "why_trending": "Announced alongside health watch as Sharp's wearable debut, targeting ring form factor.",
+                "demand_signals": [
+                    "Growing smart ring category (Oura, Samsung Galaxy Ring)",
+                    "Sharp's miniaturization expertise"
+                ],
+                "customer_pain_points": [
+                    "Ring sizing complexity",
+                    "Limited battery life in small form factor"
+                ],
+                "commercial_potential": "Category growing fast; Sharp could differentiate on price or specific health metrics (e.g., SpO2 accuracy).",
+                "next_validation_steps": [
+                    "Check for FCC/CE certifications",
+                    "Evaluate app platform readiness",
+                    "Monitor pre-order or waitlist signals"
+                ],
+                "evidence_item_indices": [
+                    20
+                ]
+            },
+            {
+                "product_name": "Caraway Kitchen Gadget Set",
+                "category": "Kitchen Tools / Cookware Accessories",
+                "opportunity_score": 55,
+                "confidence": "Medium",
+                "competition_level": "Medium",
+                "why_trending": "BestProducts.com calls it a 'foodie's dream' (Feb 2024), indicating sustained editorial favor.",
+                "demand_signals": [
+                    "Positive review in gift-guide authority",
+                    "Caraway's DTC brand momentum"
+                ],
+                "customer_pain_points": [
+                    "Low-quality gadget sets that break",
+                    "Mismatched aesthetics in kitchen"
+                ],
+                "commercial_potential": "Bundle increases AOV; ceramic-coated tools align with non-toxic cookware trend. Giftable packaging.",
+                "next_validation_steps": [
+                    "Track Caraway site traffic and conversion on set",
+                    "Monitor knockoff emergence on Amazon",
+                    "Evaluate expansion into bakeware tools"
+                ],
+                "evidence_item_indices": [
+                    36
+                ]
+            },
+            {
+                "product_name": "Temple AI wearable",
+                "category": "Wearable AI Hardware",
+                "opportunity_score": 50,
+                "confidence": "Low",
+                "competition_level": "Unknown",
+                "why_trending": "Unveiled by Deepinder Goyal (Zomato founder) as 'humanity's last personal device', targeting 2027 ship.",
+                "demand_signals": [
+                    "High-profile founder backing",
+                    "Media coverage in Economic Times"
+                ],
+                "customer_pain_points": [
+                    "Fragmented health/data tracking",
+                    "Desire for unified personal AI"
+                ],
+                "commercial_potential": "Ambitious vision but execution risk high; depends on sensor suite and AI differentiation.",
+                "next_validation_steps": [
+                    "Seek prototype demos or developer kit access",
+                    "Verify funding and team composition",
+                    "Compare spec claims to Humane, Rabbit, Apple"
+                ],
+                "evidence_item_indices": [
+                    19
+                ]
+            },
+            {
+                "product_name": "OpenAI gadget (reported $400 device)",
+                "category": "AI Hardware",
+                "opportunity_score": 50,
+                "confidence": "Low",
+                "competition_level": "Unknown",
+                "why_trending": "Livemint reports leaked specs ($400 price, shape details) for OpenAI's first consumer hardware.",
+                "demand_signals": [
+                    "Leak from financial news outlet",
+                    "OpenAI brand pulls massive developer interest"
+                ],
+                "customer_pain_points": [
+                    "Need for dedicated ChatGPT hardware",
+                    "Privacy concerns with always-listening devices"
+                ],
+                "commercial_potential": "Could become reference design for AI-native hardware; high risk if just a wrapper.",
+                "next_validation_steps": [
+                    "Monitor OpenAI job postings for hardware roles",
+                    "Track trademark filings",
+                    "Assess supply chain for custom silicon"
+                ],
+                "evidence_item_indices": [
+                    30
+                ]
+            },
+            {
+                "product_name": "SiliDog",
+                "category": "Pet Accessories",
+                "opportunity_score": 45,
+                "confidence": "Medium",
+                "competition_level": "Medium",
+                "why_trending": "Featured in Shark Tank deal coverage (2016) indicating early investor validation and consumer interest in durable pet ID tags.",
+                "demand_signals": [
+                    "Shark Tank deal secured",
+                    "Media coverage in SheKnows"
+                ],
+                "customer_pain_points": [
+                    "Traditional metal tags wear out or make noise",
+                    "Need for durable, silent pet identification"
+                ],
+                "commercial_potential": "Established product with proven retail distribution; opportunity lies in line extensions or updated materials.",
+                "next_validation_steps": [
+                    "Check current Amazon sales rank and review velocity",
+                    "Assess competitive landscape for silicone pet tags",
+                    "Evaluate international expansion potential"
+                ],
+                "evidence_item_indices": [
+                    4
+                ]
+            }
+        ],
+        "limitations": [
+            "Many source items are roundups or gift guides without specific product names, limiting extractable candidates.",
+            "Several products are pre-launch rumors (Apple pin, Nothing AI, OpenAI gadget, Temple) with no hands-on verification.",
+            "Publication dates range from 2016 to 2026; older items (SiliDog) may not reflect current market dynamics.",
+            "No sales data, search volumes, or pricing provided; opportunity scores are qualitative estimates.",
+            "Geographic focus is US-centric; UK/Europe relevance inferred but not explicitly evidenced.",
+            "79 items were not analysed because MAX_ITEMS_FOR_AI was reached."
+        ]
+    },
+    "products": [
+        {
+            "product_name": "Dyson WashG1 (or latest viral floor cleaner)",
+            "category": "Floor Care Appliances",
+            "opportunity_score": 75,
+            "confidence": "High",
+            "competition_level": "High",
+            "why_trending": "Described as 'latest viral product' making mopping 'quick and painless' in House Beautiful (Dec 2024), signaling strong social buzz and review-driven demand.",
+            "demand_signals": [
+                "Viral status in media",
+                "Focus on painless mopping experience",
+                "Dyson brand premium pulls traffic"
+            ],
+            "customer_pain_points": [
+                "Traditional mopping is labor-intensive and leaves streaks",
+                "Wet/dry vacuums often heavy or hard to clean"
+            ],
+            "commercial_potential": "Premium wet-floor cleaner category expanding; Dyson's brand allows high ASP. Recurring revenue from cleaning solutions possible.",
+            "next_validation_steps": [
+                "Confirm exact model (WashG1 vs V15s Submarine)",
+                "Analyze review sentiment on YouTube/TikTok",
+                "Check inventory availability and pricing trends"
+            ],
+            "evidence_item_indices": [
+                14
+            ]
+        },
+        {
+            "product_name": "Kindle Scribe Colorsoft",
+            "category": "E-readers / Tablets",
+            "opportunity_score": 70,
+            "confidence": "High",
+            "competition_level": "High",
+            "why_trending": "Reviewed as iPad replacement with 24% discount during Prime Big Deal Days (2026), indicating strong consumer consideration and promotional push.",
+            "demand_signals": [
+                "Positive reviewer endorsement replacing iPad",
+                "Prime Day discount driving urgency",
+                "Coverage in PureWow lifestyle outlet"
+            ],
+            "customer_pain_points": [
+                "Desire for paper-like writing experience with color",
+                "Need for single device for reading and note-taking"
+            ],
+            "commercial_potential": "Premium e-reader segment growing; color E Ink differentiates against monochrome rivals. Strong Amazon ecosystem lock-in.",
+            "next_validation_steps": [
+                "Track Q4 2026 sales estimates",
+                "Monitor competitive responses from Kobo/Boox",
+                "Analyze accessory attach rates (premium pens, cases)"
+            ],
+            "evidence_item_indices": [
+                9
+            ]
+        },
+        {
+            "product_name": "Virility Medical in2 Smart Wearable Device",
+            "category": "Medical Wearables",
+            "opportunity_score": 70,
+            "confidence": "High",
+            "competition_level": "Low",
+            "why_trending": "FDA-cleared device launched in US (Oct 2026) for men's health, addressing underserved condition with clinical validation.",
+            "demand_signals": [
+                "FDA clearance announced",
+                "US launch underway",
+                "FinancialContent distribution indicates investor/partner interest"
+            ],
+            "customer_pain_points": [
+                "Limited non-invasive options for erectile dysfunction",
+                "Stigma around seeking treatment"
+            ],
+            "commercial_potential": "High-value niche with recurring use; insurance reimbursement pathway possible. Strong moat via regulatory clearance.",
+            "next_validation_steps": [
+                "Verify FDA 510(k) number and indications",
+                "Assess prescription vs. direct-to-consumer channel",
+                "Model reimbursement landscape (CPT codes)"
+            ],
+            "evidence_item_indices": [
+                22
+            ]
+        },
+        {
+            "product_name": "Shark FacialPro Glow",
+            "category": "Beauty Tech / Skincare Devices",
+            "opportunity_score": 70,
+            "confidence": "High",
+            "competition_level": "High",
+            "why_trending": "Six-week review in Stuff (Jan 2026) reports clearer skin, validating efficacy claims for LED/thermal device.",
+            "demand_signals": [
+                "Long-term reviewer test with positive outcome",
+                "Shark brand extending from hair to skin"
+            ],
+            "customer_pain_points": [
+                "Expensive clinic treatments",
+                "Skepticism about at-home device efficacy"
+            ],
+            "commercial_potential": "Premium beauty device (>$200) with clinical-angle marketing; subscription for light cartridges possible.",
+            "next_validation_steps": [
+                "Analyze before/after photo authenticity",
+                "Check dermatologist endorsements",
+                "Monitor TikTok/Reels UGC volume"
+            ],
+            "evidence_item_indices": [
+                45
+            ]
+        },
+        {
+            "product_name": "Apple AI-juiced AirPods",
+            "category": "Hearables",
+            "opportunity_score": 65,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "New York Post reports Apple adding AI to AirPods to compete with Meta, suggesting imminent feature upgrade.",
+            "demand_signals": [
+                "Major publication reporting specific feature push",
+                "Competitive pressure from Meta smart glasses"
+            ],
+            "customer_pain_points": [
+                "Limited on-device intelligence in current hearables",
+                "Need for hands-free AI without phone"
+            ],
+            "commercial_potential": "Refresh cycle for massive installed base; AI features could drive upgrade wave and services revenue.",
+            "next_validation_steps": [
+                "Watch for WWDC or September event announcements",
+                "Analyze developer API access for audio AI",
+                "Survey current AirPods Pro 2 owners on upgrade intent"
+            ],
+            "evidence_item_indices": [
+                18
+            ]
+        },
+        {
+            "product_name": "Ninja 5-in-1 kitchen gadget",
+            "category": "Multi-cooker / Kitchen Appliances",
+            "opportunity_score": 65,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "T3 highlights new 5-in-1 appliance as potential 'only appliance you'll ever need' (Oct 2026).",
+            "demand_signals": [
+                "Enthusiast media endorsement",
+                "Multi-function trend (air fry, pressure cook, etc.)"
+            ],
+            "customer_pain_points": [
+                "Counter space clutter",
+                "Single-purpose appliance fatigue"
+            ],
+            "commercial_potential": "Strong holiday gifting item; Ninja's distribution in major retailers supports volume. Recurring accessory sales (pots, lids).",
+            "next_validation_steps": [
+                "Identify exact model number (likely Foodi line)",
+                "Check Q4 promotional calendar",
+                "Compare feature set to Instant Pot Pro Crisp"
+            ],
+            "evidence_item_indices": [
+                34
+            ]
+        },
+        {
+            "product_name": "Medicube beauty gadget (likely Age-R Booster-H or similar)",
+            "category": "Beauty Tech / Skincare Devices",
+            "opportunity_score": 65,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "TikTok viral with >£100 discount on Amazon (May 2026), indicating strong social-driven demand and promotional depth.",
+            "demand_signals": [
+                "TikTok viral status",
+                "Deep Amazon discount suggests inventory push or competitive pricing"
+            ],
+            "customer_pain_points": [
+                "Professional microneedling/RF cost and downtime",
+                "Complex multi-step routines"
+            ],
+            "commercial_potential": "K-beauty device crossover; high repeat purchase for consumables (needles, gels). Strong influencer pipeline.",
+            "next_validation_steps": [
+                "Identify exact model (Booster-H, ATS Air Shot, etc.)",
+                "Track Amazon BSR during/after discount",
+                "Assess FDA clearance status for US claims"
+            ],
+            "evidence_item_indices": [
+                47
+            ]
+        },
+        {
+            "product_name": "Apple smart sunglasses",
+            "category": "Smart Eyewear",
+            "opportunity_score": 60,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "Same NY Post article mentions sunglasses as head-to-head Meta competitor, indicating product line expansion.",
+            "demand_signals": [
+                "Direct competitive response to Meta Ray-Ban",
+                "Apple brand trust in wearables"
+            ],
+            "customer_pain_points": [
+                "Bulky AR headsets",
+                "Desire for fashionable all-day wear with AI"
+            ],
+            "commercial_potential": "Large addressable market (eyewear + tech); premium pricing likely. Depends on form factor and battery life.",
+            "next_validation_steps": [
+                "Track Luxottica/EssilorLuxottica partnership rumors",
+                "Monitor display technology supply chain (MicroLED)",
+                "Evaluate prescription lens integration complexity"
+            ],
+            "evidence_item_indices": [
+                18
+            ]
+        },
+        {
+            "product_name": "Garmin Whoop rival (unnamed fitness tracker)",
+            "category": "Fitness Wearables",
+            "opportunity_score": 60,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "The Independent reports Garmin preparing screenless recovery-focused band to challenge Whoop subscription model.",
+            "demand_signals": [
+                "Credible rumor from tech journalist",
+                "Garmin's strong athlete mindshare"
+            ],
+            "customer_pain_points": [
+                "Whoop's mandatory subscription",
+                "Desire for Garmin ecosystem integration without screen"
+            ],
+            "commercial_potential": "Could disrupt subscription-based recovery tracking; Garmin's direct sales channel avoids retailer margins.",
+            "next_validation_steps": [
+                "Watch for FCC filing or Garmin Connect API updates",
+                "Analyze pricing strategy (hardware + optional subscription)",
+                "Survey Garmin user forums for demand intensity"
+            ],
+            "evidence_item_indices": [
+                21
+            ]
+        },
+        {
+            "product_name": "Nothing AI device (screenless)",
+            "category": "AI Hardware",
+            "opportunity_score": 55,
+            "confidence": "Medium",
+            "competition_level": "Unknown",
+            "why_trending": "Nothing confirms first AI device with no screen launching December 2026; community review program opened.",
+            "demand_signals": [
+                "Official launch timeline from CEO Carl Pei",
+                "Community review program indicates near-final hardware",
+                "Notebookcheck and Beebom coverage"
+            ],
+            "customer_pain_points": [
+                "Screen fatigue",
+                "Desire for ambient, voice-first AI"
+            ],
+            "commercial_potential": "Differentiated design could attract early adopters; Nothing's community-driven marketing lowers CAC.",
+            "next_validation_steps": [
+                "Join community program for hands-on feedback",
+                "Analyze component BOM for margin estimates",
+                "Track pre-order conversion from waitlist"
+            ],
+            "evidence_item_indices": [
+                27,
+                31
+            ]
+        },
+        {
+            "product_name": "Apple AI-powered wearable pin device",
+            "category": "Wearable AI Hardware",
+            "opportunity_score": 55,
+            "confidence": "Low",
+            "competition_level": "Unknown",
+            "why_trending": "Ars Technica reports Apple plans launch as soon as 2027, suggesting new form factor for ambient AI.",
+            "demand_signals": [
+                "Credible leak from Ars Technica",
+                "Apple entry validates category"
+            ],
+            "customer_pain_points": [
+                "Smartphone fatigue",
+                "Desire for screenless, always-available AI assistant"
+            ],
+            "commercial_potential": "Could create new category like AirPods did; high margin potential but unproven demand.",
+            "next_validation_steps": [
+                "Monitor supply chain leaks for component orders",
+                "Track patent filings for form factor clues",
+                "Assess competitive landscape (Humane Ai Pin, Rabbit R1)"
+            ],
+            "evidence_item_indices": [
+                17
+            ]
+        },
+        {
+            "product_name": "Sharp health watch",
+            "category": "Health Wearables",
+            "opportunity_score": 55,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "Sharp enters wearables market with health watch debut (June 2026), leveraging sensor expertise.",
+            "demand_signals": [
+                "New entrant from established electronics brand",
+                "Health-focused positioning"
+            ],
+            "customer_pain_points": [
+                "Accuracy concerns with current optical sensors",
+                "Battery life vs. continuous monitoring"
+            ],
+            "commercial_potential": "Sharp's component supply chain could enable competitive pricing; needs strong software ecosystem.",
+            "next_validation_steps": [
+                "Obtain spec sheet and regulatory filings",
+                "Assess distribution partnerships (carriers, retailers)",
+                "Benchmark against Garmin, Apple, Samsung"
+            ],
+            "evidence_item_indices": [
+                20
+            ]
+        },
+        {
+            "product_name": "Sharp smart ring",
+            "category": "Smart Jewelry / Wearables",
+            "opportunity_score": 55,
+            "confidence": "Medium",
+            "competition_level": "High",
+            "why_trending": "Announced alongside health watch as Sharp's wearable debut, targeting ring form factor.",
+            "demand_signals": [
+                "Growing smart ring category (Oura, Samsung Galaxy Ring)",
+                "Sharp's miniaturization expertise"
+            ],
+            "customer_pain_points": [
+                "Ring sizing complexity",
+                "Limited battery life in small form factor"
+            ],
+            "commercial_potential": "Category growing fast; Sharp could differentiate on price or specific health metrics (e.g., SpO2 accuracy).",
+            "next_validation_steps": [
+                "Check for FCC/CE certifications",
+                "Evaluate app platform readiness",
+                "Monitor pre-order or waitlist signals"
+            ],
+            "evidence_item_indices": [
+                20
+            ]
+        },
+        {
+            "product_name": "Caraway Kitchen Gadget Set",
+            "category": "Kitchen Tools / Cookware Accessories",
+            "opportunity_score": 55,
+            "confidence": "Medium",
+            "competition_level": "Medium",
+            "why_trending": "BestProducts.com calls it a 'foodie's dream' (Feb 2024), indicating sustained editorial favor.",
+            "demand_signals": [
+                "Positive review in gift-guide authority",
+                "Caraway's DTC brand momentum"
+            ],
+            "customer_pain_points": [
+                "Low-quality gadget sets that break",
+                "Mismatched aesthetics in kitchen"
+            ],
+            "commercial_potential": "Bundle increases AOV; ceramic-coated tools align with non-toxic cookware trend. Giftable packaging.",
+            "next_validation_steps": [
+                "Track Caraway site traffic and conversion on set",
+                "Monitor knockoff emergence on Amazon",
+                "Evaluate expansion into bakeware tools"
+            ],
+            "evidence_item_indices": [
+                36
+            ]
+        },
+        {
+            "product_name": "Temple AI wearable",
+            "category": "Wearable AI Hardware",
+            "opportunity_score": 50,
+            "confidence": "Low",
+            "competition_level": "Unknown",
+            "why_trending": "Unveiled by Deepinder Goyal (Zomato founder) as 'humanity's last personal device', targeting 2027 ship.",
+            "demand_signals": [
+                "High-profile founder backing",
+                "Media coverage in Economic Times"
+            ],
+            "customer_pain_points": [
+                "Fragmented health/data tracking",
+                "Desire for unified personal AI"
+            ],
+            "commercial_potential": "Ambitious vision but execution risk high; depends on sensor suite and AI differentiation.",
+            "next_validation_steps": [
+                "Seek prototype demos or developer kit access",
+                "Verify funding and team composition",
+                "Compare spec claims to Humane, Rabbit, Apple"
+            ],
+            "evidence_item_indices": [
+                19
+            ]
+        },
+        {
+            "product_name": "OpenAI gadget (reported $400 device)",
+            "category": "AI Hardware",
+            "opportunity_score": 50,
+            "confidence": "Low",
+            "competition_level": "Unknown",
+            "why_trending": "Livemint reports leaked specs ($400 price, shape details) for OpenAI's first consumer hardware.",
+            "demand_signals": [
+                "Leak from financial news outlet",
+                "OpenAI brand pulls massive developer interest"
+            ],
+            "customer_pain_points": [
+                "Need for dedicated ChatGPT hardware",
+                "Privacy concerns with always-listening devices"
+            ],
+            "commercial_potential": "Could become reference design for AI-native hardware; high risk if just a wrapper.",
+            "next_validation_steps": [
+                "Monitor OpenAI job postings for hardware roles",
+                "Track trademark filings",
+                "Assess supply chain for custom silicon"
+            ],
+            "evidence_item_indices": [
+                30
+            ]
+        },
+        {
+            "product_name": "SiliDog",
+            "category": "Pet Accessories",
+            "opportunity_score": 45,
+            "confidence": "Medium",
+            "competition_level": "Medium",
+            "why_trending": "Featured in Shark Tank deal coverage (2016) indicating early investor validation and consumer interest in durable pet ID tags.",
+            "demand_signals": [
+                "Shark Tank deal secured",
+                "Media coverage in SheKnows"
+            ],
+            "customer_pain_points": [
+                "Traditional metal tags wear out or make noise",
+                "Need for durable, silent pet identification"
+            ],
+            "commercial_potential": "Established product with proven retail distribution; opportunity lies in line extensions or updated materials.",
+            "next_validation_steps": [
+                "Check current Amazon sales rank and review velocity",
+                "Assess competitive landscape for silicone pet tags",
+                "Evaluate international expansion potential"
+            ],
+            "evidence_item_indices": [
+                4
+            ]
+        }
+    ],
+    "ai_telemetry": {
+        "timestamp": "2026-12-22T09:28:25.534928+00:00",
+        "status": "success",
+        "requested_model": "openrouter/free",
+        "actual_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "provider": "Nvidia",
+        "response_id": "gen-1797931794-byKbXzGL86ek6DaNjuSn",
+        "http_status": 200,
+        "prompt_tokens": 16270,
+        "completion_tokens": 7245,
+        "input_tokens": 16270,
+        "output_tokens": 7245,
+        "total_tokens": 23515,
+        "cached_tokens": 0,
+        "reasoning_tokens": 3497,
+        "cost": 0.0,
+        "api_cost_usd": 0.0,
+        "duration_seconds": 164.078,
+        "rate_limit": {},
+        "usage_available": true,
+        "finish_reason": "stop",
+        "batch_size": 50,
+        "batches_attempted": 1,
+        "batches_succeeded": 1,
+        "batches_failed": 0,
+        "items_received": 129,
+        "items_analysed": 50,
+        "items_skipped_by_limit": 79,
+        "products_before_deduplication": 17,
+        "products_after_deduplication": 17,
+        "errors": [],
+        "error": null
+    },
+    "execution": {
+        "duration_seconds": 169.39
+    }
+}
