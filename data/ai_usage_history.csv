@@ -30,3 +30,4 @@ run_at_utc,run_at_npt,requested_model,actual_model,provider,prompt_tokens,comple
 2026-12-22T17:16:40.984011+00:00,2026-12-22T23:01:40.984011+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,445.727,error,,,,False,Batch 1 failed: AI provider returned an empty response.
 2026-12-22T22:30:00.714926+00:00,2026-12-23T04:15:00.714926+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,449.749,error,,,,False,Batch 1 failed: AI provider returned an empty response.
 2026-12-23T02:58:05.876379+00:00,2026-12-23T08:43:05.876379+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,430.416,error,,,,False,Batch 1 failed: Unterminated string starting at: line 1 column 20 (char 19)
+2026-12-23T11:04:33.912889+00:00,2026-12-23T16:49:33.912889+05:45,openrouter/free,particle-ai/particle-1:free,Particle AI,15156,7962,15156,7962,23118,0,5333,0.0,0.0,1071.485,success,200,gen-1798023748-9UqTd9KxlQySRncYidnw,stop,True,
