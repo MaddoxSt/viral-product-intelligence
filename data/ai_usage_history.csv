@@ -33,3 +33,4 @@ run_at_utc,run_at_npt,requested_model,actual_model,provider,prompt_tokens,comple
 2026-12-23T11:04:33.912889+00:00,2026-12-23T16:49:33.912889+05:45,openrouter/free,particle-ai/particle-1:free,Particle AI,15156,7962,15156,7962,23118,0,5333,0.0,0.0,1071.485,success,200,gen-1798023748-9UqTd9KxlQySRncYidnw,stop,True,
 2026-12-23T18:24:15.863817+00:00,2026-12-24T00:09:15.863817+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,875.245,error,,,,False,Batch 1 failed: AI provider returned an empty response.
 2026-12-23T23:36:17.084834+00:00,2026-12-24T05:21:17.084834+05:45,openrouter/free,particle-ai/particle-1:free,Particle AI,15111,6048,15111,6048,21159,0,3500,0.0,0.0,524.434,success,200,gen-1798068856-QomqZ7LeffZi1gLsHK6f,stop,True,
+2026-12-24T03:46:17.854605+00:00,2026-12-24T09:31:17.854605+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,402.252,error,,,,False,Batch 1 failed: AI provider returned an empty response.
