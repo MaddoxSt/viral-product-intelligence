@@ -54,3 +54,4 @@ run_at_utc,run_at_npt,requested_model,actual_model,provider,prompt_tokens,comple
 2026-12-28T23:00:36.578350+00:00,2026-12-29T04:45:36.578350+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,310.341,error,,,,False,Batch 1 failed: AI provider returned an empty response.
 2026-12-29T04:57:50.326371+00:00,2026-12-29T10:42:50.326371+05:45,openrouter/free,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,Nvidia,15996,7440,15996,7440,23436,0,6308,0.0,0.0,326.298,success,200,gen-1798520147-izvVwVjkq6zVxwv48Wg2,stop,True,
 2026-12-29T13:55:50.090915+00:00,2026-12-29T19:40:50.090915+05:45,openrouter/free,particle-ai/particle-1:free,Particle AI,14848,5424,14848,5424,20272,0,3254,0.0,0.0,117.261,success,200,gen-1798552432-Fk7rnD02J8cJ0bo9d8EN,stop,True,
+2026-12-29T21:37:45.547407+00:00,2026-12-30T03:22:45.547407+05:45,openrouter/free,particle-ai/particle-1:free,Particle AI,14602,4210,14602,4210,18812,0,2895,0.0,0.0,498.022,success,200,gen-1798580169-ppyMnutpzvjbrpTvs44v,stop,True,
