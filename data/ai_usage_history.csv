@@ -61,3 +61,4 @@ run_at_utc,run_at_npt,requested_model,actual_model,provider,prompt_tokens,comple
 2026-12-30T23:57:49.155323+00:00,2026-12-31T05:42:49.155323+05:45,openrouter/free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,15827,6616,15827,6616,22443,0,3330,0.0,0.0,38.297,success,200,gen-1798675030-8UEeCC8ANJUstQd2T3CM,stop,True,
 2026-12-31T07:14:37.241713+00:00,2026-12-31T12:59:37.241713+05:45,openrouter/free,nvidia/nemotron-3-ultra-550b-a55b:free,Nvidia,15692,6869,15692,6869,22561,13248,3864,0.0,0.0,203.018,success,200,gen-1798701223-H0lF4ymTv4WLalpzxcrs,stop,True,
 2026-12-31T15:50:05.095135+00:00,2026-12-31T21:35:05.095135+05:45,openrouter/free,nvidia/nemotron-3.5-super-vl:free,Nvidia,16060,6985,16060,6985,23045,0,5890,0.0,0.0,598.817,success,200,gen-1798732138-ocWxUuxcOTZObdvZrVES,stop,True,
+2026-12-31T22:16:14.825706+00:00,2027-01-01T04:01:14.825706+05:45,openrouter/free,,,0,0,0,0,0,0,0,0,0,544.364,error,,,,False,Batch 1 failed: AI provider returned an empty response.
